@@ -4,5 +4,5 @@ Membres :
 - ARENS Benjamin
 - MAYALA-LUNEKO Loyde
 - ????? Hippolyte
-- ????? Ann-Lore 
+- SCHOONYANS Ann-Lore 
 - BOUZIANI Rajae
