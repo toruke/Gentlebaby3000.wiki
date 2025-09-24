@@ -1,4 +1,4 @@
-# Welcome to the Gestion-de-parking wiki!
+# Welcome to the GentleBaby 3000 wiki!
 ## A. Membres du groupe : 
 - DIALLO Alhssanesanée
 - ARENS Benjamin
