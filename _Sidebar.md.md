@@ -1,5 +1,7 @@
-## B. Lien vers le résumé des activités
-## C. Lien vers l'application
-## [D. Lien vers le gestionnaire de sources](https://github.com/toruke/Gentlebaby3000/wiki/Q.-Ressources)
-## [E. Lien vers le gestionnaire de tâches](https://github.com/users/toruke/projects/4)
-## F. Lien vers le gestionnaire de temps
+
+### A. [Home](https://github.com/toruke/Gentlebaby3000/wiki)
+### B. résumé des activités
+### C. Application
+### [D. Gestionnaire de sources](https://github.com/toruke/Gentlebaby3000/wiki/Q.-Ressources)
+### [E. Gestionnaire de tâches](https://github.com/users/toruke/projects/4)
+### F. Gestionnaire de temps
