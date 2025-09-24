@@ -32,6 +32,7 @@ En pratique, voici comment cela se passe à la fois sur la page de gestion et su
 
 La page web est le centre de gestion et de planification des tours de garde.
 Pour l'organisation des tours de garde, il y a un planning interactif. 
+
 **Planning interactif**
 Le planning permet de définir le mode utilisé, les tâches à effectuer et les créneaux de garde (par exemple : le lundi de 00h à 2h, Julie s'occupe de la garde et de 2h-> 4h c'est Lucas qui s'en occupe). De plus, chaque utilisateur a la possibilité d’ajouter, modifier ou supprimer son créneau en fonction de ses disponibilités.
 
