@@ -1,6 +1,18 @@
 # 3. Backlog
 ## A. Types d'utilisateurs
+
+- Nounou
+- Dormeur
+
 ## B. Liste des Epic
+
+- Gestion des tours de garde
+- Suivi des tâches liées au bébé
+- Communication et synchronisation
+- Expérience utilisateur
+- Sécurité et confidentialité
+- Statistiques 
+
 ## C. User Stories (ordonnées par priorité)
 
 
