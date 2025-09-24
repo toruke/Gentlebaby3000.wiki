@@ -8,16 +8,20 @@ La gestion des tours de garde permet d’organiser et de répartir les responsab
 Au préalable, les utilisateurs configurent l’application selon leur manière de gérer le déroulement des gardes, ainsi que les tâches à effectuer sous forme de modes de garde différents.
 
 Quatre modes sont proposés :
-•	Mode bas-âge 
-•	Mode plus âgé
-•	Mode malade 
-•	Mode personnalisé
+
+• Mode bas-âge 
+
+• Mode plus âgé
+
+• Mode malade
+ 
+• Mode personnalisé
 
 **Le déroulement d’un tour se fait de la manière suivante :**
 L’utilisateur reçoit une alerte pour confirmer qu’il prend son tour, soit via une notification, soit déclenchée par les pleurs du bébé.
 Chaque utilisateur sait donc clairement à quel moment il doit intervenir. Lors de la configuration, il est défini qui surveille le bébé et à quel moment, ce qui évite que les autres soient dérangés inutilement. Ainsi, seul l’utilisateur en charge reçoit les notifications et les pleurs du bébé sur son babyphone. 
 
-**Il peut y avoir des cas d'exceptions qui s'y présente : **
+**Il peut y avoir des cas d'exceptions qui s'y présente :**
 Par exemple, Si l’utilisateur ne répond pas à sa notification alors le relais est transmis à la personne suivante. Ou, Si l’utilisateur est absent et n’a pas confirmé son relais, alors, une autre personne prend automatiquement la garde.
 
 Cette manière de faire  permet d’éviter les confusions, comme deux personnes qui surveillent en même temps ou, un relais oublié.
@@ -28,8 +32,9 @@ En pratique, voici comment cela se passe à la fois sur la page de gestion et su
 
 La page web est le centre de gestion et de planification des tours de garde.
 Pour l'organisation des tours de garde, il y a un planning interactif. 
-**Planning interactif : **
+**Planning interactif**
 Le planning permet de définir le mode utilisé, les tâches à effectuer et les créneaux de garde (par exemple : le lundi de 00h à 2h, Julie s'occupe de la garde et de 2h-> 4h c'est Lucas qui s'en occupe). De plus, chaque utilisateur a la possibilité d’ajouter, modifier ou supprimer son créneau en fonction de ses disponibilités.
+
 **Prise de relais**
 Lorsque son tour arrive, l’utilisateur reçoit une alerte (selon le mode configuré) ou bien est notifié suite aux pleurs du bébé.
 Celui-ci confirme sa prise de relais, sur l'interface.
