@@ -1,19 +1,39 @@
 # 1. Client
 
 ## A. Description du client
+
 ### **Nom du client :**
  Vroman Marie-Noël 
 
 ### **Description du client :** 
  Madame Vroman est une enseignante de la Haute Ecole Ephec , elle y enseigne différents cours dans le domaine de l'informatique. Professionnel en Java, réseau et en administration réseau, elle à su prouver son expertise durant ses nombreuse années de services au sein de l'Ephec.
 
-### **Besoin du client :** 
+### Besoin du client
 
-Le client à une fille qui est parent d'un bébé d'a peine quelques mois et au quotidien elle doivent s'occuper du bébé, donner le biberon, changer sa couche, être présent et ce même durant la nuit. Les deux mamans se retrouvent alors à devoir faire la garde du bébé en alterné durant la nuit, ce qui les obliges à interrompre leurs cycles de sommeil. Dans ces cas là elles doivent alors vérifier si l'une ou l'autre s'en est déjà occupé,  notamment si le biberon à été donné à l'heure éxigé ou alors se lever d'urgence quand elles entendent le bébé pleurer. Elles doivent alors se passer le mot par messages pour cela et donc de chacune devoir se réveiller et checker le téléphone pour vérifier que l'un des intervenant à bien été s'occuper du bébé, ce qui n'est pas pratique et fatiguant pour les deux. Madame Vroman voudrait un système qui permette d'être alerter si le bébé pleure, d'informer les différents intervenant à tour de rôle permettant ainsi d'optimiser leurs nuit sans devoir réveiller les deux mais juste une des partie intervenantes.
+Madame Vroman a une fille, jeune maman d’un bébé de quelques mois. Avec sa conjointe, elles doivent gérer les soins quotidiens : donner le biberon, changer la couche, rassurer l’enfant, y compris durant la nuit.  
+
+Actuellement, elles se relaient pour s’occuper du bébé la nuit, mais ce système les oblige à interrompre leur sommeil à tour de rôle. À chaque réveil du bébé, elles doivent vérifier si l’autre s’en est déjà occupée, si le biberon a été donné à l’heure prévue, ou encore se lever en urgence dès qu’elles entendent les pleurs. Pour coordonner cela, elles s’envoient des messages, ce qui entraîne que chacune doit se réveiller pour consulter son téléphone, rendant leurs nuits encore plus fatigantes et désorganisées.  
+
+#### Objectifs
+
+Madame Vroman souhaiterait donc un système qui :  
+
+- Détecte automatiquement lorsque le bébé pleure.  
+- Alerte uniquement la personne de garde prévue (et non les deux).  
+- Facilite le suivi des actions effectuées (biberon donné, couche changée, etc.).  
+
+#### Finalité
+
+L’objectif est d’optimiser la gestion des nuits afin de préserver le sommeil de chacune et de simplifier l’organisation des soins apportés au bébé.
 
 ## B. Description des utilisateurs cibles
 
-Toute personnes en possession d'un enfant en bas âge pourrait être amené à vouloir utilisé un tel système il est pas évident notamment pour des jeunes parents de se retrouver à voire son quotidien changé afin de maintenir en bonne santé une si petite vie. Devoir s'occuper d'un enfant n'est clairement pas une mince affaire et requiert toute l'attention de ses tuteurs. Il faut être armé de beaucoup d'amour, de temps et surtout de patience et il est évident que la santé des autres passe avant par la sienne, il est important pour les tuteurs d'être en pleine capacité de leur moyen, la tension constante fait monté le niveau de stress, fais qu'on se fatigue plus vite et elle s'accumule, ce qui peut donné cours à des erreurs au quotidien, un tel outils permettrait alors d'organisé et d'optimisé la gestion du bébé plus efficacement.
+Le système s’adresse principalement à toute personne ayant la responsabilité d’un enfant en bas âge.  
+Il n’est pas toujours évident, en particulier pour de jeunes parents, de s’adapter aux changements du quotidien liés à la prise en charge d’un nourrisson.  
+
+S’occuper d’un bébé demande une attention constante, beaucoup de temps, d’amour et de patience. Les parents ou tuteurs doivent être en pleine capacité de leurs moyens, mais la fatigue, le manque de sommeil et le stress accumulé peuvent rapidement entraîner des erreurs ou un épuisement physique et mental.  
+
+Un tel outil viserait donc à **alléger cette charge**, en permettant d’organiser et d’optimiser la gestion des soins apportés au bébé, afin d’améliorer le bien-être des parents tout en garantissant celui de l’enfant.
 
 ## C. Liste des réunions avec le client
 - Liste des questions préparées
@@ -24,6 +44,6 @@ Toute personnes en possession d'un enfant en bas âge pourrait être amené à v
 
 | Date       | Sujet de la réunion | Démo présentée                | Avis du client | Suggestions du client | Avis négatifs / Points à améliorer | Autres remarques |
 |------------|---------------------|-------------------------------|----------------|-----------------------|------------------------------------|-----------------|
-| 2025-09-24 | Premier contacte avec le client | Prise en charge du problème du client | ---- |----- | ----- | ----- |
+| 2025-09-24 | Premier contacte avec le client | Prise en charge du problème du client | ---- |---- | ---- | ---- |
 |            |                     |                               |                |                       |                                    |                 |
 |            |                     |                               |                |                       |                                    |                 |
