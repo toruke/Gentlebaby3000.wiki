@@ -8,7 +8,7 @@
 
 ## B. Liste des Epic
 
-### 1. Gestion des tours de garde
+### [1. Gestion des tours de garde](https://github.com/toruke/Gentlebaby3000/wiki/EPIC-:-Gestion-des-tours-de-garde)
 
 Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que d'avoir un suivi (notifications).
 
