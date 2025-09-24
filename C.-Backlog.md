@@ -8,12 +8,29 @@
 
 ## B. Liste des Epic
 
-- Gestion des tours de garde
-- Suivi des tâches liées au bébé
-- Communication et synchronisation
-- Expérience utilisateur
-- Sécurité et confidentialité
-- Statistiques 
+### Gestion des tours de garde
+
+Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que d'avoir un suivi (notifications).
+
+### Suivi des tâches liées au bébé
+
+Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, caca (s/o Hassan), etc.).
+
+### Communication et synchronisation
+
+Faciliter la communication entre les utilisateurs pendant et après le tour de garde.
+
+### Expérience utilisateur
+
+Design de l'application qui doit être intuitive, personnalisable et utile.
+
+### Sécurité et confidentialité
+
+Garantir que les données stockées sont sécurisées, et conforme aux lois
+
+### Statistiques 
+
+Fournir un historique des données
 
 ## C. User Stories (ordonnées par priorité)
 
