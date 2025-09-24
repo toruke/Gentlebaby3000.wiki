@@ -34,7 +34,7 @@ La page web est le centre de gestion et de planification des tours de garde.
 Pour l'organisation des tours de garde, il y a un planning interactif. 
 
 **Planning interactif**
-Le planning permet de définir le mode utilisé, les tâches à effectuer et les créneaux de garde (par exemple : le lundi de 00h à 2h, Julie s'occupe de la garde et de 2h-> 4h c'est Lucas qui s'en occupe). De plus, chaque utilisateur a la possibilité d’ajouter, modifier ou supprimer son créneau en fonction de ses disponibilités.
+Le planning permet de définir le mode utilisé, les tâches à effectuer et les créneaux de garde (par exemple : le lundi de 00h à 2h, Julie s'occupe de la garde et de 2h à 4h c'est Lucas qui s'en occupe). De plus, chaque utilisateur a la possibilité d’ajouter, modifier ou supprimer son créneau en fonction de ses disponibilités.
 
 **Prise de relais**
 Lorsque son tour arrive, l’utilisateur reçoit une alerte (selon le mode configuré) ou bien est notifié suite aux pleurs du bébé.
