@@ -1,5 +1,5 @@
 
-### A. [Home](https://github.com/toruke/Gentlebaby3000/wiki)
+### [A. Home](https://github.com/toruke/Gentlebaby3000/wiki)
 ### B. Résumé Des Activités
 ### C. Application
 ### [D. Gestionnaire de sources](https://github.com/toruke/Gentlebaby3000/wiki/Q.-Ressources)
