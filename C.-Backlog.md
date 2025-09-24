@@ -1,8 +1,10 @@
 # 3. Backlog
 ## A. Types d'utilisateurs
 
+- Administrateur
 - Nounou
 - Dormeur
+- Bébé
 
 ## B. Liste des Epic
 
