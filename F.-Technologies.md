@@ -3,11 +3,12 @@
 - Intérêt, justification du choix
 - Comparaison avec alternatives (tableaux possibles)
 
+Comme nous allons réaliser une application mobile, nous avons comparé différentes méthodes pour réaliser un frontend sur mobile et la solution la plus pratique et optimisée serait 💥 ** React Native ** 💥  pour le frontend car cela permet d'utiliser React pour créer une application mobile sans devoir refaire l'application sur l'une ou l'autre plateforme comme avec Swift (iOS) et Kotlin (Android).
 
-React native car cela permet d'utiliser react pour crée une application mobile sans devoir refaire l'application sur l'un ou l'autre platform comme avec  Swift (iOS) et Kotlin (Android) il y a aussi ionic qui pourrais etre intéressant a utiliser 
+Pour l'API, plusieurs choix se présentent devant nous. Vu notre expérience en JavaScript, nous allons nous tourner vers 💥 ** Express.js ** 💥 qui sera une bonne solution pour atteindre la base de données de manière relativement rapide.
 
+Pour ce qui est de la base de données, nous hésitons entre ⁉️ ** MySQL et PostgreSQL ** ⁉️ .
 
-
-
+:construction:TODO:construction: : revérifier les technologies choisi
 
 [ressource](https://archive.ph/rRy6y)
