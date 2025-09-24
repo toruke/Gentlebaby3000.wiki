@@ -15,6 +15,7 @@ Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que 
 ### 2. Suivi des tâches liées au bébé
 
 Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, caca (s/o Hassan), etc.).
+Dans cette EPIC, on s'occupe de la création d'une liste de tâche par tour de garde, avec possibilité de cocher les tâches lorsqu'on les a réalisées (avec l'heure à laquelle cela a été fait). On va également faire en sorte qu'il y ait une alerte si une tâche est à faire. On va aussi s'occuper de gérer les différents mode.
 
 ### 3. Communication et synchronisation
 
