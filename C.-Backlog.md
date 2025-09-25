@@ -1,10 +1,17 @@
 # 3. Backlog
 ## A. Types d'utilisateurs
 
-- Administrateur
-- Tuteur
-- Membre
-- Enfant
+### Administrateur 
+   **Rôle/Fonction :** Gère la plateforme technique (maintenance, serveurs, support général) et garantit le bon fonctionnement de l'application pour toutes les familles. N'a pas accès aux données personnelles des utilisateurs.
+
+### Tuteur/Tutrice 
+   **Rôle/Fonction :** Parent principal qui configure et administre le cercle familial. C'est lui qui crée le compte, invite les membres, désigne les responsables de garde et paramètre les alertes.
+
+### Membre
+   **Rôle/Fonction  :** Personne invitée par le Tuteur (second parent, nounou, famille, proche). Reçoit les alertes selon les règles définies par le Tuteur et peut signaler ses interventions. droits limités.
+
+### Enfant
+   **Rôle/Fonction  :** Utilisateur passif au centre du dispositif.Son profil contient ses données (sons, historique). Les paramètres sont adaptés à son âge et sa santé via les modes de fonctionnement.
 
 ## B. Liste des Epics
 
