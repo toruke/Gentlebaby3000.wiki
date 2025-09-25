@@ -2,41 +2,31 @@
 ## A. Types d'utilisateurs
 
 - Administrateur
-- Nounou
-- Dormeur
-- Bébé
+- Tuteur
+- Membre
+- Enfant
 
-## B. Liste des Epic
+## B. Liste des Epics
 
 ### [1. Gestion des tours de garde](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Gestion-des-tours-de-garde)
-
 Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que d'avoir un suivi (notifications).
 
 ### [2. Suivi des tâches liées au bébé](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Suivi-des-tâches-liées-au-bébé)
-
 Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, couche, etc.).
 
-
 ### 3. Communication et synchronisation
-
 Faciliter la communication entre les utilisateurs pendant et après le tour de garde.
 
 ### [4. Expérience utilisateur](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Expérience-Utilisateur)
-
 Design de l'application qui doit être intuitive, personnalisable et utile.
 
 ### [5. Sécurité et confidentialité](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Sécurité-et-Confidentialité)
-
 Garantir que les données stockées sont sécurisées, et conforme aux lois
 
 ### 6. Statistiques 
-
 Fournir un historique des données
 
 ## C. User Stories (ordonnées par priorité)
-
-
----
 
 ### Modèle de User Story (US)
 
