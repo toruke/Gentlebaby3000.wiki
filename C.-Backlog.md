@@ -25,7 +25,7 @@ Faciliter la communication entre les utilisateurs pendant et après le tour de g
 
 Design de l'application qui doit être intuitive, personnalisable et utile.
 
-### 5. Sécurité et confidentialité
+### [5. Sécurité et confidentialité](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Sécurité-et-Confidentialité)
 
 Garantir que les données stockées sont sécurisées, et conforme aux lois
 
