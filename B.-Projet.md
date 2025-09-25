@@ -1,6 +1,6 @@
 # 2. Projet
 ## A. Description textuelle complète
-Notre projet permettrait aux parents d’être toujours alertés lorsque leur bébé pleure. Pour cela, on créera un babyphone émetteur qui restera dans la chambre du bébé, ainsi qu’au minimum deux babyphones récepteurs pour les responsables de l’enfant.
+Notre projet permettrait aux parents d’être toujours alertés lorsque leur bébé pleure. Pour cela, on créera un babyphone récepteur qui restera dans la chambre du bébé, ainsi qu’au minimum deux babyphones émetteur pour les responsables de l’enfant.
 
 Le projet mettra en place une gestion de la garde de l’enfant. Le parent de garde sera prévenu seulement quand le bébé pleure (et non pour des gazouillis) sur son propre babyphone. Lorsque ce parent entend les pleurs, il pourra appuyer sur un bouton servant d’accusé de réception. Si aucune réponse n’est donnée, l’alerte sera alors transmise à l’autre parent. 
 
