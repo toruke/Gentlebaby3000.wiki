@@ -26,9 +26,9 @@ Par exemple, Si l’utilisateur ne répond pas à sa notification alors le relai
 
 Cette manière de faire  permet d’éviter les confusions, comme deux personnes qui surveillent en même temps ou, un relais oublié.
 
-En pratique, voici comment cela se passe à la fois sur la page de gestion et sur le babyphone.
+En pratique, voici comment cela se passe à la fois sur l’application et sur le babyphone.
  
-### Page Web
+### Application 
 
 La page web est le centre de gestion et de planification des tours de garde.
 Pour l'organisation des tours de garde, il y a un planning interactif. 
