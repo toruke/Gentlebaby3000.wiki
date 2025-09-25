@@ -12,7 +12,7 @@
 
 Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que d'avoir un suivi (notifications).
 
-### [2. Suivi des tâches liées au bébé]()
+### [2. Suivi des tâches liées au bébé](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Suivi-des-tâches-liées-au-bébé)
 
 Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, couche, etc.).
 
