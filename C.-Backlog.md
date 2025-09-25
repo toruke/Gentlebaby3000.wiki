@@ -14,7 +14,7 @@ Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que 
 
 ### [2. Suivi des tâches liées au bébé]()
 
-Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, caca (s/o Hassan), etc.).
+Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, couche, etc.).
 
 
 ### 3. Communication et synchronisation
