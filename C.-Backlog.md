@@ -19,7 +19,7 @@
 
 Établir le socle sécurisé de l'application en permettant la création et l'administration du cercle familial, ainsi que l'association et la gestion des babyphones émetteurs et récepteurs.
 
-### [1. Gestion des tours de garde](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Gestion-des-tours-de-garde)
+### [2. Planification et suivi des tours de garde](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Planification-et-Suivi-des-Tours-de-Garde)
 Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que d'avoir un suivi (notifications).
 
 ### [2. Suivi des tâches liées au bébé](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Suivi-des-tâches-liées-au-bébé)
