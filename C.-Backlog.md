@@ -32,14 +32,17 @@ Fournir un historique des données
 
 Ces aspects doivent être intégrés comme des contraintes de qualité dans les User Stories des Epics principales.
 
-### [ UI/UX - Expérience utilisateur et Interface Utilisateur ](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Expérience-Utilisateur)
+### [UI/UX - Expérience utilisateur et Interface Utilisateur ](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Expérience-Utilisateur)
 Design de l'application qui doit être intuitive, personnalisable et utile.
 
 ### [Sécurité et confidentialité](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Sécurité-et-Confidentialité)
 Garantir que les données stockées sont sécurisées, et conforme aux lois
 
+## D. Epics Techniques 
 
-## D. User Stories (ordonnées par priorité)
+### [Conception Matérielle et Communication des Appareils](https://github.com/toruke/Gentlebaby3000/wiki/D.-EPIC-Technique-:-Conception-Matérielle-et-Communication-des-Appareils)
+
+## E. User Stories (ordonnées par priorité)
 
 ### Modèle de User Story (US)
 
@@ -53,7 +56,7 @@ Garantir que les données stockées sont sécurisées, et conforme aux lois
 [Description claire et complète de la User Story]  
 
 
-#### Critères d’acceptation (Definition of Done) idéalement sous forme de scénarios
+#### Critères d’acceptation (Définition of Done) idéalement sous forme de scénarios
 
 #### Préparation avant Sprint Planning
 #### Analyse technique
