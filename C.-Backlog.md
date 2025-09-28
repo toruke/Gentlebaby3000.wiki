@@ -15,7 +15,7 @@
 
 ## B. Liste des Epics
 
-### [1. Gestion du Compte et de la Famille]()
+### [1. Gestion du Compte et de la Famille](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Gestion-du-Compte-et-de-la-Famille)
 
 Établir le socle sécurisé de l'application en permettant la création et l'administration du cercle familial, ainsi que l'association et la gestion des babyphones émetteurs et récepteurs.
 
