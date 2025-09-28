@@ -133,3 +133,91 @@ Tout utilisateur inscrit peut se déconnecter de manière sécurisée.
 
 ### Priorité : Elevée
 
+## US-107 – Invitation de Membres
+
+En tant que tuteur, je veux pouvoir inviter d’autres personnes à rejoindre la famille, afin de partager la garde du bébé et l’accès à l’application.
+
+### Description
+
+Le tuteur peut inviter des membres (ex : autre parent, proche) via l’adresse mail.
+
+### Critères d’acceptation
+
+* Invitation envoyée avec succès : Le tuteur étant connecté, saisit le mail de la personne à inviter et un lien d’invitation lui est envoyé (durée 2h).
+
+### Analyse technique
+
+* Service d'envoi d'emails transactionnels
+* Génération de tokens d'invitation uniques
+* Gestion état des invitations (pending/accepted/expired)
+* Validation des doublons côté backend
+
+### Décomposition en sous-tâches
+
+1.	Interface gestion des invitations
+2.	API POST /api/family/invitations
+3.	Service d'envoi d'email
+4.	Template email d'invitation
+5.	API annulation d'invitation
+
+### Priorité : Elevée
+
+## US-108 – Acceptation d’invitation et association d’un émetteur
+
+En tant que personne invitée, je veux accepter l’invitation, créer mon compte et jumeler mon babyphone émetteur, afin de rejoindre la famille et de connecter mon appareil au système.
+
+### Description 
+
+Un utilisateur invité par un tuteur peut accepter une invitation, s’inscrire et jumeler son babyphone émetteur.
+
+### Critères d’acceptation
+
+* Invitation acceptée : La personne a reçu un lien d’invitation, et quand elle clique dessus, elle sait se créer un compte. Elle rejoint alors la famille comme membre.
+* Invitation refusée : La personne a reçu une invitation, mais elle la refuse ou l’ignore, alors elle n’apparaît pas dans la famille.
+* Jumelage émetteur réussi : Le membre nouvellement inscrit et connecté, il saisit le numéro de série de son babyphone émetteur, et il est associé à son profil utilisateur.
+
+### Analyse technique
+
+* Validation token d'invitation
+* Création compte avec contrainte d'email correspondant
+* Attribution automatique du rôle Membre
+* Jumelage spécifique aux appareils émetteurs
+
+### Décomposition en sous-tâches
+
+1.	Page d'acceptation d'invitation
+2.	API validation token invitation
+3.	Formulaire inscription invité
+4.	Processus jumelage émetteur
+
+### Priorité : Elevée
+
+## US-109 – Gestion des rôles et des appareils
+En tant que tuteur, je veux pouvoir gérer et modifier les rôles des membres, ainsi que voir les appareils émetteurs associés, afin de garder le contrôle sur la famille et les appareils.
+
+### Description
+
+Le tuteur peut changer les rôles (Tuteur/Membre) et consulter la liste des appareils connectés. Mais un membre ne peut pas supprimer une famille ni un babyphone récepteur.
+
+### Critères d’acceptation 
+
+* Consultation des rôles et appareils : Le tuteur connecté, peut accéder à la gestion de la famille, et voir la liste des membres, leurs rôles et leurs appareils émetteurs.
+* Modification de rôle par un tuteur : Un tuteur peut changer le rôle d’un membre (ex. Tuteur secondaire), la modification sera alors enregistrée et appliquée.
+* Restriction pour un Membre : Quand un membre tente de modifier les rôles, l’application refuse et affiche une erreur.
+
+### Analyse technique
+
+* Système de rôles et permissions en backend
+* Middleware de vérification des permissions
+* API de modification des rôles
+* Propagation des changements de permissions
+
+### Décomposition en sous-tâches
+
+1.	Interface gestion des membres (Tuteur seulement)
+2.	API modification rôles
+3.	Middleware de permissions
+4.	Service de révocation de membre
+5.	Tests de sécurité des permissions
+
+### Priorité : Moyenne
