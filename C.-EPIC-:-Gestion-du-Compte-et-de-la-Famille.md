@@ -26,3 +26,110 @@ Le processus commence lorsqu'un **Tuteur** crée le compte, le noyau familial, e
 *   **Multi appareils (applications) :** Un utilisateur peut être connecté simultanément sur plusieurs applications mobiles/web avec le même compte.
 *   **Révocations d'accès :** Le Tuteur peut retirer un Membre de la famille, **désactivant ainsi son babyphone émetteur** du système.
 
+---
+
+## US-101 – Inscription tuteur 
+
+En tant que nouvel utilisateur, je veux pouvoir créer un compte afin de contrôler mon accès à l’application et de devenir tuteur d’une nouvelle famille.
+
+### Description
+
+L’utilisateur doit pouvoir s’inscrire à l’application. Il doit rentrer son nom, adresse mail et mot de passe. Le premier inscrit doit saisir le numéro de série du babyphone pour devenir tuteur. Les autres utilisateurs rejoignent l’application via un lien d’invitation fourni par le tuteur.
+
+### Critères d’acceptation 
+
+* **Inscription réussie** : Vu qu’aucun compte n’existe pour la famille, l’utilisateur saisit son nom, adresse mail, un mot de passe valide. Alors le compte est créé, il devient tuteur et un identifiant familial unique est généré.
+* **Email non conforme** : L’utilisateur tente de s’inscrire, mais l’adresse mail est soit déjà associée à un compte ou soit qu’elle n’est pas valide (pas @) alors l’application affiche un message d’erreur. 
+* **Mot de passe non conforme** : L’utilisateur saisit un mot de passe trop faible (moins de 8 caractères, pas de majuscule ou pas de chiffre), alors l’application affiche un message d’erreur. 
+
+### Analyse technique
+* Backend : API d'inscription avec génération de token JWT
+* Base de données : schéma Utilisateur, Famille, ProfilEnfant
+* Sécurité : hashage mot de passe (bcrypt)
+* Validation email côté backend
+
+### Décomposition en sous-tâches
+1.	Interface formulaire d'inscription
+2.	API POST /api/auth/register
+3.	Service de création de famille
+
+### Priorité : Elevée
+
+
+## US-102 – Création profil de l’enfant
+
+En tant que tuteur je peux créer un profil de mon enfant afin de le relier à mon compte.
+
+### Description
+
+L’utilisateur doit pouvoir renseigner les informations de son enfant (prénom, nom, date de naissance, genre (M-F-X))
+
+### Critères d’acceptation
+
+* **Création du profil réussie** : En tant que tuteur, je sais rentrer les données de mon enfant alors son profil apparait dans mon compte.
+* **Date de naissance non conforme** : Lorsque je rentre la date de naissance, celle-ci n’est pas valide (jj/mm/yyyy).
+
+### Priorité : Elevée
+
+## US-103 – Association du babyphone récepteur (Bébé)
+
+En tant que tuteur, je veux jumeler un babyphone récepteur au profil de mon enfant, afin de connecter l’appareil au système et d'assurer la surveillance.
+
+### Description :
+
+Le tuteur peut jumeler un babyphone récepteur de manière sécurisée à un profil Enfant à partir du numéro de série (6 chiffres).
+
+### Critères d’acceptation :
+
+* **Association réussie** : Étant donné qu’un babyphone récepteur est disponible, le tuteur saisit son numéro de série et valide l’association. L’appareil est alors lié au profil de l’enfant et apparaît dans la liste des appareils. L'appareil confirme aussi le jumelage réussi (LED verte fixe).
+* **Numéro de série invalide** : Lorsque le tuteur souhaite associer un appareil, et que le numéro de série est inexistant ou erroné, alors l’application affiche un message d’erreur.
+
+### Analyse technique
+
+* Protocole de jumelage sécurisé 
+* Communication appli → récepteur via Wi-Fi/BLE
+* Stockage identifiant unique du récepteur en base
+* Gestion état de connexion de l'appareil
+
+### Décomposition en sous-tâches
+1.	Interface de jumelage avec code manuel
+2.	API de génération de codes de jumelage
+3.	Endpoint de confirmation du récepteur
+4.	Interface liste des appareils
+
+### Priorité : Elevée
+
+## US-104 – Gestion multi-bébés
+
+En tant que tuteur, je veux pouvoir créer plusieurs profils enfant, afin de gérer plusieurs babyphones récepteurs si ma famille a plusieurs enfants.
+
+### Description
+
+Le Tuteur peut gérer plusieurs profils d’enfants, chacun lié à un babyphone récepteur distinct.
+
+### Critères d’acceptation
+
+* **Ajout d’un nouvel enfant** : Le tuteur ayant déjà un enfant configuré, sait cliquer sur  “Ajouter un enfant” et rentrer ses informations, et le profil du nouvel enfant est créé et un babyphone récepteur peut lui être associé.
+
+### Priorité : Faible
+
+## US-105 – Connexion
+
+En tant qu’utilisateur inscrit, je veux pouvoir me connecter afin de sécuriser mon accès et de protéger mes données.
+### Description 
+Tout utilisateur inscrit peut se connecter de manière sécurisée.
+### Critères d’acceptation
+* Connexion réussie : Un utilisateur qui possède un compte valide, sait saisir ses identifiants, et se retrouve connecté à son espace personnel.
+* Identifiants incorrects : Un utilisateur tente de se connecter, mais saisit un email ou mot de passe incorrect, alors un message d’erreur apparaît.
+### Priorité : Elevée
+
+## US-106 – Déconnexion
+
+En tant qu’utilisateur inscrit, je veux pouvoir me déconnecter, afin de sécuriser mon accès et de protéger mes données.
+### Description
+Tout utilisateur inscrit peut se déconnecter de manière sécurisée.
+### Critères d’acceptation 
+* Déconnexion réussie : Un utilisateur qui est connecté, sait cliquer sur “Se déconnecter”, et il est déconnecté et redirigé vers l’écran de connexion.
+
+### Priorité : Elevée
+
