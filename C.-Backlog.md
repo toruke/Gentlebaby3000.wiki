@@ -28,7 +28,7 @@ Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit en
 ### 4. Reporting et Statistiques 
 Fournir un historique des données
 
-## Epics Non-fonctionel 
+## C. Epics Non-fonctionel 
 
 Ces aspects doivent être intégrés comme des contraintes de qualité dans les User Stories des Epics principales.
 
@@ -39,7 +39,7 @@ Design de l'application qui doit être intuitive, personnalisable et utile.
 Garantir que les données stockées sont sécurisées, et conforme aux lois
 
 
-## C. User Stories (ordonnées par priorité)
+## D. User Stories (ordonnées par priorité)
 
 ### Modèle de User Story (US)
 
