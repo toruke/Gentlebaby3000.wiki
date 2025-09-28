@@ -15,6 +15,10 @@
 
 ## B. Liste des Epics
 
+### [1. Gestion du Compte et de la Famille]()
+
+Établir le socle sécurisé de l'application en permettant la création et l'administration du cercle familial, ainsi que l'association et la gestion des babyphones émetteurs et récepteurs.
+
 ### [1. Gestion des tours de garde](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Gestion-des-tours-de-garde)
 Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que d'avoir un suivi (notifications).
 
