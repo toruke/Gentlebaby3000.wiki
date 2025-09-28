@@ -1,6 +1,3 @@
-## **Objectif**
-Garantir une organisation fluide et sans faille de la surveillance du bébé, en offrant deux modes de fonctionnement distincts : un **mode relais** simple et automatique pour une utilisation immédiate, et un **mode planifié** pour une organisation anticipée et rigoureuse. Ce système vise à éliminer les confusions et les oublis, en s'assurant qu'une personne est toujours clairement désignée comme responsable.
-
 ## **Description**
 Cette Epic couvre l'ensemble du processus de garde. Le système fonctionne par défaut en **mode relais** dès l'activation, assurant une prise en charge basique sans configuration. Les parents peuvent ensuite configurer un emploi du temps précis pour basculer en **mode planifié**. Les deux modes s'appuient sur un système intelligent de notifications et de relais automatiques pour garantir une passation de responsabilités fiable.
 
@@ -28,3 +25,5 @@ Cette fonctionnalité est commune aux deux modes et assure la coordination en te
 Système de secours critique pour garantir une réponse toujours apportée au bébé.
 *   **Escalade Automatique :** Si la personne responsable (quel que soit le mode) ne répond pas à une alerte dans un délai configuré, le relais est automatiquement transféré à la personne suivante, qui est immédiatement alertée.
 
+## **Objectif**
+Garantir une organisation fluide et sans faille de la surveillance du bébé, en offrant deux modes de fonctionnement distincts : un **mode relais** simple et automatique pour une utilisation immédiate, et un **mode planifié** pour une organisation anticipée et rigoureuse. Ce système vise à éliminer les confusions et les oublis, en s'assurant qu'une personne est toujours clairement désignée comme responsable.
