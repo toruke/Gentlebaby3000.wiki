@@ -6,10 +6,6 @@ Le gestionnaire de tâches permet aux **Tuteurs et Membres** de suivre en temps 
 - **Liste des tâches par tour de garde** : Chaque **Membres** dispose d’une liste des tâches à accomplir, avec la possibilité de cocher celles réalisées. L’heure de la prochaine occurrence est calculée automatiquement (ex. : si un biberon est donné à 18h avec un intervalle de 3h, le prochain est planifié à 21h).
 - **Alertes intelligentes** : Si une tâche n’est pas validée dans un délai défini (configurable), une alerte est envoyée au parent de garde, puis relayée à l’autre parent en cas d’absence de réponse.
 
-### **Exceptions :**
-- Si une tâche critique (par exemple donner le biberon) n’est pas validée, le système alerte immédiatement le parent de garde, puis le second parent si nécessaire.
-- En cas de modification des tâches, l’application propose de notifier l’autre parent.
-
 ## Application
 L’application centralise la gestion des tâches et leur suivi.
 
