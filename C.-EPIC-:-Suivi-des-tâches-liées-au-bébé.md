@@ -1,9 +1,9 @@
 ## Description
-Le gestionnaire de tâches permet aux parents de suivre en temps réel les actions effectuées pour le bébé (biberon, change, sieste, etc.) et d’être alertés si une tâche importante est en retard ou oubliée. Chaque tâche récurrente (ex. : biberon toutes les 3 heures) est automatiquement reprogrammée après validation, en fonction des intervalles configurés. Ce système garantit une continuité des soins et une communication transparente entre les parents, surtout lors des relais de garde.
+Le gestionnaire de tâches permet aux **Tuteurs et Membres** de suivre en temps réel les actions effectuées pour le **bébé** (biberon, change, sieste, etc.) et d’être alertés si une tâche importante est en retard ou oubliée. Chaque tâche récurrente (ex. : biberon toutes les 3 heures) est automatiquement reprogrammée après validation, en fonction des intervalles configurés. Ce système garantit une continuité des soins et une communication transparente entre les **Membres**, surtout lors des relais de garde.
 
 ### **Fonctionnalités principales :**
 
-- **Liste des tâches par tour de garde** : Chaque parent dispose d’une liste des tâches à accomplir, avec la possibilité de cocher celles réalisées. L’heure de la prochaine occurrence est calculée automatiquement (ex. : si un biberon est donné à 18h avec un intervalle de 3h, le prochain est planifié à 21h).
+- **Liste des tâches par tour de garde** : Chaque **Membres** dispose d’une liste des tâches à accomplir, avec la possibilité de cocher celles réalisées. L’heure de la prochaine occurrence est calculée automatiquement (ex. : si un biberon est donné à 18h avec un intervalle de 3h, le prochain est planifié à 21h).
 - **Alertes intelligentes** : Si une tâche n’est pas validée dans un délai défini (configurable), une alerte est envoyée au parent de garde, puis relayée à l’autre parent en cas d’absence de réponse.
 
 ### **Exceptions :**
@@ -29,7 +29,7 @@ L’application centralise la gestion des tâches et leur suivi.
 Centraliser et suivre les tâches liées aux soins du bébé, en permettant aux parents de noter, consulter et gérer les actions réalisées pendant chaque tour de garde. Le système propose une planification automatique des tâches récurrentes (ex. : biberons, changes) en fonction d’intervalles prédéfinis, pour éviter les oublis et optimiser l’organisation.
 
 
-- **Génération automatique des tâches** basée sur la configuration de l'Epic 1 et le tour de garde en cours.
+- **Génération automatique des tâches** basée sur la configuration de la gestion du compte et le tour de garde en cours.
 - **Interface de suivi ("checklist")** pour valider les activités (biberon, change, sieste, médicament...).
 - **Recalcul automatique** des prochaines occurrences après validation.
 - **Alertes pour les tâches critiques** non validées (ex: biberon en retard).
