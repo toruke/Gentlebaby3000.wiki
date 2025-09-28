@@ -1,7 +1,6 @@
 # 7. Méthodologie
-## A. Bonnes pratiques, outils de communication, sécurité
-## B. Organisation du code et linter
-# C. Utilisation de Git
+# A. Bonnes pratiques, outils de communication, sécurité
+# B. Organisation du code et linter
 # C. Utilisation de Git
 
 ## Explication
@@ -52,4 +51,4 @@ Une architecture plus complexe mais beaucoup plus structurée. Les développeurs
 Le choix dépend du contexte :
 - **GitHub Flow** : équipes agiles, projets simples, CI/CD robuste
 - **GitFlow** : projets complexes, équipes importantes, stabilité prioritaire
-## D. Organisation des échanges et rythme des réunions
+# D. Organisation des échanges et rythme des réunions
