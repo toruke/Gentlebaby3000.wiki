@@ -193,17 +193,15 @@ Un utilisateur invité par un tuteur peut accepter une invitation, s’inscrire 
 ### Priorité : Elevée
 
 ## US-109 – Gestion des rôles et des appareils
-En tant que tuteur, je veux pouvoir gérer et modifier les rôles des membres, ainsi que voir les appareils émetteurs associés, afin de garder le contrôle sur la famille et les appareils.
+En tant que tuteur, je veux pouvoir voir les rôles ainsi que les appareils émetteurs associés, afin de garder le contrôle sur la famille et les appareils.
 
 ### Description
 
-Le tuteur peut changer les rôles (Tuteur/Membre) et consulter la liste des appareils connectés. Mais un membre ne peut pas supprimer une famille ni un babyphone récepteur.
+Le tuteur peut consulter la liste des rôles et les appareils connectés. 
 
 ### Critères d’acceptation 
 
 * **Consultation des rôles et appareils** : Le tuteur connecté, peut accéder à la gestion de la famille, et voir la liste des membres, leurs rôles et leurs appareils émetteurs.
-* **Modification de rôle par un tuteur** : Un tuteur peut changer le rôle d’un membre (ex. Tuteur secondaire), la modification sera alors enregistrée et appliquée.
-* Restriction pour un Membre : Quand un membre tente de modifier les rôles, l’application refuse et affiche une erreur.
 
 ### Analyse technique
 
@@ -222,7 +220,18 @@ Le tuteur peut changer les rôles (Tuteur/Membre) et consulter la liste des appa
 
 ### Priorité : Moyenne
 
-## US-110 – Édition du profil utilisateur
+## US-110 – Modification des rôles 
+
+En tant que tuteur, je veux pouvoir modifier les rôles des membres afin de garder le contrôle sur la famille.
+### Description
+Le tuteur peut changer les rôles (Tuteur/Membre). Mais un membre ne peut pas supprimer une famille ni un babyphone récepteur.
+### Critères d’acceptation :
+Modification de rôle par un tuteur : Un tuteur peux changer le rôle d’un membre  (ex. Tuteur secondaire), la modification sera alors enregistrée et appliquée.
+Restriction pour un Membre : Quand un membre tente de modifier les rôles, l’application refuse et affiche une erreur.
+### Priorité : Moyenne
+
+
+## US-111 – Édition du profil utilisateur
 En tant qu’utilisateur, je veux modifier mes informations personnelles afin de garder mon profil à jour.
 ### Description
 Chaque utilisateur peut modifier son nom, son adresse mail et son mot de passe.
@@ -231,7 +240,7 @@ Chaque utilisateur peut modifier son nom, son adresse mail et son mot de passe.
 * **Erreur de saisie** : Un utilisateur saisit une donnée invalide (ex : email mal formaté, mot de passe invalide) quand il tente de sauvegarder, alors l’application affiche un message d’erreur.
 ### Priorité : Moyenne
 
-## US-111 – Gestion de l’appareil émetteur
+## US-112 – Gestion de l’appareil émetteur
 En tant qu’utilisateur, je veux voir le statut de mon babyphone émetteur et pouvoir le réinitialiser, afin de m’assurer qu’il fonctionne correctement.
 ### Description
 Chaque utilisateur peut contrôler l’état de son babyphone émetteur (en ligne, hors ligne).
@@ -240,7 +249,7 @@ Chaque utilisateur peut contrôler l’état de son babyphone émetteur (en lign
 * **Réinitialisation** : Un utilisateur rencontre un problème avec son émetteur quand il clique sur “Réinitialiser”, alors l’appareil est remis à zéro et prêt à être reconfiguré.
 ### Priorité : Moyenne
 
-## US-112 – Réinitialisation de mot de passe
+## US-113 – Réinitialisation de mot de passe
 En tant qu’utilisateur, je veux réinitialiser mon mot de passe si je l’ai oublié afin de retrouver l’accès à mon compte.
 ### Description
 Un utilisateur peut demander un email de réinitialisation et définir un nouveau mot de passe.
@@ -249,7 +258,7 @@ Un utilisateur peut demander un email de réinitialisation et définir un nouvea
 * **Réinitialisation réussie** : L’utilisateur clique sur le lien reçu par mail et il saisit un nouveau mot de passe conforme, alors son mot de passe est mis à jour et il peut se reconnecter.
 ### Priorité : Moyenne
 
-## US-113 – Multi appareils (applications)
+## US-114 – Multi appareils (applications)
 
 En tant qu’utilisateur, je veux pouvoir être connecté sur plusieurs appareils afin de accéder à mon compte depuis différents supports (mobile, tablette, web).
 ### Description
@@ -259,7 +268,7 @@ Un même compte peut être utilisé en simultané sur plusieurs applications.
 * **Synchronisation des données** : Un utilisateur est connecté sur plusieurs appareils et quand une donnée est modifiée (ex : profil, appareil), alors le changement est visible sur tous les appareils.
 ### Priorité : Faible
 
-## US-114 – Révocation d’accès
+## US-115 – Révocation d’accès
 
 En tant que tuteur, je veux pouvoir retirer un membre de la famille afin de désactiver son accès et son babyphone émetteur associé.
 ### Description
