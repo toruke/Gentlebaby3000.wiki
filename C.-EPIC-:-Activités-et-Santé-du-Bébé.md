@@ -37,7 +37,7 @@ Centraliser et suivre les tâches liées aux soins du bébé, en permettant aux 
 
 ### **US-301 - Ajouter une tâche**
 **Informations générales**
-- **Code unique :** US-SB-01
+- **Code unique :** US-301
 - **Titre :** Ajouter des tâches de soins pour le bébé
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Élevée
@@ -74,7 +74,7 @@ On veut pouvoir ajouter des taches avec les paramètre nom, logo et membres asso
 
 ### **US-302 - Modifier une tâche**
 **Informations générales**
-- **Code unique :** US-SB-02
+- **Code unique :** US-302
 - **Titre :** Modifier les paramètres d'une tâche existante
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Élevée
@@ -108,7 +108,7 @@ On veut pouvoir modifier les taches du gestionnaire de taches pour l'adapter aux
 
 ### **US-303 - Activer/désactiver une tâche**
 **Informations générales**
-- **Code unique :** US-SB-03
+- **Code unique :** US-303
 - **Titre :** Gérer l'état actif/inactif des tâches
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Moyenne
@@ -142,7 +142,7 @@ Il faut pouvoir désactiver une tache du gestionnaire de tache pour permettre au
 
 ### **US-304 - Supprimer une tâche**
 **Informations générales**
-- **Code unique :** US-SB-04
+- **Code unique :** US-304
 - **Titre :** Supprimer définitivement une tâche
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Moyenne
@@ -176,7 +176,7 @@ Pouvoir supprimer une tache permet d'organiser son gestionnaire et d'adapter les
 
 ### **US-305 - Notifier et confirmer une tâche**
 **Informations générales**
-- **Code unique :** US-SB-05
+- **Code unique :** US-305
 - **Titre :** Système de notifications et validation des tâches
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Élevée
@@ -210,7 +210,7 @@ Pour les taches temporelles ou récurrentes, il faut pouvoir confirmer leur réa
 
 ### **US-306 - Gestionnaire des tâches** (IA)
 **Informations générales**
-- **Code unique :** US-SB-06
+- **Code unique :** US-306
 - **Titre :** Interface de gestion complète des tâches
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Élevée
@@ -244,7 +244,7 @@ Le gestionnaire des tâches doit offrir une vision complète de toutes les tâch
 
 ### **US-307 - Vue temporelle des événements** (IA)
 **Informations générales**
-- **Code unique :** US-SB-07
+- **Code unique :** US-307
 - **Titre :** Vue chronologique des événements à venir
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Moyenne
