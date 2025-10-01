@@ -35,15 +35,15 @@ Centraliser et suivre les tâches liées aux soins du bébé, en permettant aux 
 
 ## Liste des US 
 
-### **US-301 - Ajouter une tâche**
+### **US-301 - Créer une tâche**
 **Informations générales**
 - **Code unique :** US-301
-- **Titre :** Ajouter des tâches de soins pour le bébé
+- **Titre :** Créer des tâches de soins pour le bébé
 - **Epic associé :** Activités et Santé du Bébé
 - **Valeur pour le client :** Élevée
 
 **Description**
-En tant que Tuteur je souhaite pouvoir ajouter des taches de type récurrente lié au bébé afin de me rappeler quand elles doivent être réalisés.
+En tant que Tuteur je souhaite pouvoir Créer des taches lié au bébé afin de me rappeler quand elles doivent être réalisés.
 
 On veut pouvoir ajouter des taches avec les paramètre nom, logo et membres associé. Les tâches sont définies selon trois types :
 - **Occurrence de temps** : Toutes les X heures ou minutes, avec heure d'occurrence et date-heure d'initialisation (temps actuel par défaut)
