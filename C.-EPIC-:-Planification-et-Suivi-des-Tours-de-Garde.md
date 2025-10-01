@@ -39,7 +39,7 @@ Garantir une organisation fluide et sans faille de la surveillance du bébé, en
 **Valeur pour le client :** Élevée  
 
 ### Description  
-En tant que parent utilisateur, je veux que le système active automatiquement le mode relais si aucun planning n’est défini, afin d’avoir une surveillance sans configuration.  
+En tant qu'utilisateur, je veux que le système active automatiquement le mode relais si aucun planning n’est défini, afin d’avoir une surveillance sans configuration.  
 Si aucun créneau n’est défini dans le planning, le système doit automatiquement basculer en mode relais et gérer l’alternance des gardes entre les différents surveillants.  
 
 ### Critères d’acceptation  
@@ -133,10 +133,10 @@ En tant que membre désigné, je veux recevoir une notification et pouvoir confi
 **Valeur pour le client :** Moyenne  
 
 ### Description  
-En tant que membre de la famille, je veux voir à tout moment qui est le responsable actuel de la garde, afin d’avoir une visibilité claire.  
+En tant qu'utilisateur, je veux voir à tout moment qui est le responsable actuel de la garde, afin d’avoir une visibilité claire.  
 
 ### Critères d’acceptation  
-- Un indicateur visible (par exemple une bannière ou un encadré dans l’app) affiche le nom du responsable actif.  
+- Un indicateur visible (par exemple une bannière ou un encadré dans l’app) affiche le nom du responsable.  
 - L’information se met à jour en temps réel dès qu’un relais est confirmé.  
 - L’indicateur est visible par tous les membres autorisés.  
 
@@ -152,7 +152,7 @@ En tant que membre de la famille, je veux voir à tout moment qui est le respons
 **Valeur pour le client :** Faible
 
 ### Description  
-En tant que membre responsable, je veux pouvoir transférer volontairement mon relais à un autre membre disponible, afin de gérer un imprévu.  
+En tant qu'utilisateur, je veux pouvoir transférer volontairement mon relais à un autre membre disponible, afin de gérer un imprévu.  
 
 ### Critères d’acceptation  
 - Le membre peut cliquer sur “Transférer le relais”.  
@@ -177,7 +177,7 @@ En tant qu'utilisateur, je souhaite transférer automatiquement la responsabilit
 ### Critères d’acceptation  
 - Si pas de réponse sous X secondes, le relais est transféré au membre suivant.  
 - Ce nouveau membre reçoit immédiatement une notification.  
-- L’historique conserve la trace de l’escalade.  
+- L’historique conserve la trace des transferts.
 
 **Priorité :** Élevée  
 
@@ -191,11 +191,11 @@ En tant qu'utilisateur, je souhaite transférer automatiquement la responsabilit
 **Valeur pour le client :** Faible  
 
 ### Description  
-En tant qu’utilisateur, je veux consulter l’historique des gardes afin d’analyser la répartition et suivre les prises de relais, escalades ou transferts.  
+En tant qu’utilisateur, je veux consulter l’historique des gardes afin d’analyser la répartition et suivre les prises de relais, ou transferts.  
 
 ### Critères d’acceptation  
 - Le tuteur peut voir l’historique avec date, membre, type de relais (planifié, relais automatique, transfert volontaire).  
 - L’historique peut être filtré par période et par membre.  
-- Les escalades et transferts sont visibles.  
+- Les transferts sont visibles.  
 
 **Priorité :** Faible  
