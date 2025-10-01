@@ -6,3 +6,6 @@
 ### [E. Gestionnaire de tâches](https://github.com/users/toruke/projects/4)
 ### F. Gestionnaire De Temps
 ### [G. Liste des EPICS](https://github.com/toruke/Gentlebaby3000/wiki/C.-Backlog#b-liste-des-epic)
+### [H. Description du projet](https://github.com/toruke/Gentlebaby3000/wiki/B.-Projet)
+### [I. Description du client](https://github.com/toruke/Gentlebaby3000/wiki/A.-Client)
+### [J. Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
