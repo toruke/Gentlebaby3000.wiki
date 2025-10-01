@@ -1,4 +1,5 @@
 # 6. Technologies
+
 - Liste des technologies utilisées
 - Intérêt, justification du choix
 - Comparaison avec alternatives (tableaux possibles)
@@ -16,7 +17,8 @@ Pour l'API, plusieurs choix se présentent devant nous. Vu notre expérience en 
 
 ### Base de donnée : 
 
-Pour ce qui est de la base de données, nous hésitons entre ⁉️ **MySQL et PostgreSQL** ⁉️ .
+Pour la base de données, on a choisi 💥 **Firebase** 💥 qui est une très bonne solution pour développer rapidement une application avec les données en temps réel.  Cela permet également de gérer facilement l'inscription et la connexion des différents utilisateurs.
+Comme c'est une base de donnée NoSQL, si les requêtes sont complexes, on pourrait utiliser PostgreSQL, qui nous permettrait de combler les éventuels lacunes de Firebase. Express.js servirait alors de pont entre les 2.
 
 :construction:TODO:construction: : revérifier les technologies choisi
 
