@@ -149,7 +149,7 @@ En tant que membre de la famille, je veux voir à tout moment qui est le respons
 **Code unique :** US-207  
 **Titre :** Transférer volontairement un relais  
 **Epic associé :** Planification et Suivi des Tours de Garde  
-**Valeur pour le client :** Moyenne  
+**Valeur pour le client :** Faible
 
 ### Description  
 En tant que membre responsable, je veux pouvoir transférer volontairement mon relais à un autre membre disponible, afin de gérer un imprévu.  
@@ -160,7 +160,7 @@ En tant que membre responsable, je veux pouvoir transférer volontairement mon r
 - Le nouveau membre reçoit une notification et confirme sa prise.  
 - L’indicateur de statut bascule immédiatement.  
 
-**Priorité :** Moyenne  
+**Priorité :** Faible
 
 ---
 
