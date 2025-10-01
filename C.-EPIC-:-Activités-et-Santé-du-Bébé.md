@@ -82,7 +82,7 @@ En cliquant sur le bouton "Créer tache" (un gros bouton vert avec un logo "+"),
 **Description**
 En tant que Tuteur, je veux pouvoir modifier une tache du gestionnaire des taches afin de l'adapter au changement d'état du bébé ou des membres de la Famille.
 
-On veut pouvoir modifier les taches du gestionnaire de taches pour l'adapter aux changement du bébé. Les modifications possibles incluent le logo associé, le nom, l'occurrence, le type d'alerte et le type de tache (évènementiels/occurrente/temporel). Un bouton doit permettre d'accéder à une interface de modification des champs de la tache avec options de confirmation ou annulation des changements.
+On veut pouvoir modifier les taches du gestionnaire de taches pour l'adapter aux changement du bébé. Les modifications possibles incluent le logo associé, le nom, l'occurrence, le type d'alerte et le type de tache (évènementiels/occurrente/temporel). Un bouton de gros crayon orange permet d'accéder à une interface de modification des champs de la tache avec options de confirmation ou annulation des changements.
 
 **Critères d'acceptation**
 - **Scénario adaptation surveillance** : Étant donné que l'enfant n'est plus malade, lorsque je modifie l'occurrence de la tâche "température" de 1h à 3h, alors le système ajuste les notifications selon le nouvel intervalle
