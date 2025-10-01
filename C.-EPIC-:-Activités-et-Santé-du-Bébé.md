@@ -45,10 +45,10 @@ Centraliser et suivre les tâches liées aux soins du bébé, en permettant aux 
 **Description**
 En tant que Tuteur je souhaite pouvoir Créer des taches lié au bébé afin de me rappeler quand elles doivent être réalisés.
 
-On veut pouvoir ajouter des taches avec les paramètre nom, logo et membres associé. Les tâches sont définies selon trois types :
-- **Occurrence de temps** : Toutes les X heures ou minutes, avec heure d'occurrence et date-heure d'initialisation (temps actuel par défaut)
-- **Temporalité** : À des heures fixes (ex: à 17h peut-importe le jour) avec heure d'activation et date d'initialisation
-- **Évènementiels** : Actions ponctuelles à noter (ex: bébé à fait caca)
+En cliquant sur le bouton "Créer tache" (un gros bouton vert avec un logo "+"), une interface apparait avec un formulaire où on pourra créer des taches avec les paramètre nom, logo, membres associé et types de taches. Les type de tâches sont définies selon trois types :
+- **Occurrente de temps** : Toutes les X heures ou minutes, avec heure d'occurrence et date heure d'initialisation (temps actuel par défaut)
+- **Temporel** : À des heures fixes (ex: à 17h peut importe le jour) avec heure d'activation et date d'initialisation
+- **Évènementiel** : Actions ponctuelles à noter (ex: bébé à fait caca)
 
 **Critères d'acceptation**
 - **Scénario tâche récurrente** : Étant donné que je suis Tuteur, lorsque je crée une tâche "biberon" récurrente toutes les 6 heures avec moi-même comme responsable, alors le système programme des alertes toutes les 6 heures et des rappels toutes les 5 minutes tant que non validée
@@ -208,7 +208,7 @@ Pour les taches temporelles ou récurrentes, il faut pouvoir confirmer leur réa
 
 ---
 
-### **US-306 - Gestionnaire des tâches** (IA)
+### **US-306 - Gestionnaire des tâches** 
 **Informations générales**
 - **Code unique :** US-306
 - **Titre :** Interface de gestion complète des tâches
@@ -216,15 +216,15 @@ Pour les taches temporelles ou récurrentes, il faut pouvoir confirmer leur réa
 - **Valeur pour le client :** Élevée
 
 **Description**
-En tant que Tuteur/Membre je souhaite avoir une vue sur la liste des taches configurées dans une interface.
+En tant que Tuteur/Membre je souhaite avoir une vue sur la liste des taches configurées dans une interface et des differentes options qui sont disponibles depuis cette interfaces à savoir créer/désactiver/supprimer une tache.
 
-Le gestionnaire des tâches doit offrir une vision complète de toutes les tâches configurées, permettant de voir rapidement l'ensemble des soins programmés pour le bébé. L'interface doit être claire et permettre un accès rapide aux fonctionnalités principales (création, modification, validation).
+Le gestionnaire des tâches doit offrir une vision complète de toutes les tâches configurées, permettant de voir rapidement l'ensemble des soins programmés pour le bébé. L'interface doit être claire et permettre un accès rapide aux fonctionnalités principales (création, modification, validation, suppression et désactivation ).
 
 **Critères d'acceptation**
 - **Scénario vue liste complète** : Étant donné que j'accède au gestionnaire, lorsque la page charge, alors je vois toutes mes tâches avec leurs prochaines occurrences et leurs statuts:
- - terminé: vert
- - en cours: orange
- - en retard: rouge 
+  - terminé: vert
+  - en cours: orange
+  - en retard: rouge 
 - **Scénario tri et filtrage** : Étant donné que j'ai beaucoup de tâches, lorsque j'utilise les filtres par type ou statut, alors la liste s'actualise instantanément
 - **Scénario accès rapide** : Étant donné que je suis dans le gestionnaire, lorsque je vois une tâche, alors je peux accéder rapidement à ses actions (modifier, désactiver, valider)
 
@@ -245,7 +245,7 @@ Le gestionnaire des tâches doit offrir une vision complète de toutes les tâch
 
 ---
 
-### **US-307 - Vue temporelle des événements** (IA)
+### **US-307 - Vue temporelle des événements** 
 **Informations générales**
 - **Code unique :** US-307
 - **Titre :** Vue chronologique des événements à venir
@@ -261,10 +261,10 @@ Cette vue doit présenter les tâches et événements dans l'ordre chronologique
 - **Scénario tri chronologique** : Étant donné que j'accède à la vue temporelle, lorsque les tâches s'affichent, alors elles sont triées par heure croissante
 - **Scénario regroupement périodique** : Étant donné que je consulte la vue, lorsque les tâches sont affichées, alors elles sont groupées par créneaux horaires (matin, après-midi, soir)
 - **Scénario indication visuelle** : Étant donné qu'une tâche est en retard, lorsque la vue s'affiche, 
- - les tâches en retard ont un indicateur visuel rouge et seront toujours affiché devant dans la chronologie. 
- - la tache à venir garde la couleur de base (au-delà des 15min par défaut)
- - la tache à venir qui est dans sont créneaux d'exécution(15min par défaut et est configurable) sera en orange
- - les taches après la tache à venir, elle, seront grisés
+  - les tâches en retard ont un indicateur visuel rouge et seront toujours affiché devant dans la chronologie. 
+  - la tache à venir garde la couleur de base (au-delà des 15min par défaut, qui est configurable)
+  - la tache à venir qui est dans son créneau d'exécution (15min par défaut et est configurable) sera en orange
+  - les taches après la tache à venir, elles, seront grisés
 
 **Analyse technique**
 - Algorithme de tri chronologique des occurrences
