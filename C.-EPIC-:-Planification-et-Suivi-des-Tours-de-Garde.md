@@ -278,7 +278,7 @@ Une fois confirmé, l’indicateur de statut bascule automatiquement vers le nou
 ## US-208 – Relais automatique en cas de non-réponse
 
 **Code unique :** US-208  
-**Titre :** Alternance automatique en cas de non-réponse  
+**Titre :** Transfert automatique en cas de non-réponse  
 **Epic associé :** Planification et Suivi des Tours de Garde  
 **Valeur pour le client :** Élevée  
 
