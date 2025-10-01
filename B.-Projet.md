@@ -6,12 +6,6 @@ Le projet mettra en place une gestion de la garde de l’enfant. Le parent de ga
 
 Lorsque la personne de garde est intervenue auprès du bébé, elle pourra, via l’application, renseigner ce qu’elle a fait soit à partir d’éléments prédéfinis dans une liste, soit en l’écrivant manuellement. Cela permettra à l’autre parent, lorsqu’il reprend la garde, de savoir exactement ce qui s’est passé et la raison des nouvelles pleurs. 
 
-Le système proposera plusieurs modes de fonctionnement :
-* Bas âge : réveiller les parents à des heures régulières, en plus des pleurs.
-* Plus âgé : prévenir uniquement lorsque le bébé pleure.
-* Malade : alerter au moindre bruit afin de ne prendre aucun risque.
-* Personnalisé : permettre aux parents de configurer totalement les paramètres.
-
 De plus, si le parent non de garde souffre d’insomnie et va voir l’enfant, il pourra signaler son passage. Chaque jour, un rapport récapitulatif sera généré, gardant une trace complète de tous les événements afin de pouvoir les consulter si nécessaire.
 
 ## B. Maquettes ou schémas
