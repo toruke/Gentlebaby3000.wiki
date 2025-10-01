@@ -25,7 +25,7 @@ Permet aux différents utilisateurs d'organiser leurs tours de garde, ainsi que 
 ### [3. Activités et Santé du Bébé](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Activités-et-Santé-du-Bébé)
 Gestionnaire de tâches, avec ce qui a déjà été réalisé, ou ce qui doit encore l'être (biberon, couche, etc.).
 
-### 4. Reporting et Statistiques 
+### [4. Reporting et Statistiques](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Statistiques)
 Fournir un historique des données
 
 ## C. Epics Non-fonctionel 
