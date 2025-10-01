@@ -43,7 +43,7 @@ Critères d’acceptation
 •	À chaque alerte, le premier membre reçoit la notification. À l’alerte suivante, le système envoie la notification au membre suivant dans la liste (rotation automatique
 •	L’alternance entre les responsables se fait sans action manuelle.
 Priorité : Élevée
-________________________________________
+
 US-202 – Ajout d’un créneau planifié
 Code unique : US-202
 Titre : Ajouter un créneau horaire au planning
@@ -55,7 +55,7 @@ Critères d’acceptation
 •	Le tuteur peut ajouter un créneau en sélectionnant date/heure de début, heure de fin et membre responsable.
 •	Dès qu’au moins un créneau est enregistré, le système bascule automatiquement en mode planifié.
 Priorité : Élevée
-________________________________________
+
 US-203 – Modification d’un créneau planifié
 Code unique : US-203
 Titre : Modifier un créneau existant
@@ -68,7 +68,7 @@ Critères d’acceptation
 •	Les nouvelles informations remplacent les anciennes et sont appliquées immédiatement.
 •	Les notifications sont adaptées au nouveau responsable.
 Priorité : Moyenne
-________________________________________
+
 US-204 – Suppression d’un créneau planifié
 Code unique : US-204
 Titre : Supprimer un créneau existant
@@ -80,7 +80,7 @@ Critères d’acceptation
 •	Le tuteur peut supprimer un créneau depuis l’interface de planning.
 •	Après confirmation, le créneau disparaît et ne génère plus de notifications.
 Priorité : Moyenne
-________________________________________
+
 US-205 – Notification et confirmation de relais
 Code unique : US-205
 Titre : Notifications et confirmation de prise de relais
@@ -93,7 +93,7 @@ Critères d’acceptation
 •	Il peut appuyer sur “Je prends le relais” pour confirmer.
 •	Les autres membres voient immédiatement qui est responsable en cours de garde.
 Priorité : Élevée
-________________________________________
+
 US-206 – Indicateur de statut en temps réel
 Code unique : US-206
 Titre : Voir le responsable actif en temps réel
@@ -106,7 +106,7 @@ Critères d’acceptation
 •	L’information se met à jour en temps réel dès qu’un relais est confirmé.
 •	L’indicateur est visible par tous les membres autorisés.
 Priorité : Moyenne
-________________________________________
+
 US-207 – Transfert volontaire du relais
 Code unique : US-207
 Titre : Transférer volontairement un relais
@@ -122,7 +122,7 @@ Critères d’acceptation
 Priorité : Moyenne
 
 (Acceptation volontaire d’un relais ??) 
-________________________________________
+
 US-208 – Relais automatique en cas de non-réponse
 Code unique : US-208
 Titre : Escalade automatique en cas de non-réponse
@@ -135,7 +135,7 @@ Critères d’acceptation
 •	Ce nouveau membre reçoit immédiatement une notification.
 •	L’historique conserve la trace de l’escalade.
 Priorité : Élevée
-________________________________________
+
 US-209 – Suivi Historique des Tours de Garde
 Code unique : US-209
 Titre : Historique des gardes et relais
