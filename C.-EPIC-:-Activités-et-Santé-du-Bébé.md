@@ -221,7 +221,10 @@ En tant que Tuteur/Membre je souhaite avoir une vue sur la liste des taches conf
 Le gestionnaire des tâches doit offrir une vision complète de toutes les tâches configurées, permettant de voir rapidement l'ensemble des soins programmés pour le bébé. L'interface doit être claire et permettre un accès rapide aux fonctionnalités principales (création, modification, validation).
 
 **Critères d'acceptation**
-- **Scénario vue liste complète** : Étant donné que j'accède au gestionnaire, lorsque la page charge, alors je vois toutes mes tâches avec leurs statuts et prochaines occurrences
+- **Scénario vue liste complète** : Étant donné que j'accède au gestionnaire, lorsque la page charge, alors je vois toutes mes tâches avec leurs prochaines occurrences et leurs statuts:
+ - terminé: vert
+ - en cours: orange
+ - en retard: rouge 
 - **Scénario tri et filtrage** : Étant donné que j'ai beaucoup de tâches, lorsque j'utilise les filtres par type ou statut, alors la liste s'actualise instantanément
 - **Scénario accès rapide** : Étant donné que je suis dans le gestionnaire, lorsque je vois une tâche, alors je peux accéder rapidement à ses actions (modifier, désactiver, valider)
 
@@ -257,7 +260,11 @@ Cette vue doit présenter les tâches et événements dans l'ordre chronologique
 **Critères d'acceptation**
 - **Scénario tri chronologique** : Étant donné que j'accède à la vue temporelle, lorsque les tâches s'affichent, alors elles sont triées par heure croissante
 - **Scénario regroupement périodique** : Étant donné que je consulte la vue, lorsque les tâches sont affichées, alors elles sont groupées par créneaux horaires (matin, après-midi, soir)
-- **Scénario indication visuelle** : Étant donné qu'une tâche est en retard, lorsque la vue s'affiche, alors les tâches en retard ont un indicateur visuel distinct
+- **Scénario indication visuelle** : Étant donné qu'une tâche est en retard, lorsque la vue s'affiche, 
+ - les tâches en retard ont un indicateur visuel rouge et seront toujours affiché devant dans la chronologie. 
+ - la tache à venir garde la couleur de base (au-delà des 15min par défaut)
+ - la tache à venir qui est dans sont créneaux d'exécution(15min par défaut et est configurable) sera en orange
+ - les taches après la tache à venir, elle, seront grisés
 
 **Analyse technique**
 - Algorithme de tri chronologique des occurrences
