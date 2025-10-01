@@ -189,7 +189,7 @@ Pour les taches temporelles ou récurrentes, il faut pouvoir confirmer leur réa
 **Critères d'acceptation**
 - **Scénario notification initiale** : Étant donné qu'une tâche arrive à échéance, lorsque le système détecte l'échéance, alors une notification push avec nom et logo est envoyée
 - **Scénario validation détaillée** : Étant donné que je reçois une notification, lorsque je clique pour valider, alors j'accède à un formulaire de saisie des détails (heure réelle, commentaires)
-- **Scénario rappel automatique** : Étant donné qu'une tâche n'est pas validée, lorsque le délai de rappel est atteint, alors une nouvelle notification est générée
+- **Scénario rappel automatique** : Étant donné qu'une tâche n'est pas validée, lorsque le délai de rappel est atteint, alors une nouvelle notification est générée avec affiché l'heure actuel et le temps de retard par rapport à l'heure initial de la tache
 
 **Analyse technique**
 - Service de notifications push (Firebase/APNS)
