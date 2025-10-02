@@ -2,72 +2,74 @@
 - Explication des aspects "intégration"
 - Compétences de la formation impliquées
 
-## (IA)
-Explication des aspects "intégration"
+## Explication des aspects "intégration" (IA)
+
 Ton projet de babyphone intelligent implique l'intégration de plusieurs composantes distinctes :
-1. Intégration matériel-logiciel
 
-Interface entre les composants électroniques (microphones) et l'application mobile
-Transmission des données audio du matériel vers le logiciel
+**1. Intégration matériel-logiciel**
 
-2. Intégration multi-plateforme
+- Interface entre les composants électroniques (microphones) et l'application mobile
+- Transmission des données audio du matériel vers le logiciel
 
-Application mobile (Android/iOS ?)
-Serveur backend pour gérer la communication
-Base de données (Firebase + possiblement PostgreSQL)
+**2. Intégration multi-plateforme**
 
-3. Intégration de services
+- Application mobile (Android/iOS ?)
+- Serveur backend pour gérer la communication
+- Base de données (Firebase + possiblement PostgreSQL)
 
-Traitement audio en temps réel (capture, compression, transmission)
-Système de notifications/alertes
-Authentification et gestion des utilisateurs (Firebase Auth)
-Stockage cloud pour les enregistrements
+**3. Intégration de services**
 
-4. Intégration de protocoles
+- Traitement audio en temps réel (capture, compression, transmission)
+- Système de notifications/alertes
+- Authentification et gestion des utilisateurs (Firebase Auth)
+- Stockage cloud pour les enregistrements
 
-Communication en temps réel (WebSockets, WebRTC ?)
-APIs REST pour la gestion des données
-Protocoles de communication entre l'électronique et le serveur
+**4. Intégration de protocoles**
 
-Compétences de la formation impliquées
-Programmation
+- Communication en temps réel (WebSockets, WebRTC ?)
+- APIs REST pour la gestion des données
+- Protocoles de communication entre l'électronique et le serveur
 
-Développement mobile (React Native, Flutter, ou natif)
-Programmation backend (Node.js, Python, Java ?)
-Traitement du signal audio
+## Compétences de la formation impliquées
 
-Bases de données
+**Programmation**
 
-Conception et gestion de bases de données (Firebase Realtime/Firestore)
-Requêtes SQL (PostgreSQL si nécessaire)
-Optimisation des requêtes pour le temps réel
+- Développement mobile (React Native, Flutter, ou natif)
+- Programmation backend (Node.js, Python, Java ?)
+- Traitement du signal audio
 
-Réseaux et communication
+**Bases de données**
 
-Protocoles de communication client-serveur
-Streaming audio en temps réel
-Sécurité des transmissions (chiffrement)
+- Conception et gestion de bases de données (Firebase Realtime/Firestore)
+- Requêtes SQL (PostgreSQL si nécessaire)
+- Optimisation des requêtes pour le temps réel
 
-Électronique et systèmes embarqués
+**Réseaux et communication**
 
-Interface avec les capteurs (microphones)
-Conversion analogique-numérique
-Communication avec des microcontrôleurs
+- Protocoles de communication client-serveur
+- Streaming audio en temps réel
+- Sécurité des transmissions (chiffrement)
 
-Analyse et conception
+**Électronique et systèmes embarqués**
 
-Architecture système distribuée
-Modélisation des flux de données
-Diagrammes UML (cas d'utilisation, séquence, classes)
+- Interface avec les capteurs (microphones)
+- Conversion analogique-numérique
+- Communication avec des microcontrôleurs
 
-Gestion de projet
+**Analyse et conception**
 
-Planification et organisation
-Documentation technique
-Tests et débogage multi-composants
+- Architecture système distribuée
+- Modélisation des flux de données
+- Diagrammes UML (cas d'utilisation, séquence, classes)
 
-Sécurité
+**Gestion de projet**
 
-Protection des données sensibles (audio des enfants)
-Authentification sécurisée
-Respect de la vie privée
+- Planification et organisation
+- Documentation technique
+- Tests et débogage multi-composants
+
+**Sécurité**
+
+- Protection des données sensibles (audio des enfants)
+- Authentification sécurisée
+- Respect de la vie privée
