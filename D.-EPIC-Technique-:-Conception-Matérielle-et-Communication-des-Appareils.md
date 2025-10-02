@@ -11,7 +11,7 @@ Concevoir et développer le réseau de communication fiable et sécurisé entre 
 - **Plan d'adressage** des appareils
 
 ### **2. Conception du Babyphone Émetteur (Chambre bébé)**
-- **Capteurs** : microphone, thermomètre, humidimètre
+- **Capteurs** : microphone, 
 - **Traitement audio** : détection de pleurs, réduction de bruit
 - **Module de communication** : Wi-Fi/Bluetooth
 - **Alimentation** et autonomie
