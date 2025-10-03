@@ -1,6 +1,6 @@
 # 5. Sprints
 
-## A. Sprint Planning Meeting ( Hyppolite )
+## A. Sprint Planning Meeting ( Hippolyte )
 
 >- liste des US choisies, total de point (ou heures)
 >- lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
