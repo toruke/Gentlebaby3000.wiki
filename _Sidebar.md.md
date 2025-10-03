@@ -9,3 +9,4 @@
 ### [H. Description du projet](https://github.com/toruke/Gentlebaby3000/wiki/B.-Projet)
 ### [I. Description du client](https://github.com/toruke/Gentlebaby3000/wiki/A.-Client)
 ### [J. Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
+### [H. Sprints](https://github.com/toruke/Gentlebaby3000/wiki/E.-Sprints)
