@@ -1,6 +1,6 @@
 # 5. Sprints
 
-## A. Sprint Planning Meeting (Responsable)
+## A. Sprint Planning Meeting ( Hyppolite )
 
 >- liste des US choisies, total de point (ou heures)
 >- lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
@@ -15,7 +15,7 @@
 | Sprint 3 | |  |  |
 
 
-## B. Daily Scrum Meeting (Responsable)
+## B. Daily Scrum Meeting ( Hassan )
 
 >- Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 >- Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
