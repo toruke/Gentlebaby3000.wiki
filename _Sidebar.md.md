@@ -3,7 +3,7 @@
 ### B. Résumé Des Activités
 ### C. Application
 ### [D. Gestionnaire de sources](https://github.com/toruke/Gentlebaby3000/wiki/Q.-Ressources)
-### [E. Gestionnaire de tâches](https://github.com/users/toruke/projects/4)
+### [E. Gestionnaire de tâches](https://github.com/users/toruke/projects/5)
 ### F. Gestionnaire De Temps
 ### [G. Liste des EPICS](https://github.com/toruke/Gentlebaby3000/wiki/C.-Backlog#b-liste-des-epic)
 ### [H. Description du projet](https://github.com/toruke/Gentlebaby3000/wiki/B.-Projet)
