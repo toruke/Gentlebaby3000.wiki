@@ -282,120 +282,44 @@ Le tuteur peut supprimer un membre, ce qui désactive immédiatement son compte 
 ## US-116 - Profil Enfant 
 
 ### **Informations générales**
-- **Code unique** : US-116
-- **Titre** : Vue détaillée du profil enfant 
-- **Epic associé** : Gestion du Compte et de la Famille
-- **Valeur pour le client** :  Haute
 
-## **Description**
+**Code unique** : US-116  
+**Titre** : Profil Enfant - Vue détaillée avec photo et association babyphone  
+**Epic associé** : Gestion des Profils Enfants  
+**Valeur pour le client** : Élevée  
 
-**En tant que** parent utilisateur de l'application GentleBaby3000,**je souhaite** accéder à une vue détaillée du profil de chacun de mes enfants **afin de** visualiser leurs informations complètes, personnaliser leur profil avec une photo et leur associer un device babyphone pour le monitoring.
+### **Description**
 
-**Description complète :**  
-Cette user story permet aux parents d'accéder à une interface dédiée pour chaque enfant, offrant une vision centralisée de toutes les informations importantes. La fonctionnalité inclut l'ajout/modification de la photo de profil pour une identification visuelle rapide et l'association d'un device babyphone récepteur qui permettra ultérieurement la réception des données audio en temps réel. L'interface doit être intuitive, avec des indicateurs clairs du statut de l'association device et des options simples pour gérer la photo de profil.
+**En tant que** Tuteur
+**je souhaite** pouvoir accéder à une vue détaillée du profil de mon enfant avec photo et association d'un babyphone  
+**afin de** visualiser toutes ses informations, personnaliser son profil et lui associer un device pour le monitoring.
 
-## **Critères d'acceptation**
+L'écran de profil enfant doit afficher toutes les informations de l'enfant (prénom, nom, genre, date de naissance) avec une photo de profil personnalisable. Un système d'association de babyphone permet de lier un device récepteur à l'enfant pour le monitoring audio. La photo peut être ajoutée via appareil photo ou galerie, et le babyphone peut être associé via scan Bluetooth des devices disponibles.
 
-### **Scénario 1 : Accès et affichage du profil enfant**
-- **Étant donné que** je suis un parent authentifié sur l'application
-- **Et que** j'ai au moins un enfant créé dans mon compte
-- **Quand** je navigue depuis la liste des enfants vers un profil spécifique
-- **Alors** je vois toutes les informations de l'enfant affichées clairement
-- **Et** la photo de profil s'affiche (ou un avatar par défaut si aucune photo)
-- **Et** le statut d'association du babyphone est visible
+### **Critères d'acceptation**
 
-### **Scénario 2 : Gestion de la photo de profil**
-- **Étant donné que** je visualise le profil d'un enfant
-- **Quand** je clique sur la zone photo de profil
-- **Alors** un menu contextuel s'ouvre avec les options :
-  - "Prendre une photo" (ouvre l'appareil photo)
-  - "Choisir depuis la galerie" (ouvre la sélection de fichiers)
-  - "Supprimer la photo" (si une photo existe)
-- **Quand** je sélectionne "Prendre une photo" et prends une photo
-- **Alors** la photo s'affiche immédiatement dans le profil
-- **Et** elle est sauvegardée automatiquement dans le cloud
+**Scénario photo profil** : Étant donné que je suis sur le profil de mon enfant, lorsque je clique sur la zone photo et sélectionne "Prendre une photo", alors l'appareil photo s'ouvre et après capture la photo s'affiche immédiatement dans le profil et est sauvegardée dans le cloud
 
-### **Scénario 3 : Association d'un babyphone**
-- **Étant donné que** je visualise le profil d'un enfant sans babyphone associé
-- **Quand** je clique sur le bouton "Associer un babyphone"
-- **Alors** une interface de scan des devices disponibles s'ouvre
-- **Et** je vois la liste des devices babyphone à proximité
-- **Quand** je sélectionne un device dans la liste
-- **Alors** l'association est confirmée visuellement
-- **Et** le statut du device s'affiche sur le profil (connecté/déconnecté)
+**Scénario association babyphone** : Étant donné que mon enfant n'a pas de babyphone associé, lorsque je clique sur "Associer un babyphone" et sélectionne un device dans la liste des devices Bluetooth disponibles, alors l'association est confirmée et le statut "Connecté" s'affiche sur le profil
 
-### **Scénario 4 : Modification et dissociation du babyphone**
-- **Étant donné que** un babyphone est associé à l'enfant
-- **Quand** je clique sur le bouton "Gérer le babyphone"
-- **Alors** je peux voir les informations du device associé
-- **Et** j'ai la possibilité de dissocier le device actuel
-- **Et** d'en associer un nouveau via le même processus de scan
-         ce qui va automatiquement enlevé le précédent
-
-### **Scénario 5 : Performance et expérience utilisateur**
-- **Étant donné que** j'utilise l'application sur un réseau mobile
-- **Quand** j'accède au profil d'un enfant
-- **Alors** le chargement des informations se fait en moins de 2 secondes
-- **Et** l'upload d'une photo montre une barre de progression
-- **Et** les erreurs réseau sont gérées avec des messages clairs
-
+**Scénario gestion babyphone** : Étant donné qu'un babyphone est associé à l'enfant, lorsque je clique sur "Gérer le babyphone" puis "Dissocier", alors le device est retiré et le bouton "Associer un babyphone" réapparaît
 
 ### **Analyse technique**
 
-#### **Permissions requises**
-- `CAMERA` : Pour prise de photo
-- `MEDIA_LIBRARY` : Accès galerie photos  
-- `BLUETOOTH` : Scan devices
-- `BLUETOOTH_ADMIN` : Association devices
-- `ACCESS_FINE_LOCATION` : Nécessaire pour Bluetooth Android
+- Modèle de données étendu avec champs : profile_picture_url, babyphone_device_id, device_status  
+- Service Firebase Storage pour l'upload des photos de profil  
+- Intégration Bluetooth (react-native-ble-plx) pour le scan des devices babyphone  
+- Composant image picker avec options caméra/galerie  
+- Gestion des permissions (CAMERA, BLUETOOTH, MEDIA_LIBRARY)
 
-## **Décomposition en sous-tâches**
+### **Décomposition en sous-tâches**
 
-### **Tâche 1 : Infrastructure données profil** 
-- Étendre le modèle Child avec champs photo et babyphone
-- Créer les services Firebase pour gestion profil étendu
-- Implémenter les méthodes CRUD pour associations babyphone
-- Créer le service de stockage photos (Firebase Storage)
+- Extension du modèle Child avec champs photo et babyphone  
+- Création de l'écran ChildProfileScreen avec affichage des informations  
+- Implémentation du composant ProfilePictureEditor avec prise de photo et sélection galerie  
+- Développement du service Bluetooth pour scan et association des devices  
+- Création du composant BabyphoneAssociation avec interface de gestion  
+- Intégration Firebase Storage pour l'upload des photos  
+- Gestion des états de connexion Bluetooth et indicateurs visuels
 
-### **Tâche 2 : Écran profil enfant** 
-- Créer le composant `ChildProfileScreen`
-- Implémenter le chargement des données enfant
-- Créer la mise en page avec sections informations/babyphone/actions
-- Ajouter les indicateurs de statut et loading states
-
-### **Tâche 3 : Gestion photos de profil** 
-- Intégrer `expo-image-picker` avec permissions
-- Créer le composant `ProfilePictureEditor`
-- Implémenter l'upload vers Firebase Storage
-- Ajouter la gestion des erreurs et retry mechanism
-
-### **Tâche 4 : Association babyphone Bluetooth** 
-- Configurer `react-native-ble-plx` avec permissions
-- Créer le service de scan devices Bluetooth
-- Implémenter l'interface de sélection devices
-- Créer le composant `BabyphoneAssociationWizard`
-- Ajouter la gestion connexion/déconnexion devices
-
-### **Tâche 5 : Tests et optimisation** 
-- Tests manuels sur devices iOS et Android
-- Optimisation performances chargement images
-- Documentation composants et services
-- Revue code et résolution bugs
-
-### **Tâche 6 : Intégration et polish** 
-- Intégration avec système de navigation existant
-- Ajout animations et micro-interactions
-- Validation critères d'acceptance
-- Préparation démo finale
-
-### **Estimation de complexité** 
-- **Points Story** : **13 points** (équipe moyenne)
-- **Risques identifiés** : 
-  - Permissions Bluetooth cross-platform
-  - Performance upload images grandes tailles
-  - Compatibilité devices Bluetooth variés
-
-### **Dépendances externes**
--  Modèle Child existant (US-102 création enfant)
--  Configuration Firebase existante
--  API devices babyphone (à définir avec hardware team)
+### **Estimation de la complexité** : 21 points
