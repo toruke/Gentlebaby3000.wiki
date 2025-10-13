@@ -49,18 +49,18 @@
 >- Comment le sprint s'est-il déroulé ?
 >- Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
 >- Qu'est-ce qui s'est bien passé
->- Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
+>- Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
 >- Que pensez-vous…
    des résultats obtenus ?
    de l'efficacité de l'équipe ? Des relations dans l'équipe ?
-   de vos méthodes de tavail ? Des outils que vous utilisez ?
-   de ce que vous pouriez faire pour améliorer votre productivité ?
+   de vos méthodes de travail ? Des outils que vous utilisez ?
+   de ce que vous pourriez faire pour améliorer votre productivité ?
 
-| Sprint | Déroulement du sprint | Vélocité prévue / réelle | Points positifs | Points à améliorer (et comment) | Retour global de l’équipe (résultats, efficacité, outils, relations, etc.) |
+| Sprint | Déroulement du sprint | Vélocité prévue / réelle | Points positifs | Points à améliorer (et comment) | Retour global de l'équipe (résultats, efficacité, outils, relations, etc.) |
 |--------|------------------------|---------------------------|------------------|-------------------------------|------------------------------------------------------------|
-| Sprint 1 |  |  |  |  |  |
-| Sprint 2 |  |  |  |  |  |
-| Sprint 3 |  |  |  |  |  |
+| Sprint 1 | Déroulement difficile - démarrage tardif du développement (3 jours avant la démo) et blocages techniques majeurs | Prévision : 120 points<br>Réel : 0 point (aucune US terminée) | - Bonne communication et discussions dans l'équipe<br>- Flexibilité face aux changements<br>- Prise de conscience collective des problèmes | **Points à améliorer** :<br>- Démarrer le développement plus tôt<br>- Finaliser la base de données en priorité<br>- Mieux planifier les dépendances entre US<br><br>**Solutions** :<br>- Anticiper le début du développement<br>- Traiter d'abord les US bloquantes (base de données)<br>- Réorganiser la répartition des US selon leurs dépendances | **Résultats** : Aucune US finalisée mais apprentissage important<br>**Efficacité** : Faible due aux blocages techniques<br>**Relations** : Bonnes relations et communication dans l'équipe<br>**Outils** : Adéquats mais besoin de meilleure planification<br>**Méthodes** : Nécessité d'anticiper les dépendances et de prioriser les infrastructures |
+| Sprint 2 | | | | | |
+| Sprint 3 | | | | | |
 
 
 
