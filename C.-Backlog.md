@@ -35,6 +35,8 @@ Design de l'application qui doit être intuitive, personnalisable et utile.
 ### [Sécurité et confidentialité](https://github.com/toruke/Gentlebaby3000/wiki/C.-EPIC-:-Sécurité-et-Confidentialité)
 Garantir que les données stockées sont sécurisées, et conforme aux lois
 
+### [Base de donée](https://github.com/toruke/Gentlebaby3000/wiki/Base-de-donn%C3%A9e)
+
 ## D. Epics Techniques 
 
 ### [Conception Matérielle et Communication des Appareils](https://github.com/toruke/Gentlebaby3000/wiki/D.-EPIC-Technique-:-Conception-Matérielle-et-Communication-des-Appareils)
