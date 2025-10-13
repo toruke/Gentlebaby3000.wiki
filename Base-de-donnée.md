@@ -13,7 +13,31 @@ Firebase s'inscrit parfaitement dans notre projet d'application mobile de babyph
 
 Nous schématisons la base de données avec un modèle entité-association pour clarifier les relations métier fondamentales entre les différentes entités, indépendamment de l'implémentation technique. Cette approche  permet de définir clairement qui est lié à qui et selon quelles règles, avant d'adapter cette structure conceptuelle aux spécificités de Firebase. Ainsi, on conserve une vision d'ensemble cohérente des interactions tout en optimisant ensuite le stockage et les requêtes pour le NoSQL.
 
+##  RÔLE DES ENTITÉS
 
+#### CŒUR MÉTIER
+**Family** : Structure centrale regroupant tous les membres et enfants  
+**User** : Utilisateurs (parents, tuteurs) avec compte personnel  
+**Child** : Enfant surveillé, au centre des tâches et du babyphone
+
+#### **FONCTIONNALITÉS BABYPHONE**
+**Device** : Appareils physiques (émetteurs/récepteurs) appairés aux comptes  
+**Babyphone_Session** : Session active de surveillance entre un émetteur et un récepteur  
+**PLANNING** : Créneaux horaires définissant les tours de garde
+
+#### **GESTION DES TÂCHES**
+**Task** : Tâches assignées (changes, repas, sommeil...)  
+**Recurrent_Task** : Tâches répétitives programmées  
+**Ponctual_Task** : Tâches uniques à date spécifique
+
+#### **COMMUNICATION**
+**Notification** : Alertes et messages pour tous les événements importants  
+**Invitation** : Système d'invitation pour rejoindre une famille
+
+#### **LIENS FONCTIONNELS**
+**Membership** : Appartenance d'un user à une famille avec un rôle  
+**Child_In_Family** : Lien enfant ↔ famille (un enfant, une famille)  
+**Device_Assignment** : Appairage appareils → users ou enfants
 
 ## RÈGLES DE GESTION PRINCIPALES
  - Un utilisateur peut appartenir à plusieurs familles avec des rôles différents
