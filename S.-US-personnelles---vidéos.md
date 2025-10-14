@@ -3,14 +3,15 @@
 Chaque étudiant doit indiquer :  
 - Quelle est sa **User Story personnelle** (US réalisée entièrement seul)  
 - Le lien vers le **backlog** correspondant  
+
 | Etudiants  | US perso   | lien backlog |
 |------------|------------|------------|
 | DIALLO Alhssanesanée    | Texte 1-2  | Texte 1-3  |
 | ARENS Benjamin    | Texte 2-2  | Texte 2-3  |
 | MAYALA-LUNEKO Loyde   | Texte 3-2  | Texte 3-3  |
 | AMORY Hippolyte   | Texte 4-2  | Texte 4-3  |
-| SCHOONYANS Ann-Lore   | Texte 5-2  | Texte 5-3  |
-| BOUZIANI Rajae   | Texte 6-2  | Texte 6-3  |
+| SCHOONYANS Ann-Lore   | US-109  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54)  |
+| BOUZIANI Rajae   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)  |
 
 ### Caractéristiques des US individuelles
 - Spécifiques au projet (pas génériques comme une page de login)  
