@@ -323,3 +323,92 @@ L'écran de profil enfant doit afficher toutes les informations de l'enfant (pr�
 - Gestion des états de connexion Bluetooth et indicateurs visuels
 
 ### **Estimation de la complexité** : 21 points
+
+
+## US-117 - Interface du Compte Famille
+
+### **Informations générales**
+- **Code unique** : US-117
+- **Titre** : Interface principale du compte famille après création
+- **Epic associé** : Gestion du Compte et de la Famille
+- **Valeur pour le client** : Élevée
+
+### **Description**
+En tant que Tuteur, je souhaite accéder à l'interface principale du compte famille après sa création, afin de gérer efficacement l'organisation des soins du bébé et la coordination entre les membres.
+
+Cette interface sert de hub central pour coordonner tous les aspects des soins du bébé au sein de la famille. Elle permet une vision unifiée des activités, une répartition équitable des responsabilités entre les membres, et une gestion simplifiée du quotidien autour de l'enfant.
+
+### **Contexte**
+Cette US fait suite à la création du compte (réalisée par un autre développeur)
+
+
+
+### **Critères d'acceptation**
+
+#### **Scénario Accueil Dashboard :**
+**Étant donné** que je suis Tuteur et que je viens de créer mon compte famille, **Lorsque** j'accède à l'interface principale, **Alors** je vois un message de bienvenue personnalisé "Bonjour [Prénom] dans la famille [NomFamille]", **je vois** la prochaine activité concernant mes enfants si elle existe **Et** j'ai accès à la navigation principale
+
+#### **Scénario Navigation Principale :**
+**Étant donné** que je suis sur l'interface du compte famille, **Lorsque** je regarde la barre de navigation, **Alors** je vois 4 onglets principaux :
+  - Activités Santé Bébé
+  - Gestionnaire de Tours de Garde
+  - Planning Familial
+  - Gestion des Utilisateurs & Appareils
+
+#### **Scénario Paramètres Famille :**
+**Étant donné** que je suis sur le dashboard famille, **Lorsque** je clique sur "Paramètres du compte", **Alors** j'accède aux configurations de la famille **Et** je peux modifier le nom de famille, les préférences de notifications, etc.
+
+### Analyse technique 
+
+**Modèles de données :**
+```typescript
+interface Family {
+  id: string;
+  familyName: string;
+  members: FamilyMember[];
+  children: ChildProfile[];
+  settings: FamilySettings;
+}
+
+interface UpcomingActivity {
+  childName: string;
+  taskName: string;
+  scheduledTime: Date;
+  assignedTo: string;
+}
+```
+
+**Structure fichiers :(pour le routing)**
+```
+app/
+├── (family)/
+│   ├── _layout.tsx          # Layout principal
+│   ├── dashboard.tsx        # Page accueil
+│   ├── settings.tsx         # Paramètres
+│   └── (tabs)/
+│       ├── _layout.tsx      # Navigation tabs
+│       ├── health/index.tsx
+│       ├── shifts/index.tsx
+│       ├── planning/index.tsx
+│       └── management/index.tsx
+```
+
+### Décomposition en sous-tache
+
+- Créer `(family)/_layout.tsx` avec SafeAreaProvider
+- Configurer le routing pour le groupe famille
+- Implémenter la structure de base
+- Développer `(tabs)/_layout.tsx` avec bottom tab bar
+- Configurer les 4 onglets avec icônes et labels
+- Gérer la navigation entre sections
+- Implémenter `dashboard.tsx` avec message de bienvenue
+- Afficher la prochaine activité (carte conditionnelle)
+- Ajouter le paragraphe explicatif
+- Intégrer les boutons d'action
+- Développer `settings.tsx` avec formulaire
+- Gérer la modification du nom de famille
+- Configurer les préférences de notifications 
+- Créer les 4 pages vides avec message "Bientôt disponible"
+
+
+### **Estimation de la complexité** : 8 points
