@@ -6,12 +6,12 @@ Chaque étudiant doit indiquer :
 
 | Etudiants  | US perso   | lien backlog |
 |------------|------------|------------|
-| DIALLO Alhssanesanée    | Texte 1-2  | Texte 1-3  |
-| ARENS Benjamin    | Texte 2-2  | Texte 2-3  |
-| MAYALA-LUNEKO Loyde   | Texte 3-2  | Texte 3-3  |
-| AMORY Hippolyte   | Texte 4-2  | Texte 4-3  |
+| DIALLO Alhssanesanée    | US-307  | [Vue temporelle des événements](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766134&issue=toruke%7CGentlebaby3000%7C45) |
+| ARENS Benjamin    | US-  | [text](url)  |
+| MAYALA-LUNEKO Loyde   | US-  | [text](url)  |
+| AMORY Hippolyte   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)   |
 | SCHOONYANS Ann-Lore   | US-109  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54)  |
-| BOUZIANI Rajae   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)  |
+| BOUZIANI Rajae   | US-| [text](url)|
 
 ### Caractéristiques des US individuelles
 - Spécifiques au projet (pas génériques comme une page de login)  
