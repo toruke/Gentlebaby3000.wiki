@@ -8,9 +8,9 @@
 ### [5. Sprints](https://github.com/toruke/Gentlebaby3000/wiki/E.-Sprints)
 ### [6. Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
 ### [7. Méthodologie](https://github.com/toruke/Gentlebaby3000/wiki/G.-M%C3%A9thodologie)
-### [8. Architecture Schémas](url)
-### [9. Testing](url)
-### [10. Sécurité](url)
+### [8. Architecture Schémas](https://github.com/toruke/Gentlebaby3000/wiki/H.-Architecture---Sch%C3%A9mas)
+### [9. Testing](https://github.com/toruke/Gentlebaby3000/wiki/I.-Testing)
+### [10. Sécurité](https://github.com/toruke/Gentlebaby3000/wiki/J.-S%C3%A9curit%C3%A9)
 ### [11. Hébergement](url)
 ### [12. Devops](url)
 ### [13. RGPD](url)
@@ -25,5 +25,4 @@
 
 ### B. Résumé Des Activités
 ### C. Application
-### [E. Gestionnaire de tâches](https://github.com/users/toruke/projects/5)
 ### F. Gestionnaire De Temps
