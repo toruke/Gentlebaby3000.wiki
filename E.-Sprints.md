@@ -15,7 +15,7 @@
 | Sprint 3 | | | |
 
 
-## B. Daily Scrum Meeting (+Responsable)
+## B. Daily Scrum Meeting (+Hassan)
 
 >- Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 >- Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
@@ -44,7 +44,7 @@
 | Sprint 3 | | | |
 
 
-## D. Sprint Retrospective (+ responsable)
+## D. Sprint Retrospective (+Hassan)
 
 >- Comment le sprint s'est-il déroulé ?
 >- Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
