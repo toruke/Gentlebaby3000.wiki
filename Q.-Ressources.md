@@ -29,7 +29,7 @@ Cela inclut notamment :
 - Planning Poker - https://planningpokeronline.com/EnemuVkRkZwCYfWGjkQR/
 - Politique de confidentialité d'un babyphone - https://babyphone.fr/pages/politique-de-confidentialite
 
-- Assemblage pico et audio - Add Audio to your Raspberry Pi Pico 
+- Add Audio to your Raspberry Pi Pico - https://www.youtube.com/watch?v=81-zLRHBG0o&t=271s
 
 
 
