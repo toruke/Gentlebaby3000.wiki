@@ -34,8 +34,6 @@ Cela inclut notamment :
 
 
 ###  Contributions issues d’IA  
-- Détail de ce qui a été généré par IA dans le projet (code, documentation, etc.)  
-- Indiquer l’outil utilisé (ChatGPT, Copilot, etc.)  
-- Expliquer brièvement dans quel cadre l’IA a été employée  
+Nous utilisons principalement ChatGPT, Copilot et Claude lorsque cela s’avérait nécessaire. L’IA a été employée pour nous donner un aperçu attentes du projet et de  mieux comprendre les consignes. Elle a été utilisée aussi pour corriger les fautes d’orthographe et de grammaire ou pour reformuler certaines tournures de phrases lors de la rédactions du Wiki. Lors du développement, l’IA nous aide plus tôt lorsqu’on bloque sur une erreur de codage ou pour explorer différentes approches possibles.
 
 ---
