@@ -7,7 +7,7 @@
 ### [4. Intégration](https://github.com/toruke/Gentlebaby3000/wiki/D.-Intégration)
 ### [5. Sprints](https://github.com/toruke/Gentlebaby3000/wiki/E.-Sprints)
 ### [6. Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
-### [7. Méthodologie] (https://github.com/toruke/Gentlebaby3000/wiki/G.-M%C3%A9thodologie)
+### [7. Méthodologie](https://github.com/toruke/Gentlebaby3000/wiki/G.-M%C3%A9thodologie)
 ### [8. Architecture Schémas](url)
 ### [9. Testing](url)
 ### [10. Sécurité](url)
