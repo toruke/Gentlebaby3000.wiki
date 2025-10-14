@@ -4,14 +4,14 @@ Chaque étudiant doit indiquer :
 - Quelle est sa **User Story personnelle** (US réalisée entièrement seul)  
 - Le lien vers le **backlog** correspondant  
 
-| Etudiants  | US perso   | lien backlog |
-|------------|------------|------------|
-| DIALLO Alhssanesanée    | US-307  | [Vue temporelle des événements](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766134&issue=toruke%7CGentlebaby3000%7C45) |
-| ARENS Benjamin    | US-  | [text](url)  |
-| MAYALA-LUNEKO Loyde   | US-  | [text](url)  |
-| AMORY Hippolyte   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)   |
-| SCHOONYANS Ann-Lore   | US-109  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54)  |
-| BOUZIANI Rajae   | US-| [text](url)|
+| Etudiants  | US perso   | lien backlog | lien vidéo |
+|------------|------------|------------|------------|
+| DIALLO Alhssanesanée    | US-307  | [Vue temporelle des événements](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766134&issue=toruke%7CGentlebaby3000%7C45) | [text](url)  |
+| ARENS Benjamin    | US-  | [text](url)  | [text](url)  |
+| MAYALA-LUNEKO Loyde   | US-  | [text](url)  | [text](url)  |
+| AMORY Hippolyte   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)   | [text](url)  |
+| SCHOONYANS Ann-Lore   | US-109  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54)  | [text](url)  |
+| BOUZIANI Rajae   | US-| [text](url)| [text](url)  |
 
 ### Caractéristiques des US individuelles
 - Spécifiques au projet (pas génériques comme une page de login)  
