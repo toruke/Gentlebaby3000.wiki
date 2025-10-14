@@ -10,8 +10,9 @@ Cela inclut notamment :
  Les références doivent également être mentionnées **au plus proche de l’information** dans les pages du wiki.  
 
 ###  Références utilisées  
-- [Nom / Titre de la ressource] – *lien ou référence complète*  
-- [Nom / Titre de la ressource] – *lien ou référence complète*  
+- Coder une Application mobile de notes avec React Native, Expo et Firebase - 
+ https://www.youtube.com/watch?v=arV7eBQaxMk
+- Difference B/W SQL & NoSQL Databases - https://www.youtube.com/watch?v=QwevGzVu_zk
 
 ###  Contributions issues d’IA  
 - Détail de ce qui a été généré par IA dans le projet (code, documentation, etc.)  
