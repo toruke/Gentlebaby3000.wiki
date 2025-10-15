@@ -8,7 +8,7 @@ Ce projet consiste en un système de babyphone intelligent qui alerte uniquement
 - DIALLO Alhssanesanée - Scrum Master 
 - ARENS Benjamin 
 - MAYALA-LUNEKO Loyde - Responsable Droit et RSE
-- AMORY Hippolyte - Product Owner
+- AMORY Hippolyte - Product Owner - mugino-poply
 - SCHOONYANS Ann-Lore 
 - BOUZIANI Rajae 
 
