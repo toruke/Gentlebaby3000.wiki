@@ -6,7 +6,7 @@ Ce projet consiste en un système de babyphone intelligent qui alerte uniquement
 
 ## Membres du groupe : 
 - DIALLO Alhssanesanée - Scrum Master 
-- ARENS Benjamin 
+- ARENS Benjamin (Toruke)
 - MAYALA-LUNEKO Loyde - Responsable Droit et RSE
 - AMORY Hippolyte - Product Owner - mugino-poply
 - SCHOONYANS Ann-Lore 
