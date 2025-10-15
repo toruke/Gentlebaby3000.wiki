@@ -23,6 +23,6 @@
 ### [20. Vidéo et screenshots](https://github.com/toruke/Gentlebaby3000/wiki/T.-Vid%C3%A9o-et-screenshots-du-projet)
 
 
-### B. Résumé Des Activités
-### C. Application
-### F. Gestionnaire De Temps
+### [Résumé Des Activités]( https://ephec.sharepoint.com/:x:/s/2025T3042Projetdintgration2-G03-Parking/EV_E1di0XpdHs7EwzyiaiTABx4O6cplZZnG4K5Kw_OfGHg) 
+### Application
+### Gestionnaire De Temps
