@@ -31,7 +31,7 @@ Le processus commence lorsqu'un **Tuteur** crée le compte, le noyau familial, e
 En tant que nouvel utilisateur connecté, je veux pouvoir créer une famille afin de pouvoir gérer ses membres et associer mes proches à mon compte.
 ### Description
 
-L’utilisateur connecté doit pouvoir à partir d’un bouton créer sa famille. Dans le formulaire qui apparait, l’utilisateur rentre le nom de sa famille (obligatoire) et un logo éventuel. Lors de la validation, une entrée est créée dans la collection falimy (avec name, createdBy, createdAt et un logo) et une autre dans la collection memberShip (avec familyId, userId qui est l’id de l’authentification, rôle qui est tuteur, status qui active par défaut, createdAt).
+L’utilisateur connecté doit pouvoir à partir d’un bouton créer sa famille. Dans le formulaire qui apparait, l’utilisateur rentre le nom de sa famille (obligatoire) et un logo éventuel. Lors de la validation, une entrée est créée dans la collection family (avec name, createdBy, createdAt et un logo) et une autre dans la collection memberShip (avec familyId, userId qui est l’id de l’authentification, rôle qui est tuteur, status qui active par défaut, createdAt).
 ### Critères d’acceptation 
 
 * Création réussie : Lorsque l’utilisateur connecté rentre les informations sur sa famille dans le formulaire et les valide, celle-ci créée une nouvelle famille dans la base de données et l’utilisateur apparait dans la famille comme tuteur. Un message de succès s’affiche et renvoie vers la page de gestion de la famille.
