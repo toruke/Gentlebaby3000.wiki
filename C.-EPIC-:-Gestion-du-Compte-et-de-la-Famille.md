@@ -623,4 +623,4 @@ Implémentation de l'interface d'entrée et de l'espace principal de l'applicati
 - Corrections UI/UX finales
 - Tests sur différents devices
 
-**Estimation de la complexité** : 5 points
+**Estimation de la complexité** : 8 points
