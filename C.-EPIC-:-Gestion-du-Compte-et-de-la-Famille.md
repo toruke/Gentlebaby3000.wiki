@@ -522,3 +522,105 @@ app/
 
 
 ### **Estimation de la complexité** : 8 points
+
+
+---
+
+
+## **US-119 - Pages de Bienvenue et d'Accueil**
+
+### **Informations générales**
+
+- **Code unique** : US-119
+- **Titre** : Création des pages de bienvenue et d'accueil principale
+- **Epic associé** : EPIC-100 - Expérience Utilisateur Foundation  
+- **Valeur pour le client** : Élevée (premier contact avec l'application)
+
+### **Description**
+
+**En tant qu'utilisateur**, je veux avoir une expérience immersive dès l'ouverture de l'application avec une page de bienvenue attractive, puis accéder à un espace d'accueil intuitif me permettant de visualiser et gérer mes familles, afin de naviguer facilement dans l'application et accéder rapidement à mes contenus.
+
+Implémentation de l'interface d'entrée et de l'espace principal de l'application, comprenant une page de bienvenue animée pour les nouveaux utilisateurs et une page d'accueil complète avec navigation et gestion des familles pour les utilisateurs connectés.
+
+
+### **Critères d'acceptation**
+
+**Scénario 1 : Page de bienvenue animée**
+- Étant donné que j'ouvre l'application pour la première fois
+- Quand la page de bienvenue s'affiche
+- Alors je vois des formes abstraites colorées animées en fond
+- Et je vois le logo de l'application au centre
+- Et je peux accéder à la connexion via un bouton visible
+- Et je peux accéder à l'inscription via un lien clair
+
+**Scénario 2 : Accès à l'authentification**
+- Étant donné que je suis sur la page de bienvenue
+- Quand je clique sur "Connexion"
+- Alors j'accède à la page de connexion
+- Et je peux retourner à la page de bienvenue
+
+**Scénario 3 : Page d'accueil connectée**
+- Étant donné que je suis authentifié
+- Quand j'accède à la page d'accueil
+- Alors je vois un header avec le logo compte, création famille et déconnexion
+- Et je vois la liste de mes familles sous forme de carrousel horizontal
+- Et chaque famille affiche son nom et son image
+- Et je peux cliquer sur une famille pour accéder à son espace
+
+**Scénario 4 : États vides et navigation**
+- Étant donné que je n'ai pas de famille
+- Quand j'accède à la page d'accueil
+- Alors je vois un message m'incitant à créer ma première famille
+- Et le bouton de création de famille est visible et fonctionnel
+
+### **Analyse technique**
+
+**Composants à développer :**
+- `WelcomeScreen` : Page avec animations et design attractif
+- `HomeScreen` : Interface principale avec header et carrousel
+- Intégration avec le système d'authentification existant
+- Navigation entre les pages via Expo Router
+
+**Technologies requises :**
+- `react-native-reanimated` pour les animations fluides
+- `expo-router` pour la navigation
+- `firebase/firestore` pour récupérer les données familles
+- Composants React Native pour l'UI
+
+**Données nécessaires :**
+- Liste des familles de l'utilisateur depuis Firestore
+- Informations utilisateur pour le header
+- État d'authentification pour l'affichage conditionnel
+
+### **Décomposition en sous-tâches**
+
+#### **Tâche 1 : Page de Bienvenue Animée** (8 points)
+- Création des formes abstraites animées avec couleurs pastels
+- Intégration du logo/au milieu des animations
+- Design des boutons de connexion et inscription
+- Animations fluides et performantes
+
+#### **Tâche 2 : Page d'Accueil Header** (5 points)
+- Header avec logo compte (navigation vers profil)
+- Bouton création de famille fonctionnel
+- Bouton déconnexion avec confirmation
+- Affichage conditionnel selon l'authentification
+
+#### **Tâche 3 : Carrousel des Familles** (8 points)
+- Composant carrousel horizontal scrollable
+- Carte famille avec image et nom
+- Gestion du clic vers l'espace famille
+- État vide avec message incitatif
+
+#### **Tâche 4 : Intégration et Données** (5 points)
+- Connexion avec Firestore pour récupérer les familles
+- Gestion des états de chargement
+- Intégration avec le système d'authentification
+- Tests de navigation et responsive design
+
+#### **Tâche 5 : Optimisation et Polish** 
+- Optimisation des performances des animations
+- Corrections UI/UX finales
+- Tests sur différents devices
+
+**Estimation de la complexité** : 5 points
