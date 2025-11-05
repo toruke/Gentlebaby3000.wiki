@@ -10,7 +10,7 @@ Chaque étudiant doit indiquer :
 | ARENS Benjamin    | US-  | [text](url)  | [text](url)  |
 | MAYALA-LUNEKO Loyde   | US-  | [text](url)  | [text](url)  |
 | AMORY Hippolyte   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)   | [text](url)  |
-| SCHOONYANS Ann-Lore   | US-109  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54)  | [text](url)  |
+| SCHOONYANS Ann-Lore   | US-109 & US-110  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54) & [Modification des rôles](https://github.com/users/toruke/projects/5?pane=issue&itemId=131766572&issue=toruke%7CGentlebaby3000%7C56) | [text](url)  |
 | BOUZIANI Rajae   | US-| [text](url)| [text](url)  |
 
 ### Caractéristiques des US individuelles
