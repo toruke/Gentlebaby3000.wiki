@@ -30,6 +30,30 @@ Garantir une organisation fluide et sans faille de la surveillance du bébé, en
 
 
 ---
+## US-200  - Création du planning de tour de garde
+
+**Code unique :** US-202  
+**Titre :** Ajouter un créneau horaire au planning  
+**Epic associé :** Planification et Suivi des Tours de Garde  
+**Valeur pour le client :** Élevée  
+
+En tant qu’utilisateur de l’application, je veux pouvoir consulter le planning des gardes afin de savoir quand c’est mon tour de garde et organiser mes disponibilités.
+
+### Description 
+
+L’utilisateur connecté peut visualiser le planning des tours de gardes. Le planning affiche les créneaux de garde des 24 prochaines heures (à partir de l’heure actuelle). L’utilisateur peut choisir une date précise ou la semaine entière (jour actuel + 6 jours suivants). Il pourra filtrer pour n’afficher que les créneaux d’un membre de la famille. Un bouton « Ajouter créneau » est disponible pour pouvoir ajouter un nouveau créneau.
+
+### Critères d’acceptation  
+
+* L’utilisateur connecté peut accéder à l’écran du Planning du tour de garde.
+* Le planning affiche les créneaux des 24 prochaines heure avec le nom du membre, l’heure de début et de fin de la garde.
+* L’utilisateur peut sélectionner une date spécifique ou la semaine entière.
+* L’utilisateur peut filtrer sur un membre de la famille et n’affiche que ses créneaux
+* Si aucun créneau n’est disponible, un message "Aucun créneau disponible" s’affiche.
+* Les boutons « Ajouter créneau » et « Passer en mode relais » sont visibles pour chaque membre.
+
+### Priorité : Elevée
+
 
 ## US-201 – Activation du mode relais par défaut
 
