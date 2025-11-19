@@ -20,7 +20,9 @@ Ce projet consiste en un système de babyphone intelligent qui alerte uniquement
 
 - [Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
 
-## Lien vers le résumé des activités 
-## Lien vers l'application
-## Lien vers le gestionnaire de tâches 
+## [Lien vers le résumé des activités](https://ephec.sharepoint.com/:x:/s/2025T3042Projetdintgration2-G03-Parking/EV_E1di0XpdHs7EwzyiaiTABx4O6cplZZnG4K5Kw_OfGHg) 
+
+## [Lien vers l'application](#)
+## [Lien vers le gestionnaire de tâches](https://github.com/toruke/Gentlebaby3000/wiki/Q.-Ressources) 
 ## Lien vers le gestionnaire de temps
+> on estime le temps avec les points pour le projet donc non implémenté"
