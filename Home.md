@@ -20,7 +20,7 @@ Ce projet consiste en un système de babyphone intelligent qui alerte uniquement
 
 - [Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
 
-## Lien vers le résumé d'activités 
+## Lien vers le résumé des activités 
 ## Lien vers l'application
 ## Lien vers le gestionnaire de tâches 
 ## Lien vers le gestionnaire de temps
