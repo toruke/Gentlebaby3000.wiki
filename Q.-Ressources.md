@@ -13,6 +13,7 @@ Cela inclut notamment :
 - Introduction à la création d'une application mobile avec React Native et Visual Studio Code - https://www.youtube.com/watch?v=gXrBpt9MLzE&list=PLkHw7J3J2iaqs6lmkxhT1lbLcCfcuIqZB&index=1
 - Coder une Application mobile de notes avec React Native, Expo et Firebase - 
  https://www.youtube.com/watch?v=arV7eBQaxMk
+- Choix technologie des tests  - https://reactnative.dev/docs/testing-overview
 
 - Difference B/W SQL & NoSQL Databases - https://www.youtube.com/watch?v=QwevGzVu_zk
 - choix la meilleure base de donnée pour une App mobile - https://www.youtube.com/watch?v=_idlG-jFbDA
