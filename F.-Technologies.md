@@ -68,3 +68,69 @@ Comme c'est une base de donnée NoSQL, si les requêtes sont complexes, on pourr
 :construction:TODO:construction: : revérifier les technologies choisi
 
 [ressource](https://archive.ph/rRy6y)
+
+---
+
+## Choix des technologies de Test
+
+Dans notre projet React Native avec Expo et Firebase, on doit mettre en place des tests unitaires, d’intégration et end-to-end. Pour chacun, nous avons sélectionné les outils les plus adaptés.
+
+### 1. Tests unitaires — : Jest
+
+Nous avons choisi Jest pour les tests unitaires. C’est la solution la plus adaptée pour un projet React Native, spécialement lorsqu’il utilise Expo et TypeScript.
+
+**Avantages : **
+- Intégré nativement dans l’écosystème React Native  
+- Support officiel d’Expo  
+- Rapide et fiable  
+- Fonctionne parfaitement pour tester des hooks, des fonctions pures et la logique Firebase  
+
+**Alternatives étudiées**
+
+| Outil | Avantages | Limites |
+|-------|-----------|---------|
+| **Vitest** | Très rapide, syntaxe moderne | Pas encore complètement mature pour React Native |
+| **Mocha + Chai** | Grande flexibilité | Intégration complexe et configuration lourde |
+
+### 2. Tests d’intégration — Choix : React Native Testing Library
+
+Pour les tests d’intégration, nous avons retenu React Native Testing Library (RNTL).
+
+**Avantages: **
+- Permet de tester l’interface comme un véritable utilisateur  
+- Compatible 100 % avec React Native  
+- S’intègre parfaitement avec Jest  
+- Permet de mocker Firebase (Auth, Firestore) facilement  
+
+**Limites**
+- Ne s’exécute pas sur un appareil réel  
+- Ne couvre pas les comportements natifs avancés
+
+**Alternatives étudiées**
+
+| Outil | Avantages | Limites |
+|-------|-----------|---------|
+| **Enzyme** | Ancien standard React | Plus maintenu et incompatible avec React Native moderne |
+
+### 3. Tests End-to-End — Choix : Maestro
+
+Pour les tests end-to-end, nous avons choisi Maestro.
+
+**Avantages : **
+- Compatible avec Expo Go (pas besoin de build natif)  
+- Installation simple, particulièrement sous Windows  
+- Scénarios en YAML, faciles à lire et maintenir  
+- Idéal pour tester des parcours utilisateurs complets sur un émulateur Android ou iOS
+
+**Limites**
+- Moins précis que Detox pour les interactions complexes  
+- Ne synchronise pas automatiquement les actions avec le thread UI  
+- Peut nécessiter des attentes explicites dans certains cas
+
+**Alternatives étudiées**
+
+| Outil | Avantages | Limites |
+|-------|-----------|---------|
+| **Detox** | Très puissant et synchronisé avec le thread UI ; idéal pour les apps natives | Ne fonctionne pas avec Expo Go ; nécessite un Dev Build ou Bare Workflow ; configuration complexe |
+
+[ressource](https://reactnative.dev/docs/testing-overview)
