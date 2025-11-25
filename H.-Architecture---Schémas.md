@@ -152,7 +152,80 @@ const firebaseConfig = FirebaseOptions(
 ```
 
 
-## **G. Documents utiles**
+## Architecture Electronique
+
+
+### **Babyphone Emmeteur**
+```mermaid
+graph TD
+    subgraph PICO_W_EMETTR ["Raspberry Pi Pico W (Émetteur)"]
+        A["GP26 / ADC0"]
+        B["3V3 OUT"]
+        C["GND"]
+    end
+    
+    subgraph MICRO_GROVE ["Microphone Grove Analogique"]
+        D["Signal OUT (Fil Jaune/Blanc)"]
+        E["VCC"]
+        F["GND"]
+    end
+
+    D --> A
+    E --> B
+    F --> C
+```
+#### 1. Justification Électronique : Babyphone Émetteur (Microphone)
+
+Architecture : Le rôle de l'Émetteur est de transformer une variation de pression acoustique en une valeur numérique (conversion Analogique-Numérique, ADC) en vue d'une transmission série (Wi-Fi).
+
+| Broche Pico W | Broche Microphone | Fonction | Justification Électronique |
+|---------------|-------------------|----------|---------------------------|
+| 3V3 OUT | VCC | Alimentation du Module (VDD) | Le microphone Grove contient un préamplificateur qui nécessite une alimentation stable. Le Pico W fournit un signal 3.3V régulé. |
+| GND | GND | Masse (VSS) | Établit le potentiel de référence (0V) commun au Pico W et au microphone. |
+| GP26 | Signal OUT | Entrée ADC (ADC0) | GP26 est la première entrée ADC du RP2040. Elle numérise le signal analogique du microphone sur 12 bits (valeurs 0 à 4095) à un taux de 8 kHz. |
+
+Babyphone recepteur
+
+```mermaid
+graph TD
+    subgraph PICO_W_RECEPTR ["Raspberry Pi Pico W (Récepteur)"]
+        G["GP16 / PWM (Port D16)"]
+        H["VBUS (5V CRITIQUE)"]
+        I["GND"]
+    end
+    
+    subgraph AMPLI_PAM8406 ["Amplificateur PAM8406"]
+        J["L IN (Signal)"]
+        K["VCC (Alimentation 5V)"]
+        L["GND (Alimentation)"]
+        M["LOUT +"]
+        N["LOUT -"]
+        O["GND (Signal)"]
+    end
+    
+    P["Haut-Parleur 8 Ohm"]
+
+    G -- "Signal D16" --> J
+    I -- "Masse Signal D16" --> O
+    H -- "Alimentation 5V VBUS" --> K
+    I -- "Masse Alimentation" --> L
+    M --> P
+    N --> P
+
+```
+#### 2. Justification Électronique : Babyphone Récepteur (Haut-Parleur)
+
+Architecture : Le Récepteur convertit les données numériques reçues par Wi-Fi en un signal audio analogique (PWM), puis amplifie ce signal pour le haut-parleur.
+
+| Broche Pico W | Broche Amplificateur (PAM8406) | Fonction | Justification Électronique et Critique |
+|---------------|--------------------------------|----------|--------------------------------------|
+| VBUS (5V) | VCC (Alimentation) | Alimentation de Puissance (VCC) | **CRITIQUE**. Le PAM8406 requiert 5V pour délivrer la puissance nécessaire au haut-parleur 8Ω. La broche VBUS (5V direct de l'USB) est utilisée car le 3.3V est insuffisant. |
+| GND (Alimentation) | GND (Alimentation) | Masse de Puissance | Complète la boucle d'alimentation 5V de l'amplificateur. |
+| GP16 | L IN (Signal) | Sortie PWM | GP16 génère le signal audio PWM. Le PAM8406 amplifie ce signal à très faible puissance. |
+| GND (Signal) | GND (Entrée Signal) | Masse du Signal | Fournit le potentiel de référence pour le signal audio entrant. |
+| LOUT + & LOUT - | Haut-Parleur 8Ω | Sortie Amplifiée | Ces bornes BTL (Bridge-Tied Load) fournissent le courant et la tension accrus pour piloter le haut-parleur. |
+
+## **H. Documents utiles**
 
 ### **Liens vers documentation** :
 - [Documentation de la DB](https://github.com/toruke/Gentlebaby3000/wiki/Base-de-donn%C3%A9e)
