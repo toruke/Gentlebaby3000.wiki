@@ -72,104 +72,101 @@ En tant qu'architecte technique, je veux définir l'architecture réseau et les 
 
 ---
 
-### **US-402 - Conception et implémentation du module Émetteur**
+### **US-TT-402 - Intégration Matérielle et Capture Audio (Émetteur)**
 **Informations générales**
-- **Code unique :** US-402
-- **Titre :** Conception et implémentation du module Émetteur (Capture & Stream)
-- **Epic associé :** Conception Matérielle et Synchronisation des Appareils
-- **Valeur pour le client :** Élevée
+- **Code unique :** US-TT-405
+- **Titre :** Intégration du Microphone Analogique et Driver ADC
+- **Epic associé :** Acquisition des Données et Traitement I/O
+- **Valeur pour le client :** Élevée (Fondation de la détection sonore)
 
 **Description**
-En tant qu'ingénieur système, je souhaite concevoir et coder le babyphone émetteur avec le Raspberry Pi Pico W et le Microphone Grove Analogique pour capter l'audio de la chambre de bébé et le diffuser en temps réel sur le réseau Wi-Fi via UDP.
+En tant qu'ingénieur matériel, je dois réaliser le montage physique du **Microphone Grove** sur le Pico W et développer le code de lecture analogique (ADC) pour transformer les ondes sonores physiques en données numériques exploitables, assurant une sensibilité suffisante pour capter les pleurs.
 
 **Critères d'acceptation**
-- **Scénario Connexion Réseau** : Étant donné le Pico W alimenté, lorsque la séquence de démarrage est lancée, alors l'appareil se connecte au réseau Wi-Fi, avec **désactivation explicite du mode économie d'énergie** (`WiFi.noLowPowerMode()`) pour minimiser le bruit électrique.
-- **Scénario Capture Audio** : Étant donné le microphone connecté à la broche **GP26 (ADC0)**, lorsque du son est émis, alors l'audio est numérisé à un taux d'échantillonnage de **8 kHz** (`sampleRate`).
-- **Scénario Streaming UDP** : Étant donné que le flux audio est capturé, alors les données sont segmentées en **paquets de 256 échantillons** et envoyées en continu à l'adresse IP statique du Récepteur.
-- **Scénario Stabilité** : Étant donné la fréquence élevée de l'envoi de paquets, le dispositif doit maintenir une connexion stable sans plantage ni désynchronisation sur une période de 8 heures.
+- **Scénario "Montage Physique"** : Le microphone est solidement connecté et reçoit une tension de 3.3V stable, sans court-circuit.
+- **Scénario "Acquisition Signal"** : La broche GP26 lit des valeurs cohérentes (centrées autour de ~2048 au silence) et réagit aux variations de pression acoustique.
+- **Scénario "Stabilité d'échantillonnage"** : Le code capture le signal strictement à 8 kHz pour éviter la déformation de la voix (effet robot/grave/aigu).
 
-**Analyse technique**
-- **Matériel :** Raspberry Pi Pico W, Microphone Grove Analogique.
-- **Câblage :** Microphone Grove directement sur les broches **GP26 (ADC0)**, **3V3 OUT** et **GND** du Pico W.
-- **Capture Audio :** Utilisation de l'ADC natif sur GP26 (ADC0).
-- **Optimisation Wi-Fi :** Implémentation de `WiFi.noLowPowerMode()` pour réduire les interférences.
-- **Protocole :** Utilisation du protocole **UDP** pour le streaming à faible latence.
+**Analyse technique & Câblage requis**
+- **Schéma de câblage (Hardware) :**
+  - **Signal Audio** : Connecter la sortie du Micro (Fil Jaune/Blanc) -> **Broche GP26 (ADC0)** du Pico W.
+  - **Alimentation** : Connecter VCC Micro -> **3V3 OUT** (Broche 36) du Pico W.
+  - **Masse** : Connecter GND Micro -> **GND** (Broche 38) du Pico W.
+- **Logiciel :** Utilisation de `adc_gpio_init(26)` et `adc_select_input(0)`.
+- **Traitement :** Lecture brute 12-bits (0-4095).
 
 **Décomposition en sous-tâches**
-1. Câblage physique du microphone sur GP26 (ADC0).
-2. Initialisation du Wi-Fi et désactivation du mode éco.
-3. Implémentation de la boucle de capture audio synchrone à 8 kHz.
-4. Implémentation de la segmentation et de l'envoi de paquets UDP (256 échantillons) vers l'IP cible.
+1. Réalisation du câblage physique (jumper wires) selon le schéma GP26/3V3/GND.
+2. Écriture du script d'initialisation ADC sur GP26.
+3. Calibrage de la boucle de temps (`delayMicroseconds`) pour obtenir précisemment 125µs entre chaque lecture (8 kHz).
+4. Validation visuelle des valeurs lues via le moniteur série (Plotter).
 
-**Estimation de la complexité :** 13 points
-
+**Estimation de la complexité :** 5 points
 ---
 
-### **US-403 - Conception et implémentation du module Récepteur**
+### **US-TT-406 - Intégration Matérielle et Sortie Amplifiée (Récepteur)**
 **Informations générales**
-- **Code unique :** US-403
-- **Titre :** Conception et implémentation du module Récepteur (Réception & Restitution Audio)
-- **Epic associé :** Conception Matérielle et Synchronisation des Appareils
-- **Valeur pour le client :** Critique
+- **Code unique :** US-TT-406
+- **Titre :** Intégration de l'Amplificateur PAM8406 et Driver Audio PWM
+- **Epic associé :** Acquisition des Données et Traitement I/O
+- **Valeur pour le client :** Critique (Qualité physique du son)
 
 **Description**
-En tant qu'ingénieur système, je souhaite concevoir et coder le babyphone récepteur avec le Raspberry Pi Pico W, l'amplificateur PAM8406 et le haut-parleur 8Ω pour recevoir le flux audio UDP, le lisser via un tampon circulaire, et le restituer sans artefacts sonores.
+En tant qu'ingénieur matériel, je dois câbler le circuit d'amplification de puissance (PAM8406) et le haut-parleur, en m'assurant que l'alimentation est suffisante (5V) pour éviter les grésillements, et implémenter le driver PWM avec gestion de tampon pour une sortie fluide.
 
 **Critères d'acceptation**
-- **Scénario Câblage et Alimentation** : Le signal audio est restitué via la broche **GP16 (PWMAudio)**. L'amplificateur **PAM8406 est alimenté de manière stable par la broche VBUS (5V)** du Pico W.
-- **Scénario Élimination des Artefacts Sonores** : Lorsque le Récepteur manque temporairement de paquets UDP, le système doit basculer sur un **silence absolu (valeur 0)** dans la sortie PWM, éliminant ainsi le "tic" assourdissant.
-- **Scénario Fluidité Audio** : Étant donné le flux UDP irrégulier, la lecture audio est gérée par une **architecture à Tampon Circulaire (Ring Buffer)** de 4096 échantillons, ce qui garantit une lecture fluide.
-- **Scénario Contrôle de Gain** : Le signal reçu est traité par un filtre passe-haut et une limitation de gain (`clamping`) avant d'être envoyé au PWM pour garantir l'absence de saturation numérique.
+- **Scénario "Puissance Électrique"** : L'amplificateur est alimenté en 5V via VBUS (et non 3.3V) pour garantir un volume sonore audible sans effondrement de tension.
+- **Scénario "Sortie PWM"** : Le signal audio est généré proprement sur la broche GP16 sans interférence avec le Wi-Fi.
+- **Scénario "Gestion du Silence"** : En l'absence de données dans le tampon, le système force la valeur PWM à 0 (silence) pour éviter le "TIC" électrique assourdissant.
 
-**Analyse technique**
-- **Matériel :** Raspberry Pi Pico W, Grove Shield, Amplificateur PAM8406, Haut-parleur 8Ω.
-- **Câblage :** Signal PWM sur **GP16** ; Alimentation de l'amplificateur PAM8406 directement sur la broche **VBUS (5V)**.
-- **Restitution Audio :** Utilisation de la bibliothèque `PWMAudio.h` sur GP16.
-- **Architecture Critique :** Mise en œuvre du **Tampon Circulaire (Ring Buffer)** pour la gestion du jitter réseau.
-- **Synchronisation :** Utilisation de la méthode de rappel (`pwm.onTransmit(audioCallback)`) pour la lecture audio ininterrompue.
-- **Traitement du Signal :** Intégration du filtre Passe-Haut logiciel et de la fonction de `clamping`.
-- **Optimisation Wi-Fi :** `WiFi.noLowPowerMode()` est utilisé pour réduire les interférences électriques.
-
-**Décomposition en sous-tâches**
-1. Câblage physique de l'amplificateur (signal GP16, alimentation VBUS 5V).
-2. Développement de l'architecture du Tampon Circulaire.
-3. Implémentation du `audioCallback` pour lire le tampon et gérer le silence (0) si le buffer est vide.
-4. Développement du code de réception UDP (`loop()`) pour alimenter le Tampon Circulaire.
-5. Implémentation du traitement du signal (HPF et limitation).
-
-**Estimation de la complexité :** 13 points
-
----
-
-### **TT-404 - Système de communication temps réel**
-**Informations générales**
-- **Code unique :** 404
-- **Titre :** Mise en place de la communication temps réel entre appareils
-- **Epic associé :** Conception Matérielle et Synchronisation des Appareils
-- **Valeur pour le client :** Élevée
-
-**Description**
-En tant qu'ingénieur réseau, je veux développer le système de communication temps réel afin d'assurer la synchronisation et le streaming audio avec une latence minimale.
-
-**Critères d'acceptation**
-- **Scénario synchronisation** : Étant donné un changement de statut, lorsque le récepteur est notifié, alors la mise à jour est propagée en < 500ms
-- **Scénario streaming audio** : Étant donné une détection de pleurs, lorsque l'audio est streamé, alors la latence bout-à-bout est < 1.5 secondes
-- **Scénario notifications** : Étant donné une alerte, lorsque la notification est générée, alors elle est reçue sur le récepteur en < 1 seconde
-
-**Analyse technique**
-- Implémentation protocole temps réel sur UDP
-- Buffering audio adaptatif
-- Mécanisme de qualité de service (QoS)
-- Gestion des paquets perdus
+**Analyse technique & Câblage requis**
+- **Schéma de câblage critique (Hardware) :**
+  - **Alimentation de Puissance** : Connecter **VBUS (Pin 40, 5V)** -> **VCC** de l'ampli PAM8406 (CRITIQUE pour le volume).
+  - **Signal Audio** : Connecter **GP16 (via D16)** -> **L_IN** de l'ampli.
+  - **Masses** : Relier les GND signal et alimentation.
+  - **Sortie** : Connecter Haut-Parleur -> Bornes **LOUT+ / LOUT-**.
+- **Logiciel :** Bibliothèque `PWMAudio.h`, fréquence 8 kHz.
+- **Architecture :** Implémentation logicielle d'un **Ring Buffer** (Tampon Circulaire) pour découpler la réception réseau de la lecture physique.
 
 **Décomposition en sous-tâches**
-1. Développement protocole de synchronisation
-2. Implémentation streaming audio compressé
-3. Système de notifications prioritaires
-4. Optimisation latence réseau
-5. Tests de charge et robustesse
+1. Soudure/Branchement de l'alimentation 5V (VBUS) vers l'amplificateur.
+2. Connexion du signal PWM sur GP16 et du haut-parleur.
+3. Développement de la fonction de rappel (Callback) audio pour alimenter le PWM.
+4. Implémentation de la logique de "Silence Forcé" (écrire 0 quand buffer vide).
 
 **Estimation de la complexité :** 8 points
+
+---
+
+### **US-TT-404 - Architecture de Communication Temps Réel (Wi-Fi/UDP)**
+**Informations générales**
+- **Code unique :** US-TT-404
+- **Titre :** Implémentation du protocole de transport UDP basse latence
+- **Epic associé :** Transport et Synchronisation de la Communication
+- **Valeur pour le client :** Élevée (Instantanéité)
+
+**Description**
+En tant qu'ingénieur réseau, je dois établir le pont sans-fil entre les deux Pico W en utilisant le protocole UDP pour minimiser la latence, et configurer la gestion d'énergie du chipset Wi-Fi pour éviter les micro-coupures qui dégradent le son.
+
+**Critères d'acceptation**
+- **Scénario "Connexion Physique"** : Les modules Wi-Fi CYW43439 des Pico W s'initialisent correctement et maintiennent la liaison.
+- **Scénario "Stabilité Électromagnétique"** : Le mode économie d'énergie est désactivé (`noLowPowerMode`) pour empêcher les pics de courant qui créent du bruit dans l'audio.
+- **Scénario "Transport"** : Les paquets audio (chunks de 256 échantillons) transitent de l'émetteur au récepteur en moins de 200ms.
+
+**Analyse technique & Configuration**
+- **Matériel :** Puce Wi-Fi embarquée (Infineon CYW43439).
+- **Configuration Réseau :**
+  - Protocole : **UDP** (Pas de handshake TCP pour gagner du temps).
+  - Adressage : IP Statique définie côté Émetteur pour viser le Récepteur.
+- **Optimisation Matérielle :** Appel obligatoire à `WiFi.noLowPowerMode()` dans le `setup()` pour garder la radio active en permanence (évite le "hachage" du son).
+
+**Décomposition en sous-tâches**
+1. Configuration des identifiants SSID/Password et IP cible.
+2. Implémentation de la désactivation du mode Low Power.
+3. Développement de la segmentation des paquets (Sender) et recomposition (Receiver).
+4. Tests de portée et de latence réseau.
+
+**Estimation de la complexité :** 13 points
 
 ---
 
