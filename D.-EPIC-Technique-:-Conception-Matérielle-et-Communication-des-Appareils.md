@@ -74,7 +74,7 @@ En tant qu'architecte technique, je veux définir l'architecture réseau et les 
 
 ### **US-TT-402 - Intégration Matérielle et Capture Audio (Émetteur)**
 **Informations générales**
-- **Code unique :** US-TT-405
+- **Code unique :** 402
 - **Titre :** Intégration du Microphone Analogique et Driver ADC
 - **Epic associé :** Acquisition des Données et Traitement I/O
 - **Valeur pour le client :** Élevée (Fondation de la détection sonore)
@@ -104,9 +104,9 @@ En tant qu'ingénieur matériel, je dois réaliser le montage physique du **Micr
 **Estimation de la complexité :** 5 points
 ---
 
-### **US-TT-406 - Intégration Matérielle et Sortie Amplifiée (Récepteur)**
+### **US-TT-403 - Intégration Matérielle et Sortie Amplifiée (Récepteur)**
 **Informations générales**
-- **Code unique :** US-TT-406
+- **Code unique :** 403
 - **Titre :** Intégration de l'Amplificateur PAM8406 et Driver Audio PWM
 - **Epic associé :** Acquisition des Données et Traitement I/O
 - **Valeur pour le client :** Critique (Qualité physique du son)
@@ -140,7 +140,7 @@ En tant qu'ingénieur matériel, je dois câbler le circuit d'amplification de p
 
 ### **US-TT-404 - Architecture de Communication Temps Réel (Wi-Fi/UDP)**
 **Informations générales**
-- **Code unique :** US-TT-404
+- **Code unique :** 404
 - **Titre :** Implémentation du protocole de transport UDP basse latence
 - **Epic associé :** Transport et Synchronisation de la Communication
 - **Valeur pour le client :** Élevée (Instantanéité)
