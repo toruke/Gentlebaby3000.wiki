@@ -11,17 +11,19 @@ Concevoir et développer le réseau de communication fiable et sécurisé entre 
 - **Plan d'adressage** des appareils
 
 ### **2. Conception du Babyphone Émetteur (Chambre bébé)**
-- **Capteurs** : microphone, 
-- **Traitement audio** : détection de pleurs, réduction de bruit
-- **Module de communication** : Wi-Fi/Bluetooth
-- **Alimentation** et autonomie
-- **Boîtier** et aspects physiques
+- **Capteurs** : **Microphone Grove Analogique** (lecture sur GP26/ADC0).
+- **Traitement audio** : Acquisition du signal ADC à **8 kHz**. (Le traitement avancé comme la détection de pleurs ou la réduction de bruit n'est pas implémenté).
+- **Module de communication** : **Wi-Fi** (Pico W), utilisant le protocole **UDP** pour le streaming audio temps réel.
+- **Alimentation** et autonomie : Alimentation standard 5V (USB). Optimisation par **désactivation du mode économie d'énergie Wi-Fi** (`WiFi.noLowPowerMode()`) pour garantir la stabilité et réduire les interférences.
+- **Boîtier** et aspects physiques : Utilisation de câbles jumpers pour connecter le microphone au Pico W (hors Grove Shield).
 
 ### **3. Conception du Babyphone Récepteur (Parent)**
-- **Module de communication** avec l'émetteur
-- **Interface utilisateur minimale** : LED, bouton, haut-parleur
-- **Synchronisation** avec l'application smartphone
-- **Gestion de la connectivité**
+- **Module de communication** avec l'émetteur : **Wi-Fi** (Pico W), réception de flux **UDP** sur une adresse IP statique connue.
+- **Interface utilisateur minimale** : **Haut-parleur 8Ω** alimenté par l'**Amplificateur PAM8406**. Sortie audio PWM sur GP16 (librairie PWMAudio).
+- **Synchronisation** avec le flux : Mise en place d'une architecture de **Tampon Circulaire (Ring Buffer)** de 4096 échantillons pour fluidifier la lecture. Utilisation d'un **Callback** pour garantir la lecture audio ininterrompue.
+- **Gestion de la connectivité** : 
+    - L'amplificateur PAM8406 est alimenté par la broche **VBUS (5V)** du Pico W (connexion critique).
+    - Traitement du signal : implémentation d'un filtre HPF et d'un **silence forcé (valeur 0)** en cas de manque de données dans le buffer pour éliminer le bruit de "clic" ou de "tic".
 
 ### **4. Communication Temps Réel**
 - **Synchronisation état** (qui est en garde)
@@ -70,67 +72,72 @@ En tant qu'architecte technique, je veux définir l'architecture réseau et les 
 
 ---
 
-### **TT-402 - Conception du babyphone émetteur (chambre bébé)**
+### **US-402 - Conception et implémentation du module Émetteur**
 **Informations générales**
-- **Code unique :** 402
-- **Titre :** Développement du module émetteur avec capture audio
+- **Code unique :** US-402
+- **Titre :** Conception et implémentation du module Émetteur (Capture & Stream)
 - **Epic associé :** Conception Matérielle et Synchronisation des Appareils
 - **Valeur pour le client :** Élevée
 
 **Description**
-En tant qu'ingénieur matériel, je veux concevoir le babyphone émetteur avec le Pmod MIC2 afin de capturer et traiter l'audio de la chambre du bébé de manière fiable.
+En tant qu'ingénieur système, je souhaite concevoir et coder le babyphone émetteur avec le Raspberry Pi Pico W et le Microphone Grove Analogique pour capter l'audio de la chambre de bébé et le diffuser en temps réel sur le réseau Wi-Fi via UDP.
 
 **Critères d'acceptation**
-- **Scénario capture audio** : Étant donné le Pmod MIC2 connecté au Pico W, lorsque le bébé émet un son, alors l'audio est capturé avec un échantillonnage de 16 kHz
-- **Scénario détection pleurs** : Étant donné le flux audio capturé, lorsque des pleurs sont détectés, alors le système envoie une alerte immédiate
-- **Scénario réduction bruit** : Étant donné l'environnement bruyant, lorsque l'audio est traité, alors le bruit de fond est réduit de 70%
+- **Scénario Connexion Réseau** : Étant donné le Pico W alimenté, lorsque la séquence de démarrage est lancée, alors l'appareil se connecte au réseau Wi-Fi, avec **désactivation explicite du mode économie d'énergie** (`WiFi.noLowPowerMode()`) pour minimiser le bruit électrique.
+- **Scénario Capture Audio** : Étant donné le microphone connecté à la broche **GP26 (ADC0)**, lorsque du son est émis, alors l'audio est numérisé à un taux d'échantillonnage de **8 kHz** (`sampleRate`).
+- **Scénario Streaming UDP** : Étant donné que le flux audio est capturé, alors les données sont segmentées en **paquets de 256 échantillons** et envoyées en continu à l'adresse IP statique du Récepteur.
+- **Scénario Stabilité** : Étant donné la fréquence élevée de l'envoi de paquets, le dispositif doit maintenir une connexion stable sans plantage ni désynchronisation sur une période de 8 heures.
 
 **Analyse technique**
-- Intégration Pmod MIC2 avec Raspberry Pico W (SPI/I2S)
-- Algorithme de détection de pleurs basé sur fréquence et amplitude
-- Filtrage numérique pour réduction de bruit
-- Gestion de l'alimentation pour autonomie prolongée
+- **Matériel :** Raspberry Pi Pico W, Microphone Grove Analogique.
+- **Câblage :** Microphone Grove directement sur les broches **GP26 (ADC0)**, **3V3 OUT** et **GND** du Pico W.
+- **Capture Audio :** Utilisation de l'ADC natif sur GP26 (ADC0).
+- **Optimisation Wi-Fi :** Implémentation de `WiFi.noLowPowerMode()` pour réduire les interférences.
+- **Protocole :** Utilisation du protocole **UDP** pour le streaming à faible latence.
 
 **Décomposition en sous-tâches**
-1. Câblage et interface Pmod MIC2 avec Pico W
-2. Développement driver capture audio
-3. Implémentation algorithme détection pleurs
-4. Intégration réduction de bruit
-5. Tests de performance et calibration
+1. Câblage physique du microphone sur GP26 (ADC0).
+2. Initialisation du Wi-Fi et désactivation du mode éco.
+3. Implémentation de la boucle de capture audio synchrone à 8 kHz.
+4. Implémentation de la segmentation et de l'envoi de paquets UDP (256 échantillons) vers l'IP cible.
 
 **Estimation de la complexité :** 13 points
 
 ---
 
-### **TT-403 - Conception du babyphone récepteur (parent)**
+### **US-403 - Conception et implémentation du module Récepteur**
 **Informations générales**
-- **Code unique :** 403
-- **Titre :** Développement du module récepteur avec restitution audio
+- **Code unique :** US-403
+- **Titre :** Conception et implémentation du module Récepteur (Réception & Restitution Audio)
 - **Epic associé :** Conception Matérielle et Synchronisation des Appareils
-- **Valeur pour le client :** Élevée
+- **Valeur pour le client :** Critique
 
 **Description**
-En tant qu'ingénieur matériel, je veux concevoir le babyphone récepteur avec le Pmod I2S2 afin de restituer l'audio capturé et fournir une interface utilisateur minimale.
+En tant qu'ingénieur système, je souhaite concevoir et coder le babyphone récepteur avec le Raspberry Pi Pico W, l'amplificateur PAM8406 et le haut-parleur 8Ω pour recevoir le flux audio UDP, le lisser via un tampon circulaire, et le restituer sans artefacts sonores.
 
 **Critères d'acceptation**
-- **Scénario restitution audio** : Étant donné le Pmod I2S2 connecté, lorsque l'audio est reçu, alors il est restitué avec une latence < 1 seconde
-- **Scénario LED statut** : Étant donné la LED RGB, lorsque le statut change, alors la couleur s'adapte (vert=actif, rouge=alerte, bleu=veille)
-- **Scénario bouton contrôle** : Étant donné le bouton physique, lorsque pressé, alors le mode veille est activé/désactivé
+- **Scénario Câblage et Alimentation** : Le signal audio est restitué via la broche **GP16 (PWMAudio)**. L'amplificateur **PAM8406 est alimenté de manière stable par la broche VBUS (5V)** du Pico W.
+- **Scénario Élimination des Artefacts Sonores** : Lorsque le Récepteur manque temporairement de paquets UDP, le système doit basculer sur un **silence absolu (valeur 0)** dans la sortie PWM, éliminant ainsi le "tic" assourdissant.
+- **Scénario Fluidité Audio** : Étant donné le flux UDP irrégulier, la lecture audio est gérée par une **architecture à Tampon Circulaire (Ring Buffer)** de 4096 échantillons, ce qui garantit une lecture fluide.
+- **Scénario Contrôle de Gain** : Le signal reçu est traité par un filtre passe-haut et une limitation de gain (`clamping`) avant d'être envoyé au PWM pour garantir l'absence de saturation numérique.
 
 **Analyse technique**
-- Intégration Pmod I2S2 avec haut-parleur
-- Contrôle LED RGB avec PWM
-- Gestion des interruptions bouton
-- Synchronisation audio temps réel
+- **Matériel :** Raspberry Pi Pico W, Grove Shield, Amplificateur PAM8406, Haut-parleur 8Ω.
+- **Câblage :** Signal PWM sur **GP16** ; Alimentation de l'amplificateur PAM8406 directement sur la broche **VBUS (5V)**.
+- **Restitution Audio :** Utilisation de la bibliothèque `PWMAudio.h` sur GP16.
+- **Architecture Critique :** Mise en œuvre du **Tampon Circulaire (Ring Buffer)** pour la gestion du jitter réseau.
+- **Synchronisation :** Utilisation de la méthode de rappel (`pwm.onTransmit(audioCallback)`) pour la lecture audio ininterrompue.
+- **Traitement du Signal :** Intégration du filtre Passe-Haut logiciel et de la fonction de `clamping`.
+- **Optimisation Wi-Fi :** `WiFi.noLowPowerMode()` est utilisé pour réduire les interférences électriques.
 
 **Décomposition en sous-tâches**
-1. Câblage Pmod I2S2 et haut-parleur avec Pico W
-2. Développement driver sortie audio
-3. Implémentation contrôle LED RGB
-4. Gestion des entrées bouton
-5. Tests qualité audio et latence
+1. Câblage physique de l'amplificateur (signal GP16, alimentation VBUS 5V).
+2. Développement de l'architecture du Tampon Circulaire.
+3. Implémentation du `audioCallback` pour lire le tampon et gérer le silence (0) si le buffer est vide.
+4. Développement du code de réception UDP (`loop()`) pour alimenter le Tampon Circulaire.
+5. Implémentation du traitement du signal (HPF et limitation).
 
-**Estimation de la complexité :** 8 points
+**Estimation de la complexité :** 13 points
 
 ---
 
