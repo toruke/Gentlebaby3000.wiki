@@ -11,7 +11,7 @@ Chaque étudiant doit indiquer :
 | MAYALA-LUNEKO Loyde   | US-  | [text](url)  | [text](url)  |
 | AMORY Hippolyte   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)   | [text](url)  |
 | SCHOONYANS Ann-Lore   | US-109 & US-110  | [Gestion des rôles et des appareils](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766506&issue=toruke%7CGentlebaby3000%7C54) & [Modification des rôles](https://github.com/users/toruke/projects/5?pane=issue&itemId=131766572&issue=toruke%7CGentlebaby3000%7C56) | [text](url)  |
-| BOUZIANI Rajae   | US-| [text](url)| [text](url)  |
+| BOUZIANI Rajae   | US-116| [Profile enfant](https://github.com/users/toruke/projects/5/views/1?)| [vidéo](https://ephec.sharepoint.com/sites/2025T3042Projetdintgration2-G03-Parking/_layouts/15/stream.aspx?id=%2Fsites%2F2025T3042Projetdintgration2%2DG03%2DParking%2FDocuments%20partages%2FG03%2DGentleBaby%203000%20%28Babyphone%29%2Fvid%C3%A9o%5Fd%C3%A9mo%5Fus%5Fperso%2FUs%5Fperso%2DRajae%5FB%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E433c70e5%2Db2de%2D48d3%2Db55f%2Dd5dc6cb861b7)  |
 
 ### Caractéristiques des US individuelles
 - Spécifiques au projet (pas génériques comme une page de login)  
