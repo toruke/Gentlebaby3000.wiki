@@ -79,7 +79,7 @@ Dans notre projet React Native avec Expo et Firebase, on doit mettre en place de
 
 Nous avons choisi Jest pour les tests unitaires. C’est la solution la plus adaptée pour un projet React Native, spécialement lorsqu’il utilise Expo et TypeScript.
 
-**Avantages : **
+**Avantages :**
 - Intégré nativement dans l’écosystème React Native  
 - Support officiel d’Expo  
 - Rapide et fiable  
@@ -88,7 +88,7 @@ Nous avons choisi Jest pour les tests unitaires. C’est la solution la plus ada
 **Alternatives étudiées**
 
 | Outil | Avantages | Limites |
-|-------|-----------|---------|
+|-------|-----------|--------- |
 | **Vitest** | Très rapide, syntaxe moderne | Pas encore complètement mature pour React Native |
 | **Mocha + Chai** | Grande flexibilité | Intégration complexe et configuration lourde |
 
@@ -96,7 +96,7 @@ Nous avons choisi Jest pour les tests unitaires. C’est la solution la plus ada
 
 Pour les tests d’intégration, nous avons retenu React Native Testing Library (RNTL).
 
-**Avantages: **
+**Avantages:**
 - Permet de tester l’interface comme un véritable utilisateur  
 - Compatible 100 % avec React Native  
 - S’intègre parfaitement avec Jest  
@@ -116,7 +116,7 @@ Pour les tests d’intégration, nous avons retenu React Native Testing Library 
 
 Pour les tests end-to-end, nous avons choisi Maestro.
 
-**Avantages : **
+**Avantages :**
 - Compatible avec Expo Go (pas besoin de build natif)  
 - Installation simple, particulièrement sous Windows  
 - Scénarios en YAML, faciles à lire et maintenir  
