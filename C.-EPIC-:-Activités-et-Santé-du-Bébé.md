@@ -279,4 +279,48 @@ Cette vue doit présenter les tâches et événements dans l'ordre chronologique
 4. Indicateurs visuels d'état et de retard
 5. Navigation entre jours/semaines
 
+```mermaid
+graph TD
+    %% Styles - Couleurs de fond plus foncées et texte blanc (color:#fff)
+    classDef db fill:#8E24AA,stroke:#fff,stroke-width:2px,color:#fff;
+    classDef service fill:#F57F17,stroke:#fff,stroke-width:2px,color:#fff;
+    classDef logic fill:#005662,stroke:#fff,stroke-width:4px,color:#fff;
+    classDef ui fill:#1B5E20,stroke:#fff,stroke-width:2px,color:#fff;
+
+    subgraph Backend
+        FB[("Firebase Firestore\n(Collection: family/{id}/tasks)")]:::db
+    end
+
+    subgraph "Data Layer"
+        TS[("TaskService\n(Récupération brute)")]:::service
+    end
+
+    subgraph "Business Logic (Le Cerveau)"
+        H[("Hook: useFamilyTimeline\n(Gestion d'état & Refresh)")]:::service
+        TLS[("TimelineService\n(Algorithmes de calcul)")]:::logic
+    end
+
+    subgraph "UI Layer (Vue)"
+        Screen[("PlanningScreen\n(Vue Principale)")]:::ui
+        Weather[("WeatherTimelineBar\n(Barre Météo)")]:::ui
+        List[("TimelineItemCard\n(Liste Verticale)")]:::ui
+    end
+
+    %% Flux - J'ai aussi épaissi les traits pour le contraste
+    FB ===>|1. Raw JSON Data| TS
+    TS ===>|"2. Liste de Tâches (Array)"| H
+    
+    H == "3. Envoi Raw Tasks + CurrentTime" ==> TLS
+    
+    TLS -- "4. Calcul: getNextOccurrence" --> TLS
+    TLS -- "5. Calcul: Status (Overdue/Current)" --> TLS
+    TLS -- "6. Tri Chronologique" --> TLS
+    
+    TLS ===>|"7. Liste TimelineItems (Enrichie)"| H
+    
+    H ===>|8. Provide Data| Screen
+    Screen ===>|9. Filter Next 24h| Weather
+    Screen ===>|10. Group by Period| List
+```
+
 **Estimation de la complexité :** 8 points
