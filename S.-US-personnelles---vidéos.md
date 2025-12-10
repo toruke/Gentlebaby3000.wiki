@@ -6,7 +6,7 @@ Chaque étudiant doit indiquer :
 
 | Etudiants  | US perso   | lien backlog | lien vidéo |
 |------------|------------|------------|------------|
-| DIALLO Alhssanesanée    | US-307  | [Vue temporelle des événements](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766134&issue=toruke%7CGentlebaby3000%7C45) | [text](url)  |
+| DIALLO Alhssanesanée    | US-307  | [Vue temporelle des événements](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131766134&issue=toruke%7CGentlebaby3000%7C45) | [video](https://ephec.sharepoint.com/:v:/s/2025T3042Projetdintgration2-G03-Parking/IQD0Fv5YhunhSZu1r3I5feZCAUt7kmX736YJQ7_vOkC2x8s?e=qDGpYK)  |
 | ARENS Benjamin    | US-  | [text](url)  | [text](url)  |
 | MAYALA-LUNEKO Loyde   | US-  | [text](url)  | [text](url)  |
 | AMORY Hippolyte   | US-301  | [Créer une tâche](https://github.com/users/toruke/projects/5/views/1?pane=issue&itemId=131765404&issue=toruke%7CGentlebaby3000%7C35)   | [text](url)  |
