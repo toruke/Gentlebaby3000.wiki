@@ -43,9 +43,9 @@
 |--------|-------------|-------------------------------------------|-------------------------------|-------------------------------|
 | Sprint 1 | Hassan | **Déroulement** : Démo mitigée - progression visible mais aucun élément finalisé<br>**Présentation** : Application présentée comme une façade, manque d'infrastructure solide | **Retour client** : Prise de conscience que l'application n'était qu'une ébauche<br>**Points négatifs** : Base de données insuffisante, retard sur la partie matérielle du babyphone<br>**Problèmes identifiés** : Blocages sur les US dépendantes les unes des autres | **Impératifs** : Finaliser la base de données et trouver une solution pour la conception matérielle<br>**Priorités** : Dénouer les blocages entre US dépendantes<br>**Objectif** : Permettre à tous les membres de pouvoir avancer sur leurs tâches respectives |
 | Sprint 2 | Hassan | **Déroulement** : La démo s'est bien passée et a été remise à temps | **Retour** : La démo était bien mais voir l'état d'avancement de la partie électronique | **Impact** : Les US sont pratiquement finies mais vivent chacun de leur coté vu qu'il manque des éléments pour les assembler<br> **Objectif** : Pouvoir rassembler nos différentes US afin de les terminer |
-| Sprint 3 | | | | |
-| Sprint 4 | | | | |
-| Sprint 5 | | | | |
+| Sprint 3 | Hippolyte | **Déroulement**: bien passé| perplexe sur l'absence de certains membres, avis positif sur le début partie électronique, merge bloquant | beaucoup de branche sans merge|
+| Sprint 4 | Loyde | **Déroulement**: démo fait en distanciel | Content des avancements surtout du babyphone et merge effectué, intégrer Maestro pour les tests E2E dans VS code| On peut continuer les merges|
+| Sprint 5 |Rajae | **Déroulement**: remarque sur le traitement audio, avis positif sur l'ensemble du projet| Satisfait et contente du rendu | On sait continuer |
 
 
 ## D. Sprint Retrospective 
