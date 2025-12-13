@@ -35,7 +35,23 @@ Chaque membre du groupe a réalisé des tests sur ses propres user stories afin 
 
 Nombre de fichiers testés : 4 fichiers
 
-Nombre total de tests : 52 tests
+Nombre total de tests : 54 tests
+
+<img width="302" height="40" alt="image" src="https://github.com/user-attachments/assets/af461f0f-5b85-40e1-a4c5-e1bb829a5007" />
+
+Coverage des tests : 
+
+<img width="828" height="46" alt="image" src="https://github.com/user-attachments/assets/f2198c26-ce53-4de8-92b8-a0e58a49acda" />
+
+
+<img width="569" height="57" alt="image" src="https://github.com/user-attachments/assets/7aec2c4d-3c81-4eff-b67c-636bb3ca4bb7" />
+
+<br>
+
+<img width="594" height="32" alt="image" src="https://github.com/user-attachments/assets/b4ed707b-fe1f-4ec1-a384-27d9ac8feb7b" />
+
+<img width="652" height="36" alt="image" src="https://github.com/user-attachments/assets/5acefb21-1b4d-449a-8a40-aa45eb9f8c2b" />
+
 
 **Schoonyans Ann-Lore**
 
