@@ -11,12 +11,14 @@ De plus, si le parent non de garde souffre d’insomnie et va voir l’enfant, i
 ## B. Maquettes ou schémas
 
 ### Diagramme de navigation global 
-<img width="2000" height="1414" alt="maquette_chemin_1" src="https://github.com/user-attachments/assets/d8d3cd98-121f-42c0-a8f4-0eaff6d876c9" />
+
+<img width="1000" height="707" alt="maquette_chemin_1" src="https://github.com/user-attachments/assets/07ef232b-8dd0-42d9-8ec0-d8eeb7f504c2" />
 
 Ce schéma montre la structure de haut niveau, partant de la "Welcome page", passant par l'authentification (Inscription/Connexion) jusqu'aux sections principales (Accueil, Famille, Profile).
 
 ### Cartographie des fonctionnalités de l'espace Famille
-<img width="2000" height="1414" alt="maquette_chemin_2" src="https://github.com/user-attachments/assets/0b9a596f-74d9-445a-ab14-d919b13316aa" />
+
+<img width="1000" height="707" alt="maquette_chemin_2" src="https://github.com/user-attachments/assets/f6c532f4-712a-47a1-aea4-e3724faf863d" />
 
 Ce schéma zoome spécifiquement sur le module "Famille" et décompose chaque sous-menu (Dashboard, Activité, Tour de Garde, Gestion Famille, Planning) en actions précises (ex: "ajouter tache", "modifier rôle").
 
