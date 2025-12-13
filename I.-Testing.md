@@ -11,6 +11,10 @@ Les tests d’intégration ont consisté à réaliser un ensemble de tests perme
 
 Grâce au coverage, nous pouvons constater que les fichiers testés présentent un taux de couverture élevé, ce qui correspond à l’objectif recherché afin de garantir la fiabilité du code.
 
+<img width="819" height="1200" alt="image" src="https://github.com/user-attachments/assets/b6b22df4-8ddb-465e-89a7-461f6eaf3d9e" />
+<img width="808" height="578" alt="image" src="https://github.com/user-attachments/assets/d7b3d5c7-5d46-4e5f-be8a-d2d5a7dc58e5" />
+
+
 ## D. Tests End 2 End
 
 Étant donné que les tests End-to-End prennent beaucoup de temps à être mis en place et exécutés, nous avons réalisé un seul test regroupant plusieurs fonctionnalités clés qu’un utilisateur pourrait effectuer.
