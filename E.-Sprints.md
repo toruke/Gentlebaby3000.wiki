@@ -1,76 +1,69 @@
 # 5. Sprints
 
-## A. Sprint Planning Meeting ( Hassan)
+## A. Sprint Planning Meeting
 
->- liste des US choisies, total de point (ou heures)
->- lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
->- (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche. )
->- (Note: Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité. )
+> - liste des US choisies, total de point (ou heures)
+> - lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
+> - (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche. )
+> - (Note: Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité. )
 
-
-| Sprint | Liste des US choisies | Total points | Déroulement / Points intéressants / Désaccords / Outils utilisés |
-|--------|-----------------------|--------------|-------------------------------------------------------------------|
-| Sprint 1 | - US-101 : Inscription tuteur (8)<br>- US-102 : Création profil de l'enfant (5)<br>- US-105 : Connexion (5)<br>- US-106 : Déconnexion (3)<br>- US-107 : Invitation de Membres (13)<br>- US-109 : Gestion des rôles et des appareils (13)<br>- US-110 : Modification des rôles (8)<br>- US-111 : Édition du profil utilisateur (8)<br>- US-115 : Révocation d'accès (8)<br>- US-301 : Créer une tâche (21)<br>- US-306 : Gestionnaire des tâches (8)<br>- Base de données (21) | 121 points | **Déroulement** : Priorisation des US constituant la base de l'application<br>**Points intéressants** : Beaucoup d'inconnus concernant l'application<br>**Désaccords** : Principalement d'accord sur les choix<br>**Difficultés** : Estimation difficile pour des tâches jamais réalisées auparavant<br>**Outils** : [planningpokeronline](https://planningpokeronline.com/) / discord (communication, notes brouillon) |
-| Sprint 2 |- US-100 : Inscription (13)<br>- US-101 : Inscription tuteur (8)<br>- US-102 : Création profil de l'enfant (5)<br>- US-105 : Connexion (5)<br>- US-106 : Déconnexion (3)<br>- US-107 : Invitation de Membres (13)<br>- US-109 : Gestion des rôles et des appareils (13)<br>- US-110 : Modification des rôles (8)<br>- US-111 : Édition du profil utilisateur (8)<br>- US-115 : Révocation d'accès (8)<br>- US-301 : Créer une tâche (21)<br>- US-306 : Gestionnaire des tâches (8)<br>- TT : Base de données (21)<br> - US-116 : Profile Enfant (13)<br>- US-117 : Interface du Compte Famille (8)<br>- US-118 : Interface du profil utilisateur <br>- TT-502 : Configuration du Linter ESLint (5)<br>- TT-503 : Implémentation de la structure du projet (3)| 163 points| **Déroulement** : Nous avons repris toutes les US du sprint 1 vu que aucune n'avait été terminée et rajouté d'autres qui était essentielles et dont on avait pas pris en compte |
-| Sprint 3 | - US-102 : Création profil de l'enfant (5)<br>- US-105 : Connexion (5)<br>- US-106 : Déconnexion (3)<br>- US-107 : Invitation de Membres (13)<br>- US-109 : Gestion des rôles et des appareils (13)<br>- US-110 : Modification des rôles (8)<br>- US-111 : Édition du profil utilisateur (8)<br>- US-115 : Révocation d'accès (8)<br>- US-301 : Créer une tâche (21)<br>- US-306 : Gestionnaire des tâches (8)<br> - US-116 : Profile Enfant (13)<br>- US-117 : Interface du Compte Famille (8)<br> - US-119 : Page de bienvenue et Acceuil (5)<br>- US-302 : Modification d'une tâche (13)<br>- US-307 : Vue temporelle des événements (13)| 144 points| Déroulement : Etant donné qu'on ne sait pas intégré les US du sprint 2 comme il manque certains éléments, on les a remise en sprint 3 et on a rajouté d'autres US qui n'avait pas encore été commencée |
+| Sprint | Responsable | Liste des US choisies | Total points | Déroulement / Points intéressants / Désaccords / Outils utilisés |
+|--------|-------------|-----------------------|--------------|-------------------------------------------------------------------|
+| Sprint 1 | Hassan | - US-101 : Inscription tuteur (8)<br>- US-102 : Création profil de l'enfant (5)<br>- US-105 : Connexion (5)<br>- US-106 : Déconnexion (3)<br>- US-107 : Invitation de Membres (13)<br>- US-109 : Gestion des rôles et des appareils (13)<br>- US-110 : Modification des rôles (8)<br>- US-111 : Édition du profil utilisateur (8)<br>- US-115 : Révocation d'accès (8)<br>- US-301 : Créer une tâche (21)<br>- US-306 : Gestionnaire des tâches (8)<br>- Base de données (21) | 121 points | **Déroulement** : Priorisation des US constituant la base de l'application<br>**Points intéressants** : Beaucoup d'inconnus concernant l'application<br>**Désaccords** : Principalement d'accord sur les choix<br>**Difficultés** : Estimation difficile pour des tâches jamais réalisées auparavant<br>**Outils** : [planningpokeronline](https://planningpokeronline.com/) / discord (communication, notes brouillon) |
+| Sprint 2 | Hassan | - US-100 : Inscription (13)<br>- US-101 : Inscription tuteur (8)<br>- US-102 : Création profil de l'enfant (5)<br>- US-105 : Connexion (5)<br>- US-106 : Déconnexion (3)<br>- US-107 : Invitation de Membres (13)<br>- US-109 : Gestion des rôles et des appareils (13)<br>- US-110 : Modification des rôles (8)<br>- US-111 : Édition du profil utilisateur (8)<br>- US-115 : Révocation d'accès (8)<br>- US-301 : Créer une tâche (21)<br>- US-306 : Gestionnaire des tâches (8)<br>- TT : Base de données (21)<br> - US-116 : Profile Enfant (13)<br>- US-117 : Interface du Compte Famille (8)<br>- US-118 : Interface du profil utilisateur <br>- TT-502 : Configuration du Linter ESLint (5)<br>- TT-503 : Implémentation de la structure du projet (3) | 163 points | **Déroulement** : Nous avons repris toutes les US du sprint 1 vu que aucune n'avait été terminée et rajouté d'autres qui était essentielles et dont on avait pas pris en compte |
+| Sprint 3 | Hassan | - US-102 : Création profil de l'enfant (5)<br>- US-105 : Connexion (5)<br>- US-106 : Déconnexion (3)<br>- US-107 : Invitation de Membres (13)<br>- US-109 : Gestion des rôles et des appareils (13)<br>- US-110 : Modification des rôles (8)<br>- US-111 : Édition du profil utilisateur (8)<br>- US-115 : Révocation d'accès (8)<br>- US-301 : Créer une tâche (21)<br>- US-306 : Gestionnaire des tâches (8)<br> - US-116 : Profile Enfant (13)<br>- US-117 : Interface du Compte Famille (8)<br> - US-119 : Page de bienvenue et Acceuil (5)<br>- US-302 : Modification d'une tâche (13)<br>- US-307 : Vue temporelle des événements (13) | 144 points | Déroulement : Etant donné qu'on ne sait pas intégré les US du sprint 2 comme il manque certains éléments, on les a remise en sprint 3 et on a rajouté d'autres US qui n'avait pas encore été commencée |
+| Sprint 4 | | | | |
+| Sprint 5 | | | | |
 
 
 ## B. Daily Scrum Meeting (+Hassan)
 
->- Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
->- Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
->- (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
+> - Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
+> - Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
+> - (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
 
-| Sprint | Communication durant le sprint | Organisation des Daily Scrum | Alternatives |
-|--------|-----------------------------------|----------------------------------|---------------------------------------------|
-| Sprint 1 | **Outils** : Discord, réunions en présentiel<br>**Fréquence** : Discussions quotidiennes sur Discord + réunions pendant les pauses déjeuner | **Quand** : Pendant les pauses de midi<br>**Durée** : ~1 heure par session<br>**Contenu** : Topo sur le déroulement des tâches, points bloquants et modifications | Réunions informelles pendant les pauses déjeuner<br>Communications asynchrones sur Discord<br>Entraide entre membres pour résoudre les problèmes techniques |
-| Sprint 2 | **Outils** : Discord, réunions en présentiel<br>**Fréquence** : Discussions quotidiennes sur Discord | **Quand** : Pendant les pauses de midi et après les cours<br>**Durée** : ~1 heure par session<br>**Contenu** : Topo sur le déroulement des tâches, points bloquants et modifications | |
-| Sprint 3 | | | |
-
+| Sprint | Responsable | Communication durant le sprint | Organisation des Daily Scrum | Alternatives |
+|--------|-------------|-----------------------------------|----------------------------------|---------------------------------------------|
+| Sprint 1 | Hassan | **Outils** : Discord, réunions en présentiel<br>**Fréquence** : Discussions quotidiennes sur Discord + réunions pendant les pauses déjeuner | **Quand** : Pendant les pauses de midi<br>**Durée** : ~1 heure par session<br>**Contenu** : Topo sur le déroulement des tâches, points bloquants et modifications | Réunions informelles pendant les pauses déjeuner<br>Communications asynchrones sur Discord<br>Entraide entre membres pour résoudre les problèmes techniques |
+| Sprint 2 | Hassan | **Outils** : Discord, réunions en présentiel<br>**Fréquence** : Discussions quotidiennes sur Discord | **Quand** : Pendant les pauses de midi et après les cours<br>**Durée** : ~1 heure par session<br>**Contenu** : Topo sur le déroulement des tâches, points bloquants et modifications | |
+| Sprint 3 | | | | |
+| Sprint 4 | | | | |
+| Sprint 5 | | | | |
 
 
 ## C. Sprint Review (Hassan)
 
->- Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
->- Quel est l'impact sur la suite du projet ?
->- (Note: essayer de rendre la démo agréable à regarder, réexpliquer le contexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
->- (L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
+> - Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
+> - Quel est l'impact sur la suite du projet ?
+> - (Note: essayer de rendre la démo agréable à regarder, réexpliquer le contexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
+> - (L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
 
 
-| Sprint | Déroulement de la Démo / Présentateur(s) | Commentaires & Avis du client | Impact sur la suite du projet |
-|--------|-------------------------------------------|-------------------------------|-------------------------------|
-| Sprint 1 | **Déroulement** : Démo mitigée - progression visible mais aucun élément finalisé<br>**Présentation** : Application présentée comme une façade, manque d'infrastructure solide | **Retour client** : Prise de conscience que l'application n'était qu'une ébauche<br>**Points négatifs** : Base de données insuffisante, retard sur la partie matérielle du babyphone<br>**Problèmes identifiés** : Blocages sur les US dépendantes les unes des autres | **Impératifs** : Finaliser la base de données et trouver une solution pour la conception matérielle<br>**Priorités** : Dénouer les blocages entre US dépendantes<br>**Objectif** : Permettre à tous les membres de pouvoir avancer sur leurs tâches respectives |
-| Sprint 2 | **Déroulement** : La démo s'est bien passée et a été remise à temps | **Retour** : La démo était bien mais voir l'état d'avancement de la partie électronique | **Impact** : Les US sont pratiquement finies mais vivent chacun de leur coté vu qu'il manque des éléments pour les assembler<br> **Objectif** : Pouvoir rassembler nos différentes US afin de les terminer |
-| Sprint 3 | | | |
+| Sprint | Responsable | Déroulement de la Démo / Présentateur(s) | Commentaires & Avis du client | Impact sur la suite du projet |
+|--------|-------------|-------------------------------------------|-------------------------------|-------------------------------|
+| Sprint 1 | Hassan | **Déroulement** : Démo mitigée - progression visible mais aucun élément finalisé<br>**Présentation** : Application présentée comme une façade, manque d'infrastructure solide | **Retour client** : Prise de conscience que l'application n'était qu'une ébauche<br>**Points négatifs** : Base de données insuffisante, retard sur la partie matérielle du babyphone<br>**Problèmes identifiés** : Blocages sur les US dépendantes les unes des autres | **Impératifs** : Finaliser la base de données et trouver une solution pour la conception matérielle<br>**Priorités** : Dénouer les blocages entre US dépendantes<br>**Objectif** : Permettre à tous les membres de pouvoir avancer sur leurs tâches respectives |
+| Sprint 2 | Hassan | **Déroulement** : La démo s'est bien passée et a été remise à temps | **Retour** : La démo était bien mais voir l'état d'avancement de la partie électronique | **Impact** : Les US sont pratiquement finies mais vivent chacun de leur coté vu qu'il manque des éléments pour les assembler<br> **Objectif** : Pouvoir rassembler nos différentes US afin de les terminer |
+| Sprint 3 | | | | |
+| Sprint 4 | | | | |
+| Sprint 5 | | | | |
 
 
 ## D. Sprint Retrospective (+Hassan)
 
->- Comment le sprint s'est-il déroulé ?
->- Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
->- Qu'est-ce qui s'est bien passé
->- Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
->- Que pensez-vous…
+> - Comment le sprint s'est-il déroulé ?
+> - Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
+> - Qu'est-ce qui s'est bien passé
+> - Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
+> - Que pensez-vous…
    des résultats obtenus ?
    de l'efficacité de l'équipe ? Des relations dans l'équipe ?
    de vos méthodes de travail ? Des outils que vous utilisez ?
    de ce que vous pourriez faire pour améliorer votre productivité ?
 
-| Sprint | Déroulement du sprint | Vélocité prévue / réelle | Points positifs | Points à améliorer (et comment) | Retour global de l'équipe (résultats, efficacité, outils, relations, etc.) |
-|--------|------------------------|---------------------------|------------------|-------------------------------|------------------------------------------------------------|
-| Sprint 1 | Déroulement difficile - démarrage tardif du développement (3 jours avant la démo) et blocages techniques majeurs | Prévision : 120 points<br>Réel : 0 point (aucune US terminée) | - Bonne communication et discussions dans l'équipe<br>- Flexibilité face aux changements<br>- Prise de conscience collective des problèmes | **Points à améliorer** :<br>- Démarrer le développement plus tôt<br>- Finaliser la base de données en priorité<br>- Mieux planifier les dépendances entre US<br><br>**Solutions** :<br>- Anticiper le début du développement<br>- Traiter d'abord les US bloquantes (base de données)<br>- Réorganiser la répartition des US selon leurs dépendances | **Résultats** : Aucune US finalisée mais apprentissage important<br>**Efficacité** : Faible due aux blocages techniques<br>**Relations** : Bonnes relations et communication dans l'équipe<br>**Outils** : Adéquats mais besoin de meilleure planification<br>**Méthodes** : Nécessité d'anticiper les dépendances et de prioriser les infrastructures |
-| Sprint 2 | Il s'est globalement bien passé, chacun a pu avancer dans ses US et faire évoluer le projet | Prévision : 155 points<br>Réel : 50 points | - Bonne communication et discussions dans l'équipe <br>- Prise de conscience collective des problèmes| Terminer les US manquantes afin de pouvoir clôturer les autres US qui en ont besoin| **Résultats** : Plusieurs US ont été finalisée et d'autres sont sur le point d'être terminée<br>**Efficacité** : Bonne mais pouvant être améliorée<br> **Relations** : Bonnes relations et communication dans l'équipe<br> **Outils** : Adéquats mais besoin de meilleure planification
-| Sprint 3 | | | | | |
-
-
-
-
-
-
-
-
-
-
-
-
-
+| Sprint | Responsable | Déroulement du sprint | Vélocité prévue / réelle | Points positifs | Points à améliorer (et comment) | Retour global de l'équipe (résultats, efficacité, outils, relations, etc.) |
+|--------|-------------|------------------------|---------------------------|------------------|-------------------------------|------------------------------------------------------------|
+| Sprint 1 | Hassan | Déroulement difficile - démarrage tardif du développement (3 jours avant la démo) et blocages techniques majeurs | Prévision : 120 points<br>Réel : 0 point (aucune US terminée) | - Bonne communication et discussions dans l'équipe<br>- Flexibilité face aux changements<br>- Prise de conscience collective des problèmes | **Points à améliorer** :<br>- Démarrer le développement plus tôt<br>- Finaliser la base de données en priorité<br>- Mieux planifier les dépendances entre US<br><br>**Solutions** :<br>- Anticiper le début du développement<br>- Traiter d'abord les US bloquantes (base de données)<br>- Réorganiser la répartition des US selon leurs dépendances | **Résultats** : Aucune US finalisée mais apprentissage important<br>**Efficacité** : Faible due aux blocages techniques<br>**Relations** : Bonnes relations et communication dans l'équipe<br>**Outils** : Adéquats mais besoin de meilleure planification<br>**Méthodes** : Nécessité d'anticiper les dépendances et de prioriser les infrastructures |
+| Sprint 2 | Hassan | Il s'est globalement bien passé, chacun a pu avancer dans ses US et faire évoluer le projet | Prévision : 155 points<br>Réel : 50 points | - Bonne communication et discussions dans l'équipe <br>- Prise de conscience collective des problèmes| Terminer les US manquantes afin de pouvoir clôturer les autres US qui en ont besoin| **Résultats** : Plusieurs US ont été finalisée et d'autres sont sur le point d'être terminée<br>**Efficacité** : Bonne mais pouvant être améliorée<br> **Relations** : Bonnes relations et communication dans l'équipe<br> **Outils** : Adéquats mais besoin de meilleure planification |
+| Sprint 3 | | | | | | |
+| Sprint 4 | | | | | | |
+| Sprint 5 | | | | | | |
