@@ -20,7 +20,8 @@ Ce test couvre notamment :
 * l’accès à l’accueil de la famille
 * la navigation vers la gestion de la famille
 * la modification du rôle d’un membre de la famille
-Une vidéo illustre le bon déroulement de ce scénario.
+
+Une [vidéo](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/[Test_End_to_End.mp4](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/Test_End_to_End.mp4?csf=1&web=1&e=FG9Rzn)?csf=1&web=1&e=FG9Rzn) illustre le bon déroulement de ce scénario.
 
 ## E. Tests physiques
 
@@ -37,7 +38,7 @@ Nombre de fichiers testés : 4 fichiers
 
 Nombre total de tests : 25 tests
 
-Coverage des test :
+Coverage des tests :
 
 <img width="844" height="259" alt="image" src="https://github.com/user-attachments/assets/00a8fdaa-f59d-47e6-ad54-5198b99a2c71" />
 
