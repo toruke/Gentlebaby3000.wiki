@@ -3,6 +3,11 @@
 
 Pour les tests unitaires, nous avons testé les fonctions présentes dans notre code de manière isolée. Nous avons utilisé des valeurs attendues, des valeurs limites ainsi que des valeurs incorrectes afin de vérifier le bon comportement du code dans différents cas.
 
+<img width="599" height="1119" alt="image" src="https://github.com/user-attachments/assets/64e56e1c-0ade-4d3f-bf6d-518ea13c8068" />
+<br>
+<img width="602" height="952" alt="image" src="https://github.com/user-attachments/assets/8ac04a55-fcbf-469a-b28c-52892f17e4ce" />
+
+
 ## B. Tests d’intégration
 
 Les tests d’intégration ont consisté à réaliser un ensemble de tests permettant de vérifier que les différents services et hooks interagissent correctement entre eux.
@@ -11,7 +16,7 @@ Les tests d’intégration ont consisté à réaliser un ensemble de tests perme
 
 Grâce au coverage, nous pouvons constater que les fichiers testés présentent un taux de couverture élevé, ce qui correspond à l’objectif recherché afin de garantir la fiabilité du code.
 
-<img width="819" height="1200" alt="image" src="https://github.com/user-attachments/assets/b6b22df4-8ddb-465e-89a7-461f6eaf3d9e" />
+<img width="819" height="1200" alt="image" src="https://github.com/user-attachments/assets/b6b22df4-8ddb-465e-89a7-461f6eaf3d9e" /><br>
 <img width="808" height="578" alt="image" src="https://github.com/user-attachments/assets/d7b3d5c7-5d46-4e5f-be8a-d2d5a7dc58e5" />
 
 
