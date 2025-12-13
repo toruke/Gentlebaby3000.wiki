@@ -22,7 +22,7 @@ Ce test couvre notamment :
 * la modification du rôle d’un membre de la famille
 
 Une [vidéo](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/[Test_End_to_End.mp4](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/Test_End_to_End.mp4?csf=1&web=1&e=FG9Rzn)?csf=1&web=1&e=FG9Rzn) illustre le bon déroulement de ce scénario.
-[text](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/[Test_End_to_End.mp4](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/Test_End_to_End.mp4?csf=1&web=1&e=zFBBOs)?csf=1&web=1&e=zFBBOs)
+[text](https://ephec.sharepoint.com/sites/2025T3042Projetdintgration2-G03-Parking/_layouts/15/stream.aspx?id=%2Fsites%2F2025T3042Projetdintgration2%2DG03%2DParking%2FDocuments%20partages%2FG03%2DGentleBaby%203000%20%28Babyphone%29%2FTest%5FEnd%5Fto%5FEnd%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3f20890b%2Da8f2%2D475e%2D91bc%2D7b14a0fbe33c)
 
 ## E. Tests physiques
 
