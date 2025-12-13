@@ -26,9 +26,9 @@
 |--------|-------------|-----------------------------------|----------------------------------|---------------------------------------------|
 | Sprint 1 | Hassan | **Outils** : Discord, réunions en présentiel<br>**Fréquence** : Discussions quotidiennes sur Discord + réunions pendant les pauses déjeuner | **Quand** : Pendant les pauses de midi<br>**Durée** : ~1 heure par session<br>**Contenu** : Topo sur le déroulement des tâches, points bloquants et modifications | Réunions informelles pendant les pauses déjeuner<br>Communications asynchrones sur Discord<br>Entraide entre membres pour résoudre les problèmes techniques |
 | Sprint 2 | Hassan | **Outils** : Discord, réunions en présentiel<br>**Fréquence** : Discussions quotidiennes sur Discord | **Quand** : Pendant les pauses de midi et après les cours<br>**Durée** : ~1 heure par session<br>**Contenu** : Topo sur le déroulement des tâches, points bloquants et modifications | |
-| Sprint 3 | | | | |
-| Sprint 4 | | | | |
-| Sprint 5 | | | | |
+| Sprint 3 | Ann-Lore | **Outils** : Discord<br>**Fréquence** : Discussions faible (période vacance) | **Quand** : Après les cours<br>**Durée** : ~1 heure par session<br> | |
+| Sprint 4 | Benjamin | **Outils** : Discord et surtout à l'oral <br>**Fréquence** : Discussions | **Quand** : Pendant et après les cours <br>**Durée** : ~2 heure par session<br> | |
+| Sprint 5 | Rajae | **Outils** : Discord et à l'oral <br>**Fréquence** : Discussions | **Quand** : Pendant et après les cours <br>**Durée** : ~2 heure par session<br> | |
 
 
 ## C. Sprint Review 
