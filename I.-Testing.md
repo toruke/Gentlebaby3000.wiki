@@ -22,6 +22,7 @@ Ce test couvre notamment :
 * la modification du rôle d’un membre de la famille
 
 Une [vidéo](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/[Test_End_to_End.mp4](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/Test_End_to_End.mp4?csf=1&web=1&e=FG9Rzn)?csf=1&web=1&e=FG9Rzn) illustre le bon déroulement de ce scénario.
+[text](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/[Test_End_to_End.mp4](https://ephec.sharepoint.com/:v:/r/sites/2025T3042Projetdintgration2-G03-Parking/Documents%20partages/G03-GentleBaby%203000%20(Babyphone)/Test_End_to_End.mp4?csf=1&web=1&e=zFBBOs)?csf=1&web=1&e=zFBBOs)
 
 ## E. Tests physiques
 
