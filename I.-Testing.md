@@ -1,6 +1,54 @@
 # 9. Testing
-## A. Tests unitaires + code coverage
+## A. Tests unitaires 
+
+Pour les tests unitaires, nous avons testé les fonctions présentes dans notre code de manière isolée. Nous avons utilisé des valeurs attendues, des valeurs limites ainsi que des valeurs incorrectes afin de vérifier le bon comportement du code dans différents cas.
+
 ## B. Tests d’intégration
-## C. Tests End 2 End
-## D. Tests physiques
-## E. Bilan
+
+Les tests d’intégration ont consisté à réaliser un ensemble de tests permettant de vérifier que les différents services et hooks interagissent correctement entre eux.
+
+## C. Coverage
+
+Grâce au coverage, nous pouvons constater que les fichiers testés présentent un taux de couverture élevé, ce qui correspond à l’objectif recherché afin de garantir la fiabilité du code.
+
+## D. Tests End 2 End
+
+Étant donné que les tests End-to-End prennent beaucoup de temps à être mis en place et exécutés, nous avons réalisé un seul test regroupant plusieurs fonctionnalités clés qu’un utilisateur pourrait effectuer.
+Ce test couvre notamment :
+* la connexion
+* la sélection d’une famille spécifique
+* l’accès à l’accueil de la famille
+* la navigation vers la gestion de la famille
+* la modification du rôle d’un membre de la famille
+Une vidéo illustre le bon déroulement de ce scénario.
+
+## E. Tests physiques
+
+Chaque fonctionnalité implémentée a été testée sur un émulateur Android via Expo Go afin de vérifier que le comportement observé correspondait bien au comportement attendu.
+
+## F. Bilan
+Chaque membre du groupe a réalisé des tests sur ses propres user stories afin de s’assurer que le code était suffisamment robuste, sécurisé et fonctionnait conformément aux attentes.
+
+**Diallo Alhssanesanée**
+
+**Schoonyans Ann-Lore**
+
+Nombre de fichiers testés : 4 fichiers
+
+Nombre total de tests : 25 tests
+
+Coverage des test :
+
+<img width="844" height="259" alt="image" src="https://github.com/user-attachments/assets/00a8fdaa-f59d-47e6-ad54-5198b99a2c71" />
+
+<img width="762" height="116" alt="image" src="https://github.com/user-attachments/assets/91a51204-fa6d-430d-a1e8-eac4b71773f9" />
+
+<img width="793" height="129" alt="image" src="https://github.com/user-attachments/assets/2079519b-8c49-44f1-bbc1-c4168296b806" />
+
+**Bouziani Rajae**
+
+**Arens Benjamin**
+
+**Mayala-Luneko Loyde**
+
+**Amaury Hippolyte**
