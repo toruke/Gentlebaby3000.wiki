@@ -16,7 +16,7 @@
 | Sprint 5 | | | | |
 
 
-## B. Daily Scrum Meeting (+Hassan)
+## B. Daily Scrum Meeting
 
 > - Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 > - Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
@@ -31,7 +31,7 @@
 | Sprint 5 | | | | |
 
 
-## C. Sprint Review (Hassan)
+## C. Sprint Review 
 
 > - Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
 > - Quel est l'impact sur la suite du projet ?
@@ -48,7 +48,7 @@
 | Sprint 5 | | | | |
 
 
-## D. Sprint Retrospective (+Hassan)
+## D. Sprint Retrospective 
 
 > - Comment le sprint s'est-il déroulé ?
 > - Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
