@@ -133,6 +133,7 @@ Pour les tests end-to-end, nous avons choisi Maestro.
 |-------|-----------|---------|
 | **Detox** | Très puissant et synchronisé avec le thread UI ; idéal pour les apps natives | Ne fonctionne pas avec Expo Go ; nécessite un Dev Build ou Bare Workflow ; configuration complexe |
 
+---
 ## Choix Électronique 
 
 ### Justification des Choix Technologiques pour le Babyphone
@@ -167,6 +168,7 @@ Pour les tests end-to-end, nous avons choisi Maestro.
 | **Haut-Parleur 5W 8Ω** | Transducteur de sortie. | **Standard / Adéquation de Puissance** : Correspond à la puissance de sortie maximale du PAM8406. Le choix d'une impédance de 8Ω est standard et permet d'éviter la surcharge de l'amplificateur. | **Haut-Parleur de plus faible puissance** : Moins audible. |
 
 ### Schéma électronique : 
-[Liens](https://github.com/toruke/Gentlebaby3000/wiki/H.-Architecture---Sch%C3%A9mas#architecture-electronique)
+[Liens vers le schéma électronique et son câblage ](https://github.com/toruke/Gentlebaby3000/wiki/H.-Architecture---Sch%C3%A9mas#architecture-electronique)
 
-[ressource](https://reactnative.dev/docs/testing-overview)
+--- 
+[Ressource](https://reactnative.dev/docs/testing-overview)
