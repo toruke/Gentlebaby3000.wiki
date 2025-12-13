@@ -33,6 +33,10 @@ Chaque membre du groupe a réalisé des tests sur ses propres user stories afin 
 
 **Diallo Alhssanesanée**
 
+Nombre de fichiers testés : 4 fichiers
+
+Nombre total de tests : 52 tests
+
 **Schoonyans Ann-Lore**
 
 Nombre de fichiers testés : 4 fichiers
