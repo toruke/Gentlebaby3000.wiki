@@ -56,3 +56,7 @@ Les configurations critiques garantissant le succès du déploiement sont géré
 
 * **Principe :** Pour utiliser les services d'authentification sur Android, l'empreinte de signature de l'application (SHA-1) fournie par les EAS Credentials doit être enregistrée dans les paramètres du projet Firebase.
 * **Conséquence :** Si l'empreinte est manquante ou incorrecte, les tentatives de connexion échoueront silencieusement sur les applications compilées (APK/AAB).
+
+
+---
+[source](https://docs.expo.dev/build/setup/)
