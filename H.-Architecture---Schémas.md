@@ -108,7 +108,105 @@ service cloud.firestore {
 
 ## **D. Présentation de l'API**
 
-> à faire.. 
+```mermaid
+graph LR
+    %% Styles généraux et couleurs des fonds de subgraph
+    classDef app fill:#007BFF,stroke:#0056B3,stroke-width:3px;
+    classDef services fill:#FF8C00,stroke:#CC7000,stroke-width:3px;
+    classDef firebase fill:#DC3545,stroke:#B02A36,stroke-width:3px;
+    
+    %% Styles pour les éléments internes
+    classDef app_elem fill:#66B3FF,stroke:#0056B3,stroke-width:2px;
+    classDef services_elem fill:#FFB86E,stroke:#CC7000,stroke-width:2px;
+    classDef firebase_elem fill:#FF6B77,stroke:#B02A36,stroke-width:2px;
+    
+    %% Styles pour les flèches (Épaisseur seule, la couleur du texte est laissée par défaut)
+    linkStyle default stroke-width:2.5px, font-size:14px;
+    
+    subgraph Client ["📱 APPLICATION REACT NATIVE"]
+        direction TB
+        style Client fill:#007BFF,stroke:#0056B3
+        UI["Composants UI / Écrans"]:::app_elem
+        Hooks["Hooks Personnalisés<br/>(useSignUp, useChild, etc.)"]:::app_elem
+    end
+
+    subgraph API_Layer ["⚙️ COUCHE SERVICES (API INTERNE)"]
+        direction TB
+        style API_Layer fill:#FF8C00,stroke:#CC7000
+        
+        %% Le nœud transparent force le titre à s'afficher correctement.
+        A( )
+        style A fill:#FF8C00,stroke:#FF8C00
+        
+        AuthService["🔒 auth.ts<br/>(Gestion Identité)"]:::services_elem
+        UserService["👤 user.ts<br/>(Données Profil)"]:::services_elem
+        FamilyService["👨‍👩‍👧 familyService.ts<br/>(Famille & Fichiers)"]:::services_elem
+        PlanningService["📅 planning.ts<br/>(Agenda)"]:::services_elem
+    end
+
+    subgraph Backend ["🔥 BACKEND (API FIREBASE)"]
+        direction TB
+        style Backend fill:#DC3545,stroke:#B02A36
+        FirebaseAuth[("Authentication<br/>(Email/Mdp, Tokens)")]:::firebase_elem
+        Firestore[("Cloud Firestore<br/>(DB NoSQL)")]:::firebase_elem
+        Storage[("Cloud Storage<br/>(Fichiers)")]:::firebase_elem
+    end
+
+    %% Flux généraux
+    UI --> Hooks
+    Hooks -- "Auth & Logout" --> AuthService
+    Hooks -- "Lecture/Écriture Profil" --> UserService
+    Hooks -- "Création/Gestion Famille" --> FamilyService
+    Hooks -- "Lecture Planning" --> PlanningService
+    
+    %% Liaison Services <-> Backend
+    AuthService --> FirebaseAuth
+    UserService --> Firestore
+    FamilyService --> Firestore
+    FamilyService --> Storage
+    PlanningService --> Firestore
+    
+    %% Interactions directes (À optimiser)
+    Hooks -. "Appels Firebase directs<br/>(à éviter: ex. useSignup)" .-> FirebaseAuth
+```
+
+### I. Le Client (Bleu)
+
+Cette couche représente l'application front-end visible par l'utilisateur.
+
+| Élément | Description | Rôle |
+|---------|-------------|------|
+| **Composants UI / Écrans** | La vue pure de l'application (formulaires, boutons, affichage des données). | Déclenche les actions et affiche les résultats. |
+| **Hooks Personnalisés** | (ex: `useSignup`, `useCreateChild`, `useCurrentUserProfile`). | Gèrent la logique d'état (chargement, erreurs, validation) et orchestrent les appels à la couche Services. |
+
+**Principe clé :** Le Client ne doit jamais communiquer directement avec la base de données brute (Firestore, Storage).
+
+### II. La Couche Services (API Interne - Orange)
+
+C'est la couche d'abstraction et de logique métier de votre projet. C'est elle qui centralise tous les appels externes, agissant comme votre propre API.
+
+| Fichier Service | Domaine Fonctionnel | Exemples de Fonctionnalités |
+|-----------------|---------------------|-----------------------------|
+| **auth.ts** | Authentification | `signUp`, `logout`, vérification des tokens. |
+| **user.ts** | Profil Utilisateur | `upsertUser` (création/mise à jour du document utilisateur dans Firestore). |
+| **familyService.ts** | Famille et Stockage | `createFamily` (incluant la logique de transaction atomique `writeBatch`) et gestion des photos (`deleteFamilyPhoto`). |
+| **planning.ts** | Agenda | `getPlanningSlots` (requêtes complexes pour récupérer les événements par date et famille). |
+
+**Avantage :** Si vous deviez changer la technologie de base de données, seules les fonctions dans ce dossier seraient à modifier.
+
+### III. Le Backend (API Firebase - Rouge)
+
+Ce sont les services cloud fournis par Google, qui représentent l'API externe que vous consommez.
+
+| Service Firebase | Rôle | Type de Données Gérées |
+|------------------|------|-------------------------|
+| **Authentication** | Gestion de l'identité et de la sécurité des utilisateurs. | Emails, mots de passe, tokens de session, statut de vérification. |
+| **Cloud Firestore** | Base de données NoSQL flexible et évolutive. | Documents utilisateur (`user`), documents de familles (`family`), événements de planning (`plannings`). |
+| **Cloud Storage** | Stockage de fichiers binaires. | Images de profil de famille ou d'enfant. |
+
+### IV. Le Flux à Optimiser (Flèche en pointillé)
+
+La flèche en pointillé représente les appels de la librairie Firebase (ex: `updateProfile` ou `fetchSignInMethodsForEmail`) qui sont effectués directement depuis un Hook (`useSignup.ts`).
 
 ## **E. Fonctionnements intéressants**
 
