@@ -32,6 +32,12 @@ Cela inclut notamment :
 
 - Add Audio to your Raspberry Pi Pico - https://www.youtube.com/watch?v=81-zLRHBG0o&t=271s
 
+- Testing - https://reactnative.dev/docs/testing-overview
+- Installation Maestro - https://docs.maestro.dev/getting-started/installing-maestro
+
+- Deployement - https://docs.expo.dev/build/setup/
+
+
 
 
 ###  Contributions issues d’IA  
