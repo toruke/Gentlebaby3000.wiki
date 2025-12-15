@@ -28,4 +28,21 @@ Lorsque l’application est installée, vous pouvez la retrouver parmi les autre
 <img width="320" height="693" alt="image" src="https://github.com/user-attachments/assets/148f13d8-986c-428e-bc6b-354d81f6da17" />
 
 
+---
+
+Afin d’installer l’application **GentleBaby3000**sur un téléphone IOS, vous devez suivre ces différentes étapes : 
+
+Installez l’application TestFlight depuis l’App Store.
+
+Scannez le QR code ou ouvrez le lien d’invitation TestFlight fourni par le développeur.
+
+Acceptez l’invitation à tester l’application.
+
+Appuyez sur Installer.
+
+Une fois installée, l’application est disponible sur l’écran d’accueil.
+
+--- 
+
+
 
