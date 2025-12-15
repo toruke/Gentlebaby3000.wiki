@@ -234,7 +234,7 @@ En tant qu'ingénieur integration, je veux connecter les babyphones à l'applica
 
 ---
 
-### **TT-07 - Gestion de l'alimentation et autonomie**
+### **TT-407 - Gestion de l'alimentation et autonomie**
 **Informations générales**
 - **Code unique :** US-407
 - **Titre :** Optimisation de la consommation électrique
@@ -295,3 +295,56 @@ En tant que designer industriel, je veux concevoir et réaliser les boîtiers ph
 5. Validation ergonomie utilisateur
 
 **Estimation de la complexité :** 5 points
+
+---
+
+### US-TT-409 - Enregistrement Automatique et Sécurisé (VAD/TCP)
+
+#### Informations générales**
+
+| Champ | Valeur |
+|-------|--------|
+| **Code unique** | US-TT-409 |
+| **Titre** | Implémentation de la Détection d'Activité Vocale (VAD) et Enregistrement WAV via TCP |
+| **Epic associé** | Acquisition des Données et Traitement I/O / Communication |
+| **Valeur pour le client** | Critique (Preuve audio des événements) |
+
+#### Description
+
+En tant que parent, je souhaite que le babyphone **Émetteur** commence automatiquement à enregistrer l'audio dans un fichier WAV sur mon PC (via TCP) dès qu'il détecte un bruit fort et qu'il arrête l'enregistrement lorsque le silence est revenu, afin d'avoir une preuve des événements importants sans devoir surveiller en permanence.
+
+#### Critères d'acceptation (Définition of Done)
+
+Idéalement sous forme de scénarios :
+
+**Scénario "Démarrage Automatique (VAD)" :** Quand le niveau sonore (RMS) dépasse le `NOISE_THRESHOLD_RMS`, l'Émetteur établit une connexion TCP vers le PC cible (`fileReceiverIp:5000`) et commence à envoyer le flux audio.
+
+**Scénario "Format Fichier" :** Le PC reçoit un flux de données qui, une fois la connexion terminée, peut être sauvegardé sous la forme d'un fichier `.wav` standard et lisible.
+
+**Scénario "Arrêt Sécurisé (Minuteur/Seuil Bas)" :** Après avoir enregistré pendant au moins `MIN_RECORDING_DURATION_MS`, l'enregistrement s'arrête si le niveau sonore descend en dessous du `QUIET_THRESHOLD_RMS`. La connexion TCP est fermée après l'envoi de l'en-tête WAV final.
+
+**Scénario "Protection Anti-Pic (Seuil Haut)" :** Si le niveau sonore dépasse le `MAX_NOISE_THRESHOLD` (indiquant un artefact ou une saturation), l'enregistrement en cours est immédiatement coupé, la connexion TCP est fermée, et aucun en-tête de fin corrompu n'est envoyé.
+
+#### Analyse technique
+
+**Algorithmique :** Implémentation du calcul Root Mean Square (RMS) sur le tampon `audioBuffer` pour quantifier le volume.
+
+**Réalisation :** Utilisation de `WiFiClient` pour la connexion TCP. La connexion doit être gérée de manière non bloquante, parallèle à la diffusion UDP.
+
+**Format de fichier :** Implémentation de la structure `WavHeader` pour créer l'en-tête de 44 octets. Nécessité d'envoyer l'en-tête initial, puis le corps des données, et enfin le remplacement de l'en-tête initial par l'en-tête final (taille corrigée) par le PC hôte.
+
+**Dépendance PC :** Le bon fonctionnement dépend de l'exécution d'un script serveur Python sur l'ordinateur cible pour écouter le port 5000 et reconstruire le fichier.
+
+#### Décomposition en sous-tâches
+
+1. Intégration des librairies `WiFiClient` et des constantes réseau TCP (`fileReceiverIp`, `fileReceiverPort`).
+2. Développement de la fonction `calculateRMS` et définition initiale des trois seuils (Quiet, Noise, Max).
+3. Implémentation des fonctions de gestion de l'en-tête WAV (`WavHeader`, `writeWavHeader`, `createFinalWavHeader`).
+4. Modification de la `loop()` pour gérer l'état `isRecording`, y compris la tentative de `tcpClient.connect()`.
+5. Implémentation de la logique de clôture : envoi de l'en-tête final, `tcpClient.stop()`, et gestion de la condition d'arrêt par `MAX_NOISE_THRESHOLD`.
+6. Ajout de la sortie série formatée (`Serial.print(rms, QUIET_THRESHOLD, ...)`) pour la calibration via le Traceur Série.
+7. Rédaction et test du script serveur Python pour le PC hôte.
+
+#### Pendant Sprint Planning
+
+#### Estimation de la complexité : 8 points 
