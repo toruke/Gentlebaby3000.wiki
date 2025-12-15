@@ -46,3 +46,64 @@ Les journaux peuvent contenir des informations techniques sensibles. Ils doivent
 | Tentatives répétées de connexion sur un compte utilisateur | Moyenne | Fort | Élevé | Protection Firebase Auth (rate limiting, blocage temporaire). | À implémenter |
 | Extraction des données locales depuis un appareil compromis | Faible | Fort | Élevé | Stockage sécurisé (`SecureStore`). Ne jamais stocker de données sensibles en clair. Limiter la durée de vie des tokens. | Partiellement implémenté |
 | Utilisation d’une version vulnérable de l’application | Moyenne | Moyen | Moyen | Forcer la mise à jour de l’application. | À implémenter |
+
+---
+## Diagramme de flux de données
+
+```mermaid
+graph LR
+    %% Application mobile
+    subgraph Application_React_Native
+        UI[Composants UI Ecrans]
+        HOOKS[Hooks Personnalises]
+        UI -->|Interaction utilisateur| HOOKS
+    end
+
+    %% Couche services
+    subgraph Couche_Services_API
+        TS_AUTH[auth.ts Identite]
+        TS_PLAN[planning.ts Agenda]
+        TS_FAMILY[familyService.ts Famille Fichiers]
+        TS_USER[user.ts Donnees Profil]
+    end
+
+    %% Backend Firebase
+    subgraph Backend_Firebase
+        AUTH[Firebase Authentication]
+        FIRESTORE[(Cloud Firestore DB NoSQL)]
+    end
+
+    %% Babyphone
+    subgraph Babyphone
+        MICRO[Microphone Grove]
+        RPI_E((Pico W Emetteur))
+        RPI_R((Pico W Recepteur))
+        AMP[Amplificateur]
+        HP[Haut Parleur]
+
+        MICRO -->|Capture audio| RPI_E
+        RPI_E -->|Transmission audio WiFi| RPI_R
+        RPI_R -->|Signal audio| AMP
+        AMP -->|Sortie audio| HP
+    end
+
+    %% Flux Application -> Services
+    HOOKS -->|Auth et Logout| TS_AUTH
+    HOOKS -->|Lecture planning| TS_PLAN
+    HOOKS -->|Creation gestion famille| TS_FAMILY
+    HOOKS -->|Lecture ecriture profil| TS_USER
+
+    %% Services -> Firebase
+    TS_AUTH -->|Verification identite| AUTH
+    TS_PLAN -->|Lecture ecriture donnees| FIRESTORE
+    TS_FAMILY -->|Gestion familles fichiers| FIRESTORE
+    TS_USER -->|Donnees utilisateur| FIRESTORE
+
+    %% Appels a eviter
+    HOOKS -.->|Appels Firebase directs a eviter| AUTH
+
+    %% Firebase <-> Babyphone
+    FIRESTORE <--> |Configuration emetteur| RPI_E
+    FIRESTORE <--> |Configuration recepteur| RPI_R
+
+```
