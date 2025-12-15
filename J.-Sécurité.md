@@ -5,6 +5,31 @@
 - Résultats des analyses
 - Diagramme de flux de données
 
+## Biens à protéger
+
+### Le code de l’application
+Le code de l’application fait partie des biens à protéger, car il garantit l’intégrité de l’application, permet de prévenir l’apparition de failles de sécurité et évite la copie ou la modification malveillante du fonctionnement de l’application.
+
+### La base de données
+La base de données contient l’ensemble des informations nécessaires au fonctionnement de l’application, ainsi que des données sensibles. Elle doit être protégée afin d’éviter tout accès non autorisé, toute altération ou toute perte de données.
+
+### Les données utilisateurs
+Les données utilisateurs regroupent les informations personnelles liées aux comptes. Leur protection est essentielle afin de garantir la confidentialité, le respect de la vie privée et la conformité légale.
+
+### Les mécanismes d’authentification
+Les mécanismes d’authentification permettent de contrôler l’accès à l’application et à ses fonctionnalités. Leur compromission pourrait entraîner une usurpation d’identité ou un accès à des privilèges élevés.
+
+### Les secrets et configurations
+Les secrets et configurations (variables d’environnement, clés de configuration) permettent l’accès aux services utilisés par l’application. Leur exposition pourrait faciliter des attaques ciblées ou un accès non autorisé aux ressources.
+
+### L’infrastructure Firebase
+L’infrastructure Firebase regroupe les services backend de l’application (authentification, base de données, règles de sécurité). Elle doit être protégée afin d’éviter toute compromission globale du système.
+
+### Les journaux
+Les journaux peuvent contenir des informations techniques sensibles. Ils doivent être protégés afin d’éviter toute fuite d’informations exploitables par un attaquant.
+### Le babyphone
+
+
 ## Évaluer les risques
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesures | Résultats des analyses |
