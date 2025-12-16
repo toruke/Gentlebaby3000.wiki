@@ -49,6 +49,9 @@ Les journaux peuvent contenir des informations techniques sensibles. Ils doivent
 
 ---
 ## Diagramme de flux de données
+Ce diagramme de flux de données représente l’ensemble des échanges entre l’application mobile, le backend Firebase et le système babyphone.
+Il met en évidence les flux sensibles, les points de stockage des données et les interactions nécessitant des mesures de sécurité spécifiques.
+
 
 ```mermaid
 graph LR
