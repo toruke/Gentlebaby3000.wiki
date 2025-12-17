@@ -64,6 +64,12 @@ Enfin, le projet intègre des principes de numérique responsable grâce à une 
 ## 4. Impact RSE du projet
 
 Sur le plan social, GentleBaby3000 améliore la coordination entre les adultes et renforce le bien-être du bébé.  
+
+
 Sur le plan éthique, le projet protège les données sensibles et respecte la vie privée des familles.  
+
+
 Sur le plan environnemental, l’application contribue à réduire l’usage du papier et adopte une approche numérique plus responsable.  
+
+
 Sur le plan organisationnel, elle permet un gain de temps et une réduction du stress pour les parents et tuteurs.
