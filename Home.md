@@ -1,9 +1,5 @@
 
 
-# RSE : réflexions, analyse et actions 
-
-Ce projet consiste en un système de babyphone intelligent qui alerte uniquement le parent en charge lorsque le bébé pleure (et non pour des bruits normaux). Si ce parent ne répond pas, l'autre est alerté. Une application permet de consigner les interventions (pré-remplies ou personnalisées) et de signaler les passages nocturnes. Un rapport quotidien récapitule tous les événements pour un meilleur suivi de la garde de l’enfant.
-
 ## Membres du groupe : 
 - DIALLO Alhssanesanée (Mumu) - Scrum Master 
 - ARENS Benjamin (Toruke)
