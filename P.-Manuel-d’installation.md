@@ -108,7 +108,4 @@ Pour un suivi personnalisé, vous pouvez lier un babyphone spécifique au profil
 | --- |
 | ![Screenshot_20251217_053016_GentleBaby3000](https://github.com/user-attachments/assets/e47da3f3-8a91-4017-9f7a-42a6b3f5f1f3) |
 
----
-
-**Besoin d'aide ?** Vérifiez que le voyant de vos boîtiers est allumé et que votre téléphone est sur le même réseau Wi-Fi lors de la configuration.
 
