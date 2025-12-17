@@ -47,11 +47,6 @@ L’utilisateur est informé et accepte ces traitements lors de l’inscription.
 - **RGPD** : garantir l’intégrité et l’accès limité  
 - **Solution** : règles strictes Firestore, rôles clairs (Tuteur/Membre), seules les personnes autorisées peuvent accéder aux données  
 
-### Sécurité physique (boîtier Babyphone)
-- **Risque** : extraction des mots de passe ou accès via Bluetooth  
-- **RGPD** : protéger l’accès non autorisé au réseau domestique  
-- **Solution** : mots de passe Wifi non stockés en clair, appairage Bluetooth sécurisé  
-
 ### Sécurité technique et applicative
 - Authentification sécurisée (Firebase Auth), mots de passe hachés (bcrypt), tokens JWT  
 - Permissions strictes, accès limité aux données de l’enfant  
@@ -60,10 +55,8 @@ L’utilisateur est informé et accepte ces traitements lors de l’inscription.
 
 **Mesures générales** :  
 - Authentification sécurisée via Firebase Auth, mots de passe hachés, tokens JWT.  
-- Accès restreint aux données sensibles.  
-- Confirmation obligatoire pour actions critiques.  
-- Historique et traçabilité des relais.  
-- Synchronisation temps réel sécurisée.  
+- Accès restreint aux données sensibles.    
+- Historique et traçabilité des relais.    
 - Données stockées dans le cloud sécurisé et non partagées avec des tiers non autorisés.
 
 ### Droits des utilisateurs
@@ -79,4 +72,20 @@ Les utilisateurs disposent des droits prévus par le RGPD :
 - Seules les données nécessaires sont collectées.  
 - Données utilisateur supprimées lors de la suppression du compte.  
 - Données bébé supprimées avec la famille.    
+
+## Conclusion
+
+Le projet **GentleBaby3000** n’a pas pu intégrer toutes les dispositions RGPD et mesures de sécurité envisagées dès le départ (privacy by design), mais les éléments essentiels ont été mis en place pour protéger les données personnelles et sensibles des enfants et des parents.  
+
+Nous avons veillé à ce que :  
+
+- les données collectées soient limitées au strict nécessaire  
+- les informations sensibles, comme le flux audio du bébé, soient **chiffrées**  
+- les accès soient **strictement contrôlés** selon les rôles (Tuteur/Membre)  
+- les logs soient nettoyés en production pour éviter toute fuite d’information  
+- la **sécurité physique** des boîtiers et équipements soit prise en compte  
+
+Ces mesures permettent aux parents et tuteurs de suivre la garde et la santé du bébé de manière **fiable et sécurisée**, tout en respectant leurs droits sur les données (accès, modification, suppression).  
+
+En résumé, même si toutes les optimisations prévues n’ont pas été mises en œuvre, **GentleBaby3000 offre un environnement sûr, conforme aux principes clés du RGPD et adapté aux besoins des familles**.
 
