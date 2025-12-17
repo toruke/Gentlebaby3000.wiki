@@ -1,7 +1,8 @@
 # 16. Manuel d’installation
 Afin d’installer l’application **GentleBaby3000**sur un téléphone Android, vous devez scanner le QR code  ci-dessous :
 
-<img width="362" height="357" alt="image" src="https://github.com/user-attachments/assets/149317a4-e512-421a-a9fc-2a2088905ce9" />
+<img width="298" height="303" alt="image" src="https://github.com/user-attachments/assets/0c3fbfc4-8938-44c7-9769-5836961587f7" />
+
 
 Une fois le téléchargement terminé, rendez-vous dans les fichiers de votre téléphone : 
 
@@ -44,5 +45,6 @@ Une fois installée, l’application est disponible sur l’écran d’accueil.
 
 --- 
 
+## installation du babyphone
 
 
