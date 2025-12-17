@@ -28,7 +28,7 @@ Chaque traitement repose sur une base légale :
 
 L’utilisateur est informé et accepte ces traitements lors de l’inscription.
 
-### Mesures de sécurité mises en place
+## Mesures de sécurité mises en place :
 
 
 
