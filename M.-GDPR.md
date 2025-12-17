@@ -30,29 +30,29 @@ L’utilisateur est informé et accepte ces traitements lors de l’inscription.
 
 ### Mesures de sécurité mises en place
 
-# Protection des données sensibles et mesures de sécurité - GentleBaby3000
 
-## Protection des données sensibles (audio du bébé)
+
+### Protection des données sensibles (audio du bébé)
 - **Risque** : interception du flux audio via réseau  
 - **RGPD** : la voix et les bruits de la chambre sont strictement privés  
 - **Solution** : chiffrement du flux audio avec tunnel sécurisé (DTLS) pour respecter la confidentialité  
 
-## Principe de minimisation (logs)
+### Principe de minimisation (logs)
 - **Risque** : fuite d’informations sensibles via fichiers de log  
 - **RGPD** : ne stocker que ce qui est nécessaire  
 - **Solution** : nettoyage des logs en production pour éviter qu’un mot de passe ou une donnée de santé soit sauvegardé par erreur  
 
-## Gestion des accès et intégrité (Firestore & Auth)
+### Gestion des accès et intégrité (Firestore & Auth)
 - **Risque** : accès non autorisé ou modification des données  
 - **RGPD** : garantir l’intégrité et l’accès limité  
 - **Solution** : règles strictes Firestore, rôles clairs (Tuteur/Membre), seules les personnes autorisées peuvent accéder aux données  
 
-## Sécurité physique (boîtier Babyphone)
+### Sécurité physique (boîtier Babyphone)
 - **Risque** : extraction des mots de passe ou accès via Bluetooth  
 - **RGPD** : protéger l’accès non autorisé au réseau domestique  
 - **Solution** : mots de passe Wifi non stockés en clair, appairage Bluetooth sécurisé  
 
-## Sécurité technique et applicative
+### Sécurité technique et applicative
 - Authentification sécurisée (Firebase Auth), mots de passe hachés (bcrypt), tokens JWT  
 - Permissions strictes, accès limité aux données de l’enfant  
 - Confirmation avant actions sensibles, historique et traçabilité des relais, révocation des accès  
