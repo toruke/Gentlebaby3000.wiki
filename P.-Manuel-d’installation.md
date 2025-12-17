@@ -45,6 +45,70 @@ Une fois installée, l’application est disponible sur l’écran d’accueil.
 
 --- 
 
-## installation du babyphone
+## Setup le babyphone
 
+
+Bienvenue ! Configurez votre système de surveillance en moins de 2 minutes. Assurez-vous que vos boîtiers (Émetteur Bébé et Récepteur Parents) sont branchés électriquement.
+
+## Étape 1 : Connexion au Wi-Fi (Via Bluetooth)
+
+Pour que les appareils communiquent, ils doivent être connectés à votre réseau Wi-Fi domestique.
+
+1. Allez dans l'onglet **Appareils** (Gestion).
+2. Appuyez sur le bouton violet **"⚙️ 1. Configurer Wi-Fi (Bluetooth)"**.
+3. L'application va chercher les appareils à proximité. Cliquez sur **"Toucher pour configurer"** sur le module détecté (ex: *BTstack LE Shield*).
+4. Une liste de réseaux apparaît : choisissez votre **Wi-Fi** et entrez votre mot de passe.
+
+| **Sélection de l'appareil** | **Choix du Wi-Fi** |
+| --- | --- |
+| 
+![Screenshot_20251217_051821_GentleBaby3000](https://github.com/user-attachments/assets/e5b67652-a876-4444-b996-4fee01895427)
+ |
+![Screenshot_20251217_051830_GentleBaby3000](https://github.com/user-attachments/assets/fa5edf06-464c-4ca3-bac2-291f3266d027)c|
+
+---
+
+## Étape 2 : Associer les appareils à l'Application
+
+Une fois connectés au Wi-Fi, il faut les "présenter" à votre application.
+
+1. Appuyez sur le bouton **"🔍 2. Associer Appareil"**.
+2. L'application scanne votre réseau. Vous verrez apparaître :
+   - 👶 **Émetteur (Bébé)**
+   - 👂 **Récepteur (Parent)**
+3. Cliquez simplement sur **"Associer"** à côté de chaque appareil trouvé.
+
+| **Détection des appareils** |
+| --- |
+| ![Screenshot_20251217_052931_GentleBaby3000](https://github.com/user-attachments/assets/7d207a8e-4046-42cb-b724-cfe59e719c04) |
+
+---
+
+## Étape 3 : Vérification et Utilisation
+
+Une fois associés, vos appareils apparaissent dans votre tableau de bord principal.
+
+- Vérifiez que le statut est bien **ON** (en vert).
+- Vous pouvez maintenant utiliser le bouton **"📡 3. Démarrer une session"** pour commencer l'écoute.
+
+| **Tableau de bord complet** |
+| --- |
+| ![Screenshot_20251217_052943_GentleBaby3000](https://github.com/user-attachments/assets/53c8ebdd-5c36-4da9-bdc9-cccc1c4a253a) |
+
+---
+
+## Étape 4 : Lier à un enfant (Optionnel)
+
+Pour un suivi personnalisé, vous pouvez lier un babyphone spécifique au profil de votre enfant.
+
+1. Allez sur le profil de l'enfant.
+2. Dans la section "Babyphone", vous verrez l'identifiant de l'appareil associé (en vert).
+
+| **Profil de l'enfant** |
+| --- |
+| ![Screenshot_20251217_053016_GentleBaby3000](https://github.com/user-attachments/assets/e47da3f3-8a91-4017-9f7a-42a6b3f5f1f3) |
+
+---
+
+**Besoin d'aide ?** Vérifiez que le voyant de vos boîtiers est allumé et que votre téléphone est sur le même réseau Wi-Fi lors de la configuration.
 
