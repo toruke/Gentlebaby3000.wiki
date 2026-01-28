@@ -1,4 +1,4 @@
-#Je 6. Technologies
+#6. Technologies
 
 - Liste des technologies utilisées
 - Intérêt, justification du choix
